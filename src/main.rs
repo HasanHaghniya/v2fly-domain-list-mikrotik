@@ -177,19 +177,25 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         // 1. MikroTik RouterOS v7 DNS FWD (.rsc)
         {
             let mut w = BufWriter::new(File::create(out_fwd.join(format!("{cat}.rsc")))?);
-            writeln!(w, ":global v2flyDns; :if ([:typeof $v2flyDns] = \"nothing\") do={{ :set v2flyDns \"1.0.0.1\" }}")?;
-            writeln!(w, ":global v2flyList; :if ([:typeof $v2flyList] = \"nothing\") do={{ :set v2flyList \"vpn-domains\" }}")?;
+            writeln!(
+                w,
+                ":global v2flyDns; :if ([:typeof $v2flyDns] = \"nothing\") do={{ :set v2flyDns \"1.0.0.1\" }}"
+            )?;
+            writeln!(
+                w,
+                ":global v2flyList; :if ([:typeof $v2flyList] = \"nothing\") do={{ :set v2flyList \"vpn-domains\" }}"
+            )?;
             writeln!(w, "/ip dns static remove [find comment=\"v2fly:{cat}\"]")?;
             for d in &wildcards {
                 writeln!(
                     w,
-                    "/ip dns static add name=\"{d}\" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment=\"v2fly:{cat}\""
+                    ":do {{ /ip dns static add name=\"{d}\" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment=\"v2fly:{cat}\" }} on-error={{}}"
                 )?;
             }
             for d in &exacts {
                 writeln!(
                     w,
-                    "/ip dns static add name=\"{d}\" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment=\"v2fly:{cat}\""
+                    ":do {{ /ip dns static add name=\"{d}\" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment=\"v2fly:{cat}\" }} on-error={{}}"
                 )?;
             }
         }
