@@ -1,0 +1,13 @@
+0.0.0.0 aiqicha.baidu.com
+0.0.0.0 aiqicha.cn
+0.0.0.0 aiqicha.com
+0.0.0.0 jindidata.com
+0.0.0.0 qcc.com
+0.0.0.0 qichacha.com
+0.0.0.0 qichamao.com
+0.0.0.0 qixin.com
+0.0.0.0 qyyjt.cn
+0.0.0.0 tianyancha.com
+0.0.0.0 x315.com
+0.0.0.0 xcc.cn
+0.0.0.0 xinchacha.com

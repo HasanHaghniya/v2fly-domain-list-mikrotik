@@ -1,0 +1,8 @@
+0.0.0.0 idg.com
+0.0.0.0 idgcommunications.net
+0.0.0.0 idgconnect-direct.com
+0.0.0.0 idgconnect-resources.com
+0.0.0.0 idgconnect.com
+0.0.0.0 idgesg.net
+0.0.0.0 idginc.com
+0.0.0.0 idginsiderpro.com

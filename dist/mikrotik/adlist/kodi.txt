@@ -1,0 +1,2 @@
+0.0.0.0 kodi.tv
+0.0.0.0 kodi.wiki

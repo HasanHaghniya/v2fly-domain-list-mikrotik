@@ -1,0 +1,7 @@
+0.0.0.0 nubia.cn
+0.0.0.0 nubia.com
+0.0.0.0 redmagic.com
+0.0.0.0 zte.com.cn
+0.0.0.0 ztedevices.com
+0.0.0.0 ztemall.com
+0.0.0.0 ztems.com

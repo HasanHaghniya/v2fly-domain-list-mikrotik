@@ -1,0 +1,2 @@
+0.0.0.0 redhat.com
+0.0.0.0 redhat.org

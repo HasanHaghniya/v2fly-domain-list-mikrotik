@@ -1,0 +1,5 @@
+0.0.0.0 51job.com
+0.0.0.0 51jobcdn.com
+0.0.0.0 yingjiesheng.com
+0.0.0.0 yingjiesheng.net
+0.0.0.0 zhiding.com.cn

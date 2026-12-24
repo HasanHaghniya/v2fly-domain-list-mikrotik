@@ -1,0 +1,16 @@
+0.0.0.0 greenlakeaas.com
+0.0.0.0 greenlakehybridcloud.com
+0.0.0.0 hewlett-packard.asia
+0.0.0.0 hewlett-packard.ch
+0.0.0.0 hewlett-packard.co
+0.0.0.0 hewlett-packard.co.il
+0.0.0.0 hewlett-packard.co.uk
+0.0.0.0 hewlett-packard.com.cn
+0.0.0.0 hewlett-packard.com.mx
+0.0.0.0 hewlett-packard.com.sg
+0.0.0.0 hewlett-packard.jp
+0.0.0.0 hewlett-packard.mobi
+0.0.0.0 hewlettpackard.enterprises
+0.0.0.0 hpe.com
+0.0.0.0 hpecyber.com
+0.0.0.0 hpefonts.s3.amazonaws.com

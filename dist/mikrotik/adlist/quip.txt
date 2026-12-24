@@ -1,0 +1,3 @@
+0.0.0.0 quip-cdn.com
+0.0.0.0 quip.com
+0.0.0.0 quipelements.com

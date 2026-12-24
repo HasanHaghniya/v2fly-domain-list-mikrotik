@@ -1,0 +1,4 @@
+0.0.0.0 smzdm.com
+0.0.0.0 smzdmimg.com
+0.0.0.0 zdmimg.com
+0.0.0.0 zhidemai.com

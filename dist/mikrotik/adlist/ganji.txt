@@ -1,0 +1,4 @@
+0.0.0.0 58ganji-corp.com
+0.0.0.0 58ganji.com
+0.0.0.0 ganji.com
+0.0.0.0 ganjistatic1.com

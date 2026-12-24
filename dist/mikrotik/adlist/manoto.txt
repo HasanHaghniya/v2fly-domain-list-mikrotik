@@ -1,0 +1,2 @@
+0.0.0.0 manoto1.tv
+0.0.0.0 manototv.com

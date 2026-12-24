@@ -1,0 +1,5 @@
+0.0.0.0 chatwhores.com
+0.0.0.0 chatwhores.net
+0.0.0.0 chatwhores.org
+0.0.0.0 chatwhores.sex
+0.0.0.0 chatwhores.tv

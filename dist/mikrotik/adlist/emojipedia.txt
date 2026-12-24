@@ -1,0 +1,4 @@
+0.0.0.0 emojipedia.org
+0.0.0.0 worldemojiawards.com
+0.0.0.0 worldemojiday.com
+0.0.0.0 xn--yt8h.la

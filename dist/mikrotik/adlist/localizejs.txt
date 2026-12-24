@@ -1,0 +1,3 @@
+0.0.0.0 localizecdn.com
+0.0.0.0 localizejs.com
+0.0.0.0 localizestatus.com

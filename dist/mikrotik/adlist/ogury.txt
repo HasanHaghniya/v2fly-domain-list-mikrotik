@@ -1,0 +1,3 @@
+0.0.0.0 ogury.co
+0.0.0.0 ogury.com
+0.0.0.0 presage.io

@@ -1,0 +1,9 @@
+0.0.0.0 cnn.com
+0.0.0.0 cnn.io
+0.0.0.0 cnn.it
+0.0.0.0 cnnarabic.com
+0.0.0.0 cnnlabs.com
+0.0.0.0 cnnmoney.ch
+0.0.0.0 cnnmoney.com
+0.0.0.0 cnnmoneystream.com
+0.0.0.0 cnnpolitics.com

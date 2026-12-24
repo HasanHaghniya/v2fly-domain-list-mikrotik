@@ -1,0 +1,11 @@
+0.0.0.0 bale.ai
+0.0.0.0 eitaa.com
+0.0.0.0 eitaa.ir
+0.0.0.0 gap.im
+0.0.0.0 gaplication.com
+0.0.0.0 mizito.ir
+0.0.0.0 niniban.com
+0.0.0.0 ninisite.com
+0.0.0.0 rubika.ir
+0.0.0.0 splus.ir
+0.0.0.0 virasty.com

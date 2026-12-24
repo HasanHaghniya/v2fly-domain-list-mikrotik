@@ -1,0 +1,2 @@
+0.0.0.0 rimg.com.tw
+0.0.0.0 ruten.com.tw

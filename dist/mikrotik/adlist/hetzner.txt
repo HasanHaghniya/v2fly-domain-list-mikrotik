@@ -1,0 +1,14 @@
+0.0.0.0 first-ns.de
+0.0.0.0 hetzner-cloud.de
+0.0.0.0 hetzner.cloud
+0.0.0.0 hetzner.com
+0.0.0.0 hetzner.company
+0.0.0.0 hetzner.de
+0.0.0.0 hetzner.social
+0.0.0.0 htznr.li
+0.0.0.0 second-ns.com
+0.0.0.0 second-ns.de
+0.0.0.0 your-objectstorage.com
+0.0.0.0 your-server.de
+0.0.0.0 your-storagebox.de
+0.0.0.0 your-storageshare.de

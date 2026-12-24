@@ -1,0 +1,10 @@
+0.0.0.0 qbox.me
+0.0.0.0 qiniu.com
+0.0.0.0 qiniucdn.com
+0.0.0.0 qiniudn.com
+0.0.0.0 qiniudns.com
+0.0.0.0 qiniup.com
+0.0.0.0 qnsdk.com
+0.0.0.0 qnssl.com
+0.0.0.0 staticfile.net
+0.0.0.0 staticfile.org

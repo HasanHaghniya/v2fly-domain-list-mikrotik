@@ -1,0 +1,12 @@
+0.0.0.0 zcmbc.com.cn
+0.0.0.0 zdns.cn
+0.0.0.0 zdns.net.cn
+0.0.0.0 zdns.org.cn
+0.0.0.0 zdnscloud.biz
+0.0.0.0 zdnscloud.cn
+0.0.0.0 zdnscloud.com
+0.0.0.0 zdnscloud.com.cn
+0.0.0.0 zdnscloud.info
+0.0.0.0 zdnscloud.net
+0.0.0.0 zdnscloud.net.cn
+0.0.0.0 zdnscloud.org.cn

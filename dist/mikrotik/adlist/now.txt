@@ -1,0 +1,6 @@
+0.0.0.0 now-ashare.com
+0.0.0.0 now-tv.com
+0.0.0.0 now.com
+0.0.0.0 now.com.hk
+0.0.0.0 nowe.com
+0.0.0.0 nowe.hk

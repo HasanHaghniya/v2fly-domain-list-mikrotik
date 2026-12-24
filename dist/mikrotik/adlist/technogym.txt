@@ -1,0 +1,8 @@
+0.0.0.0 letsmoveforabetterworld.com
+0.0.0.0 technogym.bg
+0.0.0.0 technogym.ch
+0.0.0.0 technogym.com
+0.0.0.0 technogym.com.br
+0.0.0.0 technogym.ru
+0.0.0.0 technogym.su
+0.0.0.0 wellnessinstitute.com

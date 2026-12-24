@@ -1,0 +1,2 @@
+0.0.0.0 getlantern.org
+0.0.0.0 lantern.io

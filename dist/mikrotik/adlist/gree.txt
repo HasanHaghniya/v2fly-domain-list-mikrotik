@@ -1,0 +1,7 @@
+0.0.0.0 gree.cn
+0.0.0.0 gree.com
+0.0.0.0 gree.com.cn
+0.0.0.0 greeyun.com
+0.0.0.0 kinghomechina.com
+0.0.0.0 tosot.com.cn
+0.0.0.0 zhlyen.com

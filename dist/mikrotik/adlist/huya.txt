@@ -1,0 +1,2 @@
+0.0.0.0 huya.com
+0.0.0.0 msstatic.com

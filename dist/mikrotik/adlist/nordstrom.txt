@@ -1,0 +1,2 @@
+0.0.0.0 nordstrom.com
+0.0.0.0 nordstrommedia.com

@@ -1,0 +1,8 @@
+0.0.0.0 mycloudnas.com
+0.0.0.0 myqnapcloud.cn
+0.0.0.0 myqnapcloud.com
+0.0.0.0 qlink.to
+0.0.0.0 qlinkto.cn
+0.0.0.0 qnap.com
+0.0.0.0 qnap.com.cn
+0.0.0.0 qnapsupport.net

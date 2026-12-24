@@ -1,0 +1,11 @@
+0.0.0.0 1drv.com
+0.0.0.0 1drv.ms
+0.0.0.0 livefilestore.com
+0.0.0.0 onedrive.co
+0.0.0.0 onedrive.co.uk
+0.0.0.0 onedrive.com
+0.0.0.0 onedrive.eu
+0.0.0.0 onedrive.live.com
+0.0.0.0 onedrive.net
+0.0.0.0 onedrive.org
+0.0.0.0 storage.live.com

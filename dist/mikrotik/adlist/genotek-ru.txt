@@ -1,0 +1,9 @@
+0.0.0.0 eligens.cl
+0.0.0.0 eligens.com.br
+0.0.0.0 eligens.io
+0.0.0.0 genetic-technologies.am
+0.0.0.0 genotek.am
+0.0.0.0 genotek.es
+0.0.0.0 genotek.eu
+0.0.0.0 genotek.health
+0.0.0.0 genotek.ru

@@ -1,0 +1,2 @@
+0.0.0.0 sokolov.io
+0.0.0.0 sokolov.ru

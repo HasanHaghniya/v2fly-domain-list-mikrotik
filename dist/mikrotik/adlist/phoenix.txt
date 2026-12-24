@@ -1,0 +1,6 @@
+0.0.0.0 fengcx.com
+0.0.0.0 fengedu.com
+0.0.0.0 ifeng.com
+0.0.0.0 ifengimg.com
+0.0.0.0 ifengweekly.com
+0.0.0.0 phoenixcenter.cn

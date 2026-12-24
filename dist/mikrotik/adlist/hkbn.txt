@@ -1,0 +1,6 @@
+0.0.0.0 csifund.org
+0.0.0.0 hkbn.com.hk
+0.0.0.0 hkbn.net
+0.0.0.0 hkbnes.net
+0.0.0.0 jos.com
+0.0.0.0 speedtest.com.hk

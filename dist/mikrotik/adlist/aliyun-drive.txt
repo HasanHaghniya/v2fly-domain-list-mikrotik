@@ -1,0 +1,5 @@
+0.0.0.0 alipan.com
+0.0.0.0 aliyundrive.cloud
+0.0.0.0 aliyundrive.com
+0.0.0.0 aliyundrive.net
+0.0.0.0 yunpan.aliyun.com

@@ -1,0 +1,6 @@
+0.0.0.0 nikkei-cnbc.co.jp
+0.0.0.0 nikkei.co.jp
+0.0.0.0 nikkei.com
+0.0.0.0 nikkei.jp
+0.0.0.0 nikkei4946.com
+0.0.0.0 nikkeibp.co.jp

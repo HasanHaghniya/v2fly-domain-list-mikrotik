@@ -1,0 +1,2 @@
+0.0.0.0 narwal.com
+0.0.0.0 narwaltech.com

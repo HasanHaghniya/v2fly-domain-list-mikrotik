@@ -1,0 +1,6 @@
+0.0.0.0 beth.games
+0.0.0.0 bethesda.net
+0.0.0.0 bethesdagamestudios.com
+0.0.0.0 bethsoft.com
+0.0.0.0 doom.com
+0.0.0.0 elderscrolls.com

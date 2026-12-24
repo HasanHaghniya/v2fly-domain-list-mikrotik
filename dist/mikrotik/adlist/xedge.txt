@@ -1,0 +1,4 @@
+0.0.0.0 ganjiangvpn.com
+0.0.0.0 glxcc.net
+0.0.0.0 xedge.cc
+0.0.0.0 xn0.cc

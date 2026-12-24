@@ -1,0 +1,5 @@
+0.0.0.0 duowan.com
+0.0.0.0 dwstatic.com
+0.0.0.0 yy.com
+0.0.0.0 yyeshop.cn
+0.0.0.0 yystatic.com

@@ -1,0 +1,13 @@
+0.0.0.0 builtwithnix.org
+0.0.0.0 cachix.org
+0.0.0.0 mynixos.com
+0.0.0.0 nix-community.github.io
+0.0.0.0 nix-community.org
+0.0.0.0 nix.dev
+0.0.0.0 nix.store
+0.0.0.0 nixcon.org
+0.0.0.0 nixcon2017.org
+0.0.0.0 nixlang.com
+0.0.0.0 nixos.org
+0.0.0.0 nixos.wiki
+0.0.0.0 nixpkgs.org

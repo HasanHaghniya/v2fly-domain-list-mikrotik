@@ -1,0 +1,11 @@
+0.0.0.0 sky.com
+0.0.0.0 skyassets.com
+0.0.0.0 skymansion.net
+0.0.0.0 skyoceanrescue.com
+0.0.0.0 skyoceanrescue.de
+0.0.0.0 skyoceanrescue.it
+0.0.0.0 skysports.com
+0.0.0.0 skysports.fr
+0.0.0.0 skysports.ie
+0.0.0.0 skysportsonline.com
+0.0.0.0 skysportsracing.com

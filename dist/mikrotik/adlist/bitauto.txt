@@ -1,0 +1,5 @@
+0.0.0.0 bitauto.com
+0.0.0.0 bitautoimg.com
+0.0.0.0 cheyisou.com
+0.0.0.0 yccdn.com
+0.0.0.0 yiche.com

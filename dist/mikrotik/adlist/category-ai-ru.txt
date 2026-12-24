@@ -1,0 +1,14 @@
+0.0.0.0 aiesa.ru
+0.0.0.0 alice.yandex.net
+0.0.0.0 alice.yandex.ru
+0.0.0.0 alicepro.yandex.ru
+0.0.0.0 copymonkey.app
+0.0.0.0 devmachine.ai
+0.0.0.0 gerwin.io
+0.0.0.0 giga.chat
+0.0.0.0 gptunnel.ru
+0.0.0.0 kvantora.ai
+0.0.0.0 polza.ai
+0.0.0.0 robotext.io
+0.0.0.0 rugpt.io
+0.0.0.0 tokenator.top

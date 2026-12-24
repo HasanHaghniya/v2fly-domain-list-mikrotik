@@ -1,0 +1,5 @@
+0.0.0.0 cnet.co.kr
+0.0.0.0 cnet.com
+0.0.0.0 cnet.de
+0.0.0.0 cnetfrance.fr
+0.0.0.0 download.com

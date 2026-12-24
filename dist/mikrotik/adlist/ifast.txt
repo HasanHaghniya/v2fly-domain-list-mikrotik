@@ -1,0 +1,14 @@
+0.0.0.0 fsmone.com
+0.0.0.0 fsmone.com.hk
+0.0.0.0 fsmone.com.my
+0.0.0.0 fundsupermart.com
+0.0.0.0 ifastcapital.com.my
+0.0.0.0 ifastcorp.com
+0.0.0.0 ifastfinancial.co.in
+0.0.0.0 ifastfinancial.com.hk
+0.0.0.0 ifastgb.com
+0.0.0.0 ifastgp.com
+0.0.0.0 ifastgp.com.hk
+0.0.0.0 ifastnetwork.com
+0.0.0.0 ifastps.com.cn
+0.0.0.0 ifasttv.com

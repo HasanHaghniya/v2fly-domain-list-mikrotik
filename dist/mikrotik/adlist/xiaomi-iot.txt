@@ -1,0 +1,4 @@
+0.0.0.0 account.xiaomi.com
+0.0.0.0 cn-ha.mqtt.io.mi.com
+0.0.0.0 ha.api.io.mi.com
+0.0.0.0 miot-spec.org

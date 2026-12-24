@@ -1,0 +1,13 @@
+0.0.0.0 amplifi.com
+0.0.0.0 amplifi.com.cn
+0.0.0.0 frontrow.com
+0.0.0.0 frontrow.com.cn
+0.0.0.0 ubncloud.com
+0.0.0.0 ubnt.com
+0.0.0.0 ubnt.com.cn
+0.0.0.0 ui.com
+0.0.0.0 ui.com.cn
+0.0.0.0 uisp.com
+0.0.0.0 uum.com.cn
+0.0.0.0 uwn.com
+0.0.0.0 wifiman.com

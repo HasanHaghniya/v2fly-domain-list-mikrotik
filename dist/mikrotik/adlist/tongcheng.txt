@@ -1,0 +1,8 @@
+0.0.0.0 17u.cn
+0.0.0.0 17u.net
+0.0.0.0 17usoft.com
+0.0.0.0 17usoft.net
+0.0.0.0 40017.cn
+0.0.0.0 elong.com
+0.0.0.0 elongstatic.com
+0.0.0.0 ly.com

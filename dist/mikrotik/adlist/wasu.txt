@@ -1,0 +1,6 @@
+0.0.0.0 aichongzoo.cn
+0.0.0.0 hzdtv.tv
+0.0.0.0 hzman.net
+0.0.0.0 wasu.cn
+0.0.0.0 wasu.tv
+0.0.0.0 wasumedia.cn

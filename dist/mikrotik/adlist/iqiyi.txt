@@ -1,0 +1,10 @@
+0.0.0.0 71.am
+0.0.0.0 71edge.com
+0.0.0.0 iq.com
+0.0.0.0 iqiyi.com
+0.0.0.0 iqiyipic.com
+0.0.0.0 pps.tv
+0.0.0.0 ppsimg.com
+0.0.0.0 qiyi.com
+0.0.0.0 qiyipic.com
+0.0.0.0 qy.net

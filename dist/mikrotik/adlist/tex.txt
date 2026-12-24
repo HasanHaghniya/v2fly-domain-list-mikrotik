@@ -1,0 +1,4 @@
+0.0.0.0 ctan.org
+0.0.0.0 latex-project.org
+0.0.0.0 miktex.org
+0.0.0.0 tug.org

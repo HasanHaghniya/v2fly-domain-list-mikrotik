@@ -1,0 +1,9 @@
+0.0.0.0 doservice.com
+0.0.0.0 ele.me
+0.0.0.0 ele.to
+0.0.0.0 eleme.cn
+0.0.0.0 eleme.io
+0.0.0.0 elemecdn.cn
+0.0.0.0 elemecdn.com
+0.0.0.0 elenet.me
+0.0.0.0 fengniaojipei.net

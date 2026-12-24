@@ -1,0 +1,2 @@
+0.0.0.0 duowan.com
+0.0.0.0 dwstatic.com

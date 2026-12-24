@@ -1,0 +1,9 @@
+0.0.0.0 vilavpn.com
+0.0.0.0 vilavpn.xyz
+0.0.0.0 vilavpn1.xyz
+0.0.0.0 vilavpn2.xyz
+0.0.0.0 vilavpn3.xyz
+0.0.0.0 vilavpn4.xyz
+0.0.0.0 vilavpn5.xyz
+0.0.0.0 vilavpn6.xyz
+0.0.0.0 vilavpn7.xyz

@@ -1,0 +1,7 @@
+0.0.0.0 casarte.com
+0.0.0.0 ehaier.com
+0.0.0.0 haier.com
+0.0.0.0 haier.net
+0.0.0.0 haiercash.com
+0.0.0.0 haiersmarthomes.com
+0.0.0.0 leader.com.cn

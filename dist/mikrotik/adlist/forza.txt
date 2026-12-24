@@ -1,0 +1,5 @@
+0.0.0.0 forza.net
+0.0.0.0 forzamotorsport.net
+0.0.0.0 forzaracingchampionship.com
+0.0.0.0 forzarc.com
+0.0.0.0 prodforza.blob.core.windows.net

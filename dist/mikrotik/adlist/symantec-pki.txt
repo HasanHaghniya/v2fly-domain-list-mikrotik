@@ -1,0 +1,5 @@
+0.0.0.0 pki.symantec.com
+0.0.0.0 symauth.com
+0.0.0.0 symcb.com
+0.0.0.0 symcd.com
+0.0.0.0 ws.symantec.com

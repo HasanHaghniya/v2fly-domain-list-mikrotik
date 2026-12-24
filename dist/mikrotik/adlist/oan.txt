@@ -1,0 +1,5 @@
+0.0.0.0 aweencore.com
+0.0.0.0 awetv.com
+0.0.0.0 herringnetwork.com
+0.0.0.0 oanencore.com
+0.0.0.0 oann.com

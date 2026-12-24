@@ -1,0 +1,4 @@
+0.0.0.0 justmysocks.net
+0.0.0.0 justmysocks1.net
+0.0.0.0 justmysocks2.net
+0.0.0.0 justmysocks4.net

@@ -1,0 +1,2 @@
+0.0.0.0 k8s.io
+0.0.0.0 kubernetes.io

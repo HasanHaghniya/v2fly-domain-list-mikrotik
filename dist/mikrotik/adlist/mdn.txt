@@ -1,0 +1,9 @@
+0.0.0.0 developer.allizom.org
+0.0.0.0 developer.mozilla.org
+0.0.0.0 mdn.allizom.net
+0.0.0.0 mdn.dev
+0.0.0.0 mdn.mozilla.net
+0.0.0.0 mdn.mozillademos.org
+0.0.0.0 mdn.mozit.cloud
+0.0.0.0 mdnplay.dev
+0.0.0.0 mdnyalp.dev

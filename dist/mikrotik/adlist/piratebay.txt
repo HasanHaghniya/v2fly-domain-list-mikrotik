@@ -1,0 +1,4 @@
+0.0.0.0 apibay.org
+0.0.0.0 pirates-forum.org
+0.0.0.0 thepiratebay.org
+0.0.0.0 torrindex.net

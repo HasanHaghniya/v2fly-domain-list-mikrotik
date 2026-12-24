@@ -1,0 +1,5 @@
+0.0.0.0 buypass-ssl.com
+0.0.0.0 buypass.com
+0.0.0.0 buypass.no
+0.0.0.0 buypass.se
+0.0.0.0 minid.no

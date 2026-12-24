@@ -1,0 +1,2 @@
+0.0.0.0 manus.im
+0.0.0.0 manuscdn.com

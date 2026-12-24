@@ -1,0 +1,2 @@
+0.0.0.0 contentful.com
+0.0.0.0 ctfassets.net

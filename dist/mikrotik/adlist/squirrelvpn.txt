@@ -1,0 +1,2 @@
+0.0.0.0 squirrelgroup.net
+0.0.0.0 squirrelvpn.com

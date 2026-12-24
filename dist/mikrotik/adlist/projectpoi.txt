@@ -1,0 +1,4 @@
+0.0.0.0 poi.icu
+0.0.0.0 poi6.net
+0.0.0.0 poihub.com
+0.0.0.0 project-poi.com

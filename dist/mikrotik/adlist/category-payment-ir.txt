@@ -1,0 +1,17 @@
+0.0.0.0 asanpardakht.com
+0.0.0.0 asanpardakht.net
+0.0.0.0 behpardakht.com
+0.0.0.0 bitbarg.me
+0.0.0.0 iranicard.ir
+0.0.0.0 mydigipay.com
+0.0.0.0 pay.ir
+0.0.0.0 payping.ir
+0.0.0.0 pec.ir
+0.0.0.0 pep.co.ir
+0.0.0.0 sadadpsp.ir
+0.0.0.0 sep.ir
+0.0.0.0 shaparak.ir
+0.0.0.0 vandar.app
+0.0.0.0 vandar.io
+0.0.0.0 weswap.digital
+0.0.0.0 zarinpal.com

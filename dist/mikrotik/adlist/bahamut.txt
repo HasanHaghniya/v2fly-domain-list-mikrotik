@@ -1,0 +1,5 @@
+0.0.0.0 bahamut.akamaized.net
+0.0.0.0 bahamut.com.tw
+0.0.0.0 gamer-cds.cdn.hinet.net
+0.0.0.0 gamer.com.tw
+0.0.0.0 gamer2-cds.cdn.hinet.net

@@ -1,0 +1,8 @@
+0.0.0.0 gate.com
+0.0.0.0 gate.io
+0.0.0.0 gate.tv
+0.0.0.0 gateapi.io
+0.0.0.0 gatedata.org
+0.0.0.0 gateimg.com
+0.0.0.0 gateio.live
+0.0.0.0 gateio.services

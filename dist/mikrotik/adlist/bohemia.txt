@@ -1,0 +1,9 @@
+0.0.0.0 arma3.com
+0.0.0.0 armaplatform.com
+0.0.0.0 bistudio.com
+0.0.0.0 bohemia.net
+0.0.0.0 dayz.com
+0.0.0.0 makearmanotwar.com
+0.0.0.0 silicagame.com
+0.0.0.0 vigorgame.com
+0.0.0.0 ylands.com

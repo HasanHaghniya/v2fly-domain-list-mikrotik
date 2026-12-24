@@ -1,0 +1,7 @@
+0.0.0.0 douyu.com
+0.0.0.0 douyu.tv
+0.0.0.0 douyucdn.cn
+0.0.0.0 douyucdn2.cn
+0.0.0.0 douyuscdn.com
+0.0.0.0 douyutv.com
+0.0.0.0 edgesrv.com

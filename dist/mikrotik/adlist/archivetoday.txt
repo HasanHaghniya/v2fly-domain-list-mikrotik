@@ -1,0 +1,7 @@
+0.0.0.0 archive.fo
+0.0.0.0 archive.is
+0.0.0.0 archive.li
+0.0.0.0 archive.md
+0.0.0.0 archive.ph
+0.0.0.0 archive.today
+0.0.0.0 archive.vn

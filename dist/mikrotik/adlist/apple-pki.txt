@@ -1,0 +1,8 @@
+0.0.0.0 certs-lb.apple.com.akadns.net
+0.0.0.0 certs.apple.com
+0.0.0.0 crl-lb.apple.com.akadns.net
+0.0.0.0 crl.apple.com
+0.0.0.0 ocsp.apple.com
+0.0.0.0 ocsp2.apple.com
+0.0.0.0 valid.apple.com
+0.0.0.0 valid.origin-apple.com.akadns.net

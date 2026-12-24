@@ -1,0 +1,2 @@
+0.0.0.0 ltn.com.tw
+0.0.0.0 yes123.com.tw

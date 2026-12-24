@@ -1,0 +1,14 @@
+0.0.0.0 bitstream.com
+0.0.0.0 fontbook.com
+0.0.0.0 fontexplorerx.com
+0.0.0.0 fonts.com
+0.0.0.0 fonts.net
+0.0.0.0 fontshop-prod-responsive-images.s3.amazonaws.com
+0.0.0.0 fontshop.com
+0.0.0.0 fstopimages.com
+0.0.0.0 itcfonts.com
+0.0.0.0 linotype.com
+0.0.0.0 monotype.com
+0.0.0.0 monotypeimaging.com
+0.0.0.0 myfonts.com
+0.0.0.0 myfonts.net

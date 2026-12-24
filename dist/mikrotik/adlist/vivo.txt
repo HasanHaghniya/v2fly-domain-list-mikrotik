@@ -1,0 +1,8 @@
+0.0.0.0 blueos.com.cn
+0.0.0.0 budingscan.com
+0.0.0.0 iqoo.com
+0.0.0.0 vivo.cn
+0.0.0.0 vivo.com
+0.0.0.0 vivo.com.cn
+0.0.0.0 vivoglobal.com
+0.0.0.0 vvstc.com

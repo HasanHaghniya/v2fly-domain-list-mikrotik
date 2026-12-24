@@ -1,0 +1,2 @@
+0.0.0.0 adblockcdn.com
+0.0.0.0 getadblock.com

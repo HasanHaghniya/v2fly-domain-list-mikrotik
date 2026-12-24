@@ -1,0 +1,8 @@
+0.0.0.0 cbjq.com
+0.0.0.0 seasungames.cn
+0.0.0.0 seasungames.com
+0.0.0.0 seasunwbl.com
+0.0.0.0 testplus.cn
+0.0.0.0 xishanju.com
+0.0.0.0 xoyo.com
+0.0.0.0 xoyocdn.com

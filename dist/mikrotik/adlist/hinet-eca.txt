@@ -1,0 +1,5 @@
+0.0.0.0 eca.hinet.net
+0.0.0.0 gtlsca.nat.gov.tw
+0.0.0.0 pki.hinet.net
+0.0.0.0 publicca.hinet.net
+0.0.0.0 tls.hinet.net

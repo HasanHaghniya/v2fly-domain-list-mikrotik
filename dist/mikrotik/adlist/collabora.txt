@@ -1,0 +1,4 @@
+0.0.0.0 collabora.co.uk
+0.0.0.0 collabora.com
+0.0.0.0 collabora.org
+0.0.0.0 collaboraoffice.com

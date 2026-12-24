@@ -1,0 +1,8 @@
+0.0.0.0 acousticbrainz.org
+0.0.0.0 bookbrainz.org
+0.0.0.0 coverartarchive.org
+0.0.0.0 critiquebrainz.org
+0.0.0.0 listenbrainz.org
+0.0.0.0 messybrainz.org
+0.0.0.0 metabrainz.org
+0.0.0.0 musicbrainz.org

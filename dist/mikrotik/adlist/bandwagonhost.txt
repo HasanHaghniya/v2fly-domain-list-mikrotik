@@ -1,0 +1,7 @@
+0.0.0.0 bandwagonhost.com
+0.0.0.0 bwh1.net
+0.0.0.0 bwh8.net
+0.0.0.0 bwh81.net
+0.0.0.0 bwh88.net
+0.0.0.0 bwh89.net
+0.0.0.0 bwhstatus.com

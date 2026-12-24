@@ -1,0 +1,6 @@
+0.0.0.0 datayi.cn
+0.0.0.0 gio.ren
+0.0.0.0 giocdn.com
+0.0.0.0 growin.cn
+0.0.0.0 growingio.cn
+0.0.0.0 growingio.com

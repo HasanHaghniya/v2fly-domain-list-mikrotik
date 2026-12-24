@@ -1,0 +1,8 @@
+0.0.0.0 anydesk.com
+0.0.0.0 client-teamviewer-com.trafficmanager.net
+0.0.0.0 nomachine.com
+0.0.0.0 rustdesk.com
+0.0.0.0 teamviewer.cn
+0.0.0.0 teamviewer.com
+0.0.0.0 teamviewer.com.cdn.cloudflare.net
+0.0.0.0 teamviewer.us

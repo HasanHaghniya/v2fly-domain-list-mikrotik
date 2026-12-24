@@ -1,0 +1,4 @@
+0.0.0.0 adjust.com
+0.0.0.0 adjust.io
+0.0.0.0 adjust.net.in
+0.0.0.0 adjust.world

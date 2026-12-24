@@ -1,0 +1,14 @@
+0.0.0.0 beget.app
+0.0.0.0 beget.cloud
+0.0.0.0 beget.com
+0.0.0.0 beget.de
+0.0.0.0 beget.email
+0.0.0.0 beget.hosting
+0.0.0.0 beget.pro
+0.0.0.0 beget.ru
+0.0.0.0 beget.tech
+0.0.0.0 begetcdn.cloud
+0.0.0.0 beserver.ru
+0.0.0.0 bget.ru
+0.0.0.0 sprut.io
+0.0.0.0 xn--90aefb9d.xn--p1ai

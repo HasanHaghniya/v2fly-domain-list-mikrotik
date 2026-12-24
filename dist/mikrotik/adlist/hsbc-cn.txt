@@ -1,0 +1,3 @@
+0.0.0.0 hsbc.com.cn
+0.0.0.0 hsbcinsurance.com.cn
+0.0.0.0 hsbcqh.com.cn

@@ -1,0 +1,7 @@
+0.0.0.0 gepush.com
+0.0.0.0 getui.cn
+0.0.0.0 getui.com
+0.0.0.0 getui.net
+0.0.0.0 igehuo.com
+0.0.0.0 igetui.com
+0.0.0.0 igexin.com

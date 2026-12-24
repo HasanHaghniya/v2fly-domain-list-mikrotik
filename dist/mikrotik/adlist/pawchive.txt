@@ -1,0 +1,2 @@
+0.0.0.0 pawchive.pw
+0.0.0.0 pawchive.st

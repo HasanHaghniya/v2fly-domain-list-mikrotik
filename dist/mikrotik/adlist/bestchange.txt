@@ -1,0 +1,3 @@
+0.0.0.0 bestchange.com
+0.0.0.0 bestchange.net
+0.0.0.0 bestchange.ru

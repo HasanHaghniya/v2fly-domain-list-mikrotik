@@ -1,0 +1,6 @@
+0.0.0.0 callersbane.com
+0.0.0.0 minecraft-services.net
+0.0.0.0 minecraft.net
+0.0.0.0 minecraftservices.com
+0.0.0.0 minecraftshop.com
+0.0.0.0 mojang.com

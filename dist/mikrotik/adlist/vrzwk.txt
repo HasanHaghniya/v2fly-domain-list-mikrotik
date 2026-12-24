@@ -1,0 +1,4 @@
+0.0.0.0 vrzwk.cn
+0.0.0.0 vrzwk.com
+0.0.0.0 vrzwk.net
+0.0.0.0 vrzwk.top

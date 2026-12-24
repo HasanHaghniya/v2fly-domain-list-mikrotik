@@ -1,0 +1,8 @@
+0.0.0.0 hisense-home.com
+0.0.0.0 hisense.com
+0.0.0.0 hisensehitachi.com
+0.0.0.0 hisensekf.com
+0.0.0.0 hismarttv.com
+0.0.0.0 juhaokan.org
+0.0.0.0 ronshen.com.cn
+0.0.0.0 vidda.tv

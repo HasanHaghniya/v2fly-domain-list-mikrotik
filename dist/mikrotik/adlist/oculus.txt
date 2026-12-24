@@ -1,0 +1,17 @@
+0.0.0.0 binoculus.com
+0.0.0.0 buyoculus.com
+0.0.0.0 ocul.us
+0.0.0.0 oculus-china.com
+0.0.0.0 oculus.com
+0.0.0.0 oculus2014.com
+0.0.0.0 oculus3d.com
+0.0.0.0 oculusblog.com
+0.0.0.0 oculusbrand.com
+0.0.0.0 oculuscasino.net
+0.0.0.0 oculuscdn.com
+0.0.0.0 oculusconnect.com
+0.0.0.0 oculusdiving.com
+0.0.0.0 oculusforbusiness.com
+0.0.0.0 oculusrift.com
+0.0.0.0 oculusvr.com
+0.0.0.0 powersunitedvr.com

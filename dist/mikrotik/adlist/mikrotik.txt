@@ -1,0 +1,4 @@
+0.0.0.0 mikrotik.com
+0.0.0.0 mt.lv
+0.0.0.0 mynetname.net
+0.0.0.0 routerboard.com

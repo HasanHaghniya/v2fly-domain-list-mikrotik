@@ -1,0 +1,5 @@
+0.0.0.0 8btc.com
+0.0.0.0 bystack.com
+0.0.0.0 chainnode.com
+0.0.0.0 matpool.com
+0.0.0.0 matpool.net

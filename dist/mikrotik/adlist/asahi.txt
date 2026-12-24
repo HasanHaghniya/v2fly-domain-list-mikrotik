@@ -1,0 +1,7 @@
+0.0.0.0 aiasahi.jp
+0.0.0.0 asagaku.com
+0.0.0.0 asahi.com
+0.0.0.0 asahicom.jp
+0.0.0.0 asahishimbun.sc.omtrdc.net
+0.0.0.0 asakonet.co.jp
+0.0.0.0 nikkansports.com

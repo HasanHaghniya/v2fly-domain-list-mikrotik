@@ -1,0 +1,10 @@
+0.0.0.0 aitcfw.com
+0.0.0.0 aizgtc.com
+0.0.0.0 hangzhouyq.cn
+0.0.0.0 hangzhouyq.com
+0.0.0.0 zgxytc.com
+0.0.0.0 zgzsa.com
+0.0.0.0 zhonshian.cn
+0.0.0.0 zhonshian.com
+0.0.0.0 zhonshian.com.cn
+0.0.0.0 zjzsa.com

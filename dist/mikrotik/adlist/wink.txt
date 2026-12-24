@@ -1,0 +1,5 @@
+0.0.0.0 more.tv
+0.0.0.0 restream-media.net
+0.0.0.0 restream.ru
+0.0.0.0 wink.am
+0.0.0.0 wink.ru

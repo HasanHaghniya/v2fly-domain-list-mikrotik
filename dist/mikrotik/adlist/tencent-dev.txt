@@ -1,0 +1,15 @@
+0.0.0.0 cnb.cool
+0.0.0.0 cnb.space
+0.0.0.0 coding.me
+0.0.0.0 coding.net
+0.0.0.0 openmidas.com
+0.0.0.0 qq.design
+0.0.0.0 qqgamedesign.com
+0.0.0.0 tencent-cloud.cn
+0.0.0.0 tencent-cloud.com
+0.0.0.0 tencent.design
+0.0.0.0 tencentcloud.com
+0.0.0.0 tjstats.com
+0.0.0.0 wegamedeveloper.com
+0.0.0.0 weixinbridge.com
+0.0.0.0 weui.io

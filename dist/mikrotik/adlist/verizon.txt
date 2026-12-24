@@ -1,0 +1,15 @@
+0.0.0.0 oath.cloud
+0.0.0.0 oath.com
+0.0.0.0 ouroath.com
+0.0.0.0 static-verizon.com
+0.0.0.0 uplynk.com
+0.0.0.0 verizon.com
+0.0.0.0 verizon.net
+0.0.0.0 verizonbusinessfios.com
+0.0.0.0 verizondigitalmedia.com
+0.0.0.0 verizonenterprise.com
+0.0.0.0 verizonfios.com
+0.0.0.0 verizonmedia.com
+0.0.0.0 verizonwireless.com
+0.0.0.0 vzw.com
+0.0.0.0 xo.com

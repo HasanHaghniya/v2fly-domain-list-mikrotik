@@ -1,0 +1,14 @@
+0.0.0.0 acadn.cn
+0.0.0.0 acadn.com
+0.0.0.0 bbbcdns.com
+0.0.0.0 dlgslb.cn
+0.0.0.0 dlgslb.net
+0.0.0.0 dwion.com
+0.0.0.0 fastcdn.com
+0.0.0.0 fastcdn.com.cn
+0.0.0.0 flxdns.cn
+0.0.0.0 flxdns.com
+0.0.0.0 globalcdn.cn
+0.0.0.0 mcadn.cn
+0.0.0.0 tlgslb.cn
+0.0.0.0 tlgslb.com

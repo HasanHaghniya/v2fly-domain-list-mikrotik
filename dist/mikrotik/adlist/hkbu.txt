@@ -1,0 +1,3 @@
+0.0.0.0 hkbu.edu.hk
+0.0.0.0 hkbu.hk
+0.0.0.0 xn--pssu7ci3q5oge0ai91q.xn--j6w193g

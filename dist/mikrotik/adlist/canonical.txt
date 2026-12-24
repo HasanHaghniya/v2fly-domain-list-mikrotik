@@ -1,0 +1,12 @@
+0.0.0.0 canonical.com
+0.0.0.0 launchpad.net
+0.0.0.0 launchpadcontent.net
+0.0.0.0 launchpadlibrarian.com
+0.0.0.0 launchpadlibrarian.net
+0.0.0.0 launchpadlibrarian.org
+0.0.0.0 snapcraft.io
+0.0.0.0 snapstore.io
+0.0.0.0 ubuntu-touch.io
+0.0.0.0 ubuntu.com
+0.0.0.0 ubuntu.net
+0.0.0.0 ubuntuforums.org

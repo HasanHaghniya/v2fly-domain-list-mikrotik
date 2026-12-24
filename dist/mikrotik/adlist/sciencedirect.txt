@@ -1,0 +1,2 @@
+0.0.0.0 sciencedirect.com
+0.0.0.0 sciencedirectassets.com

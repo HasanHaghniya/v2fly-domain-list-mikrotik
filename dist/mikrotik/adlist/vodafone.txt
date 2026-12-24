@@ -1,0 +1,11 @@
+0.0.0.0 myvodafone.com.au
+0.0.0.0 myvodafone.com.ws
+0.0.0.0 vodafone.co.uk
+0.0.0.0 vodafone.com
+0.0.0.0 vodafone.com.au
+0.0.0.0 vodafone.com.tr
+0.0.0.0 vodafone.de
+0.0.0.0 vodafone.it
+0.0.0.0 vodafone.nl
+0.0.0.0 vodafoneziggo.nl
+0.0.0.0 ziggo.nl

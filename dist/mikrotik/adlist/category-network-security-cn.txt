@@ -1,0 +1,5 @@
+0.0.0.0 cnmstl.net
+0.0.0.0 fofa.so
+0.0.0.0 t00ls.cc
+0.0.0.0 t00ls.net
+0.0.0.0 tools.team

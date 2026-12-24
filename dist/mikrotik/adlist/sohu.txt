@@ -1,0 +1,17 @@
+0.0.0.0 17173.com
+0.0.0.0 17173cdn.com
+0.0.0.0 1y.com
+0.0.0.0 1ycdn.com
+0.0.0.0 56.com
+0.0.0.0 56img.com
+0.0.0.0 changyou.com
+0.0.0.0 cy.com
+0.0.0.0 focus-img.cn
+0.0.0.0 focus.cn
+0.0.0.0 itc.cn
+0.0.0.0 kuaizhan.com
+0.0.0.0 playcool.com
+0.0.0.0 sohu.com
+0.0.0.0 sohucs.com
+0.0.0.0 yeyou.com
+0.0.0.0 yeyoucdn.com

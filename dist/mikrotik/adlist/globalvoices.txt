@@ -1,0 +1,2 @@
+0.0.0.0 globalvoices.org
+0.0.0.0 globalvoicesonline.org

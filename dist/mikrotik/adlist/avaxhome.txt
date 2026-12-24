@@ -1,0 +1,7 @@
+0.0.0.0 avh.world
+0.0.0.0 avxde.org
+0.0.0.0 avxhm.is
+0.0.0.0 avxhm.se
+0.0.0.0 avxlive.icu
+0.0.0.0 xsava.xyz
+0.0.0.0 zavat.pw

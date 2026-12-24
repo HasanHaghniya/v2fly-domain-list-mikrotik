@@ -1,0 +1,2 @@
+0.0.0.0 boslife.biz
+0.0.0.0 boslife.net

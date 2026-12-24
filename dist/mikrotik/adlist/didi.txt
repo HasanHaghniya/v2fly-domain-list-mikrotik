@@ -1,0 +1,12 @@
+0.0.0.0 didi-food.com
+0.0.0.0 didi.cn
+0.0.0.0 didialift.com
+0.0.0.0 didiaustralia.blog
+0.0.0.0 didichuxing.com
+0.0.0.0 didiglobal.com
+0.0.0.0 didimobility.co.jp
+0.0.0.0 didistatic.com
+0.0.0.0 diditaxi.com.cn
+0.0.0.0 hongyibo.com.cn
+0.0.0.0 udache.com
+0.0.0.0 xiaojukeji.com

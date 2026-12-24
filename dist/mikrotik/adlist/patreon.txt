@@ -1,0 +1,4 @@
+0.0.0.0 live-patreon-marketing.pantheonsite.io
+0.0.0.0 patreon.com
+0.0.0.0 patreoncommunity.com
+0.0.0.0 patreonusercontent.com

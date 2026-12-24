@@ -1,0 +1,6 @@
+0.0.0.0 glitchwave.com
+0.0.0.0 rateyourmusic.com
+0.0.0.0 rym.fm
+0.0.0.0 snmc.io
+0.0.0.0 sonematic.net
+0.0.0.0 sonemic.com

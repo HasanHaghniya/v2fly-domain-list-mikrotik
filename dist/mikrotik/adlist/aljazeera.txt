@@ -1,0 +1,7 @@
+0.0.0.0 ajplus.net
+0.0.0.0 aljazeera.com
+0.0.0.0 aljazeera.net
+0.0.0.0 palestineremix.com
+0.0.0.0 sarajevopodopsadom.com
+0.0.0.0 srebrenica360.com
+0.0.0.0 syhacked.com

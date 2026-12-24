@@ -1,0 +1,4 @@
+0.0.0.0 dcard.cc
+0.0.0.0 dcard.io
+0.0.0.0 dcard.link
+0.0.0.0 dcard.tw

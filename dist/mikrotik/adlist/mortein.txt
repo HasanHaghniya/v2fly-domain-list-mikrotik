@@ -1,0 +1,11 @@
+0.0.0.0 mortein.cn
+0.0.0.0 mortein.co.in
+0.0.0.0 mortein.co.nz
+0.0.0.0 mortein.co.za
+0.0.0.0 mortein.com
+0.0.0.0 mortein.com.au
+0.0.0.0 mortein.com.br
+0.0.0.0 mortein.com.ng
+0.0.0.0 mortein.com.pk
+0.0.0.0 morteincam.com
+0.0.0.0 pifpafarabia.com

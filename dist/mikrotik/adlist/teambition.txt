@@ -1,0 +1,3 @@
+0.0.0.0 teambition.com
+0.0.0.0 teambition.net
+0.0.0.0 teambitionapis.com

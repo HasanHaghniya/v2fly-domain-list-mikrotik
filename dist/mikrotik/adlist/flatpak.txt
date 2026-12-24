@@ -1,0 +1,2 @@
+0.0.0.0 flathub.org
+0.0.0.0 flatpak.org

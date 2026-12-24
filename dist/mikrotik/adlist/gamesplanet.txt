@@ -1,0 +1,3 @@
+0.0.0.0 gamesplanet.com
+0.0.0.0 gametap.com
+0.0.0.0 gpstatic.com

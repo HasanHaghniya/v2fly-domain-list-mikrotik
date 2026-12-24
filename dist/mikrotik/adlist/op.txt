@@ -1,0 +1,2 @@
+0.0.0.0 op.gg
+0.0.0.0 opgg-static.akamaized.net

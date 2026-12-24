@@ -1,0 +1,2 @@
+0.0.0.0 cnb.cool
+0.0.0.0 cnb.space

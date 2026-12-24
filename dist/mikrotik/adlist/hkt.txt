@@ -1,0 +1,12 @@
+0.0.0.0 1010.com.hk
+0.0.0.0 esmarthealth.com
+0.0.0.0 hkcsl.com
+0.0.0.0 hkt-enterprise.com
+0.0.0.0 hkt-eye.com
+0.0.0.0 hkt.com
+0.0.0.0 hkteducation.com
+0.0.0.0 hktpremier.com
+0.0.0.0 hktshop.com
+0.0.0.0 netvigator.com
+0.0.0.0 theclub.com.hk
+0.0.0.0 uhub.com

@@ -1,0 +1,4 @@
+0.0.0.0 avito.com
+0.0.0.0 avito.ru
+0.0.0.0 avito.st
+0.0.0.0 avito.tech

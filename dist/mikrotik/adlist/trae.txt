@@ -1,0 +1,12 @@
+0.0.0.0 doudou.com
+0.0.0.0 marscode.cn
+0.0.0.0 marscode.com.cn
+0.0.0.0 mcbaas.work
+0.0.0.0 mcdemo.show
+0.0.0.0 mchost.guru
+0.0.0.0 mcprev.cn
+0.0.0.0 tcwqqdy.guru
+0.0.0.0 trae.cn
+0.0.0.0 trae.com.cn
+0.0.0.0 trae.guru
+0.0.0.0 yoma.cn

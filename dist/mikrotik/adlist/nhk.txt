@@ -1,0 +1,3 @@
+0.0.0.0 nhk.jp
+0.0.0.0 nhk.or.jp
+0.0.0.0 nhkworld.jp

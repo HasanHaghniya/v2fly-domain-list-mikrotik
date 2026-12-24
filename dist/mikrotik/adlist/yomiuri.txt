@@ -1,0 +1,13 @@
+0.0.0.0 chuokoron.jp
+0.0.0.0 fujinkoron.jp
+0.0.0.0 hochi.news
+0.0.0.0 ryokoyomiuri.co.jp
+0.0.0.0 the-japan-news.com
+0.0.0.0 ync.ne.jp
+0.0.0.0 yomikyo.or.jp
+0.0.0.0 yomilogi.com
+0.0.0.0 yomiuri-johkai.co.jp
+0.0.0.0 yomiuri-ryokou.co.jp
+0.0.0.0 yomiuri-shimbun.pressreader.com
+0.0.0.0 yomiuri-systec.co.jp
+0.0.0.0 yomiuri.co.jp

@@ -1,0 +1,2 @@
+0.0.0.0 illgames.jp
+0.0.0.0 japan-illgames.com

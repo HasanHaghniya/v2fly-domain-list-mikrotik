@@ -1,0 +1,6 @@
+0.0.0.0 cht.com.tw
+0.0.0.0 chtf.org.tw
+0.0.0.0 emome.net
+0.0.0.0 gtlsca.nat.gov.tw
+0.0.0.0 hinet.net
+0.0.0.0 xuite.net

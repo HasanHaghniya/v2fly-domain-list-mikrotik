@@ -1,0 +1,3 @@
+0.0.0.0 scp-wiki.net
+0.0.0.0 scpdb.org
+0.0.0.0 scpwiki.com

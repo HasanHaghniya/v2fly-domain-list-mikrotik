@@ -1,0 +1,8 @@
+0.0.0.0 dazn-api.com
+0.0.0.0 dazn.com
+0.0.0.0 dazndn.com
+0.0.0.0 daznfeeds.com
+0.0.0.0 daznplayer.com
+0.0.0.0 daznservices.com
+0.0.0.0 indazn.com
+0.0.0.0 indaznlab.com

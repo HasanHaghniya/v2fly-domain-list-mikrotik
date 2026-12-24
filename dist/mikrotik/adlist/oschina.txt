@@ -1,0 +1,5 @@
+0.0.0.0 gitee.com
+0.0.0.0 gitee.io
+0.0.0.0 giteeusercontent.com
+0.0.0.0 moark.com
+0.0.0.0 oschina.net

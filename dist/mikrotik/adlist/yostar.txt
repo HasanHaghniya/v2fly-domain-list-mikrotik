@@ -1,0 +1,9 @@
+0.0.0.0 stargazer-games.com
+0.0.0.0 stellasora.global
+0.0.0.0 stellasora.jp
+0.0.0.0 yo-star.com
+0.0.0.0 yostar-pictures.co.jp
+0.0.0.0 yostar.cn
+0.0.0.0 yostar.co.jp
+0.0.0.0 yostar.net
+0.0.0.0 yostarplat.com

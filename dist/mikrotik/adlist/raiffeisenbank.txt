@@ -1,0 +1,16 @@
+0.0.0.0 aval.ua
+0.0.0.0 priorbank.by
+0.0.0.0 raiffeisen-kosovo.com
+0.0.0.0 raiffeisen-media.ru
+0.0.0.0 raiffeisen.al
+0.0.0.0 raiffeisen.hu
+0.0.0.0 raiffeisen.ro
+0.0.0.0 raiffeisen.ru
+0.0.0.0 raiffeisen.ua
+0.0.0.0 raiffeisenbank.ba
+0.0.0.0 raiffeisenbank.rs
+0.0.0.0 rb.cz
+0.0.0.0 rba.hr
+0.0.0.0 rbinternational.com
+0.0.0.0 rzb.at
+0.0.0.0 tatrabanka.sk

@@ -1,0 +1,15 @@
+0.0.0.0 digi-kala.com
+0.0.0.0 digikala.com
+0.0.0.0 digikalabusiness.com
+0.0.0.0 digikalajet.com
+0.0.0.0 digistyle.com
+0.0.0.0 divar.cloud
+0.0.0.0 divar.ir
+0.0.0.0 divarcdn.com
+0.0.0.0 emalls.ir
+0.0.0.0 esam.ir
+0.0.0.0 janebi.com
+0.0.0.0 janebi.ir
+0.0.0.0 sheypoor.com
+0.0.0.0 torob.com
+0.0.0.0 zanbil.ir

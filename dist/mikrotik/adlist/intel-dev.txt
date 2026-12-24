@@ -1,0 +1,17 @@
+0.0.0.0 01.org
+0.0.0.0 acpica.com
+0.0.0.0 clearlinux.org
+0.0.0.0 hyperscan.io
+0.0.0.0 intellinuxgraphics.com
+0.0.0.0 intellinuxgraphics.net
+0.0.0.0 oneapi.com
+0.0.0.0 oneapi.io
+0.0.0.0 opencas.io
+0.0.0.0 opendroneid.org
+0.0.0.0 openvino.ai
+0.0.0.0 openvinotoolkit.org
+0.0.0.0 ospray.net
+0.0.0.0 ospray.org
+0.0.0.0 renderingtoolkit.org
+0.0.0.0 snap-telemetry.io
+0.0.0.0 universalscalablefirmware.org

@@ -1,0 +1,9 @@
+0.0.0.0 baishan.com
+0.0.0.0 baishancdnx.cn
+0.0.0.0 baishancloud.com
+0.0.0.0 bsclink.cn
+0.0.0.0 qingcdn.com
+0.0.0.0 saxyit.com
+0.0.0.0 trpcdn.com
+0.0.0.0 trpcdn.net
+0.0.0.0 yundun.com

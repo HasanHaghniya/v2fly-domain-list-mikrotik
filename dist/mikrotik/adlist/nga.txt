@@ -1,0 +1,4 @@
+0.0.0.0 178.com
+0.0.0.0 nga.cn
+0.0.0.0 ngabbs.com
+0.0.0.0 ngacn.cc

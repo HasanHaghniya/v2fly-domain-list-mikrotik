@@ -1,0 +1,12 @@
+0.0.0.0 drweb-av.de
+0.0.0.0 drweb-av.es
+0.0.0.0 drweb-av.it
+0.0.0.0 drweb-av.pl
+0.0.0.0 drweb.by
+0.0.0.0 drweb.cn
+0.0.0.0 drweb.co.jp
+0.0.0.0 drweb.com
+0.0.0.0 drweb.fr
+0.0.0.0 drweb.kz
+0.0.0.0 drweb.ru
+0.0.0.0 drweb.uz

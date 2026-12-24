@@ -1,0 +1,5 @@
+0.0.0.0 camcard.com
+0.0.0.0 camscanner.com
+0.0.0.0 intsig.com
+0.0.0.0 intsig.net
+0.0.0.0 qixin.com

@@ -1,0 +1,12 @@
+0.0.0.0 amp.akamaized.net
+0.0.0.0 amp.dev
+0.0.0.0 ampproject.com
+0.0.0.0 ampproject.net
+0.0.0.0 ampproject.org
+0.0.0.0 electronjs.org
+0.0.0.0 jquery.com
+0.0.0.0 jquerymobile.com
+0.0.0.0 jqueryui.com
+0.0.0.0 mochajs.org
+0.0.0.0 nodejs.org
+0.0.0.0 openjsf.org

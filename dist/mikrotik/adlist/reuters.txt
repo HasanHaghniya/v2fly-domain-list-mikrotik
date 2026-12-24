@@ -1,0 +1,4 @@
+0.0.0.0 reut.rs
+0.0.0.0 reuters.com
+0.0.0.0 reuters.tv
+0.0.0.0 reutersmedia.net

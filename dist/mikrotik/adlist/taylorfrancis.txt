@@ -1,0 +1,4 @@
+0.0.0.0 tandf.co.uk
+0.0.0.0 tandfonline.com
+0.0.0.0 taylorandfrancis.com
+0.0.0.0 taylorfrancis.com

@@ -1,0 +1,15 @@
+0.0.0.0 bps-sberbank.by
+0.0.0.0 cplsb.ru
+0.0.0.0 sber-bank.by
+0.0.0.0 sber.ru
+0.0.0.0 sberbank.com
+0.0.0.0 sberbank.ru
+0.0.0.0 sberspasibo.ru
+0.0.0.0 sbrf.ru
+0.0.0.0 spasibo.digital
+0.0.0.0 spasibo.market
+0.0.0.0 spasibobonus.ru
+0.0.0.0 spasibosb.ru
+0.0.0.0 spasibosberbank.ru
+0.0.0.0 yookassa.ru
+0.0.0.0 yoomoney.ru

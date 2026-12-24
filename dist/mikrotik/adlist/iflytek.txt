@@ -1,0 +1,11 @@
+0.0.0.0 changyan.com
+0.0.0.0 ets100.com
+0.0.0.0 iflyink.com
+0.0.0.0 iflyrec.com
+0.0.0.0 iflysec.com
+0.0.0.0 iflytek.com
+0.0.0.0 voicecloud.cn
+0.0.0.0 xfyun.cn
+0.0.0.0 xunfei.cn
+0.0.0.0 xunfeixxj.com
+0.0.0.0 zhixue.com

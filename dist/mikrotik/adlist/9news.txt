@@ -1,0 +1,14 @@
+0.0.0.0 9cdn.net
+0.0.0.0 9nation.com.au
+0.0.0.0 9news.com.au
+0.0.0.0 9now.com.au
+0.0.0.0 freeviewplus.net.au
+0.0.0.0 mi9.com.au
+0.0.0.0 mi9cdn.com
+0.0.0.0 nine.com.au
+0.0.0.0 nineentertainment.com.au
+0.0.0.0 nineentertainmentco.com.au
+0.0.0.0 ninemediaroom.com.au
+0.0.0.0 ninemsn.com.au
+0.0.0.0 static9.net.au
+0.0.0.0 yourtv.com.au

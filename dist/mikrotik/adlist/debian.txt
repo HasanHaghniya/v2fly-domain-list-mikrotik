@@ -1,0 +1,3 @@
+0.0.0.0 debian.map.fastlydns.net
+0.0.0.0 debian.org
+0.0.0.0 dotdeb.org

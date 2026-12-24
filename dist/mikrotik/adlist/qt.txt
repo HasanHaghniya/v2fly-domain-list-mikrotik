@@ -1,0 +1,2 @@
+0.0.0.0 qt-project.org
+0.0.0.0 qt.io

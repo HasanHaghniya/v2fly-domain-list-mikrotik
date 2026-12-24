@@ -1,0 +1,8 @@
+0.0.0.0 myshopify.com
+0.0.0.0 shop.app
+0.0.0.0 shopify.com
+0.0.0.0 shopify.dev
+0.0.0.0 shopifycdn.com
+0.0.0.0 shopifycloud.com
+0.0.0.0 shopifystatus.com
+0.0.0.0 shopifysvc.com

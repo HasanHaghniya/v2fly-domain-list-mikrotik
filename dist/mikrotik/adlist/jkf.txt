@@ -1,0 +1,5 @@
+0.0.0.0 jkf.net
+0.0.0.0 jkface.net
+0.0.0.0 jkforum.net
+0.0.0.0 jr24h.com
+0.0.0.0 jvid.com

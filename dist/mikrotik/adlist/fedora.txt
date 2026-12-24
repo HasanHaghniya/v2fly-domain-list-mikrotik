@@ -1,0 +1,6 @@
+0.0.0.0 fedoraforum.org
+0.0.0.0 fedorainfracloud.org
+0.0.0.0 fedoramagazine.org
+0.0.0.0 fedorapeople.org
+0.0.0.0 fedoraproject.org
+0.0.0.0 getfedora.org

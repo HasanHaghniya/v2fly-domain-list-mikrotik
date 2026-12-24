@@ -1,0 +1,2 @@
+0.0.0.0 applepodcasts.com
+0.0.0.0 podcasts.apple.com

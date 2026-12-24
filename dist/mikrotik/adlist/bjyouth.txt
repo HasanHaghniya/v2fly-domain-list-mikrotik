@@ -1,0 +1,4 @@
+0.0.0.0 bjyouth.gov.cn
+0.0.0.0 bjyouth.net
+0.0.0.0 sqqnh.cn
+0.0.0.0 sqqnh.org

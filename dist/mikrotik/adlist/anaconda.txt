@@ -1,0 +1,4 @@
+0.0.0.0 anaconda.cloud
+0.0.0.0 anaconda.com
+0.0.0.0 anaconda.org
+0.0.0.0 conda.io

@@ -1,0 +1,3 @@
+0.0.0.0 koowo.cn
+0.0.0.0 koowo.com
+0.0.0.0 kuwo.cn

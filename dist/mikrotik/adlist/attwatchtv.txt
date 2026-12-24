@@ -1,0 +1,5 @@
+0.0.0.0 att.tv
+0.0.0.0 atttvnow.com
+0.0.0.0 attwatchtv.com
+0.0.0.0 dtvce.com
+0.0.0.0 nettyinternet.com

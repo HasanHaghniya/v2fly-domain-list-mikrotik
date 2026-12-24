@@ -1,0 +1,13 @@
+0.0.0.0 betboom.ru
+0.0.0.0 bk6bba-resources.com
+0.0.0.0 bk6bba-resources.ru
+0.0.0.0 fon.bet
+0.0.0.0 fon.promo
+0.0.0.0 ligadobra.ru
+0.0.0.0 ligastavok-csr.ru
+0.0.0.0 ligastavok.ru
+0.0.0.0 mobile-bb.com
+0.0.0.0 sozvezdie-dobra.ru
+0.0.0.0 win-line.ru
+0.0.0.0 winline.ru
+0.0.0.0 winlinebet.ru

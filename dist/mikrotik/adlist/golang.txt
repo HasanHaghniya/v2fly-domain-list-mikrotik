@@ -1,0 +1,8 @@
+0.0.0.0 go-lang.com
+0.0.0.0 go-lang.net
+0.0.0.0 go-lang.org
+0.0.0.0 go.dev
+0.0.0.0 godoc.org
+0.0.0.0 golang.com
+0.0.0.0 golang.net
+0.0.0.0 golang.org

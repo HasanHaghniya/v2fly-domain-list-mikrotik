@@ -1,0 +1,9 @@
+0.0.0.0 dev-guardianapis.com
+0.0.0.0 dev-theguardian.com
+0.0.0.0 gu-web.net
+0.0.0.0 guardianapis.com
+0.0.0.0 guardianapps.co.uk
+0.0.0.0 guim.co.uk
+0.0.0.0 guimcode.co.uk
+0.0.0.0 theguardian.com
+0.0.0.0 theguardiandns.com

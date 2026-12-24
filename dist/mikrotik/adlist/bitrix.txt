@@ -1,0 +1,11 @@
+0.0.0.0 1c-bitrix.ru
+0.0.0.0 bitrix.info
+0.0.0.0 bitrix24.com
+0.0.0.0 bitrix24.net
+0.0.0.0 bitrix24.ru
+0.0.0.0 bitrix24.tech
+0.0.0.0 bitrix24public.com
+0.0.0.0 bitrix24shop.ru
+0.0.0.0 bitrix24site.ru
+0.0.0.0 bitrixphone.com
+0.0.0.0 bitrixsoft.com

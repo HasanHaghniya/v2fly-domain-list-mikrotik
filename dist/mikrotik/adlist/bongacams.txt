@@ -1,0 +1,5 @@
+0.0.0.0 bcicdn.com
+0.0.0.0 bcrncdn.com
+0.0.0.0 bcvcdn.com
+0.0.0.0 bgicdn.com
+0.0.0.0 bongacams.com

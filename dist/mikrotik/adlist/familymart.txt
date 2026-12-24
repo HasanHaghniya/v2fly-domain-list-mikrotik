@@ -1,0 +1,7 @@
+0.0.0.0 famifun.com.tw
+0.0.0.0 family.co.jp
+0.0.0.0 family.com.tw
+0.0.0.0 familymart.com.cn
+0.0.0.0 familymart.com.my
+0.0.0.0 familymart.com.ph
+0.0.0.0 famima.vn

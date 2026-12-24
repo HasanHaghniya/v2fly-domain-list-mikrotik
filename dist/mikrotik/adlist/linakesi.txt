@@ -1,0 +1,4 @@
+0.0.0.0 heiyu.space
+0.0.0.0 lazycat.cloud
+0.0.0.0 linakesi.cn
+0.0.0.0 linakesi.com

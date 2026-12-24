@@ -1,0 +1,5 @@
+0.0.0.0 calorietech.com
+0.0.0.0 gotokeep.com
+0.0.0.0 keep.com
+0.0.0.0 keep.com.cn
+0.0.0.0 keepcdn.com

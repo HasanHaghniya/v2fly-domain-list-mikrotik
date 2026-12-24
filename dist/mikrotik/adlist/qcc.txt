@@ -1,0 +1,2 @@
+0.0.0.0 qcc.com
+0.0.0.0 qichacha.com

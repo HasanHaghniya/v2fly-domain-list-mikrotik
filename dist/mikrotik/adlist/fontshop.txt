@@ -1,0 +1,4 @@
+0.0.0.0 fontbook.com
+0.0.0.0 fontshop-prod-responsive-images.s3.amazonaws.com
+0.0.0.0 fontshop.com
+0.0.0.0 fstopimages.com

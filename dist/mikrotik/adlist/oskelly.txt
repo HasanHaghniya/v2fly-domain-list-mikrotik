@@ -1,0 +1,2 @@
+0.0.0.0 oskelly.co
+0.0.0.0 oskelly.ru

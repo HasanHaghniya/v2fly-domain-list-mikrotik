@@ -1,0 +1,6 @@
+0.0.0.0 s-bid.rmp.rakuten.com
+0.0.0.0 vbcdn.com
+0.0.0.0 vbcdn.net
+0.0.0.0 viber.co
+0.0.0.0 viber.com
+0.0.0.0 viber.me

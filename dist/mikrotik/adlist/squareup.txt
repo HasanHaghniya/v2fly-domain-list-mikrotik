@@ -1,0 +1,12 @@
+0.0.0.0 cash.app
+0.0.0.0 cashbycashapp.com
+0.0.0.0 gosq.co
+0.0.0.0 gosq.com
+0.0.0.0 issquaredown.com
+0.0.0.0 issquareup.com
+0.0.0.0 mkt.com
+0.0.0.0 sellercommunity.com
+0.0.0.0 squarecapital.com
+0.0.0.0 squarecdn.com
+0.0.0.0 squarecloudservices.com
+0.0.0.0 squareup.com

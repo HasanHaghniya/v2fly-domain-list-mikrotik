@@ -1,0 +1,3 @@
+0.0.0.0 certum.pl
+0.0.0.0 ocsp-certum.com
+0.0.0.0 ocsp-responder.com

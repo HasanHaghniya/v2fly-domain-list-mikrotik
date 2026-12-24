@@ -1,0 +1,4 @@
+0.0.0.0 btt804.com
+0.0.0.0 btt904.com
+0.0.0.0 bttzyw.com
+0.0.0.0 bttzyw.net

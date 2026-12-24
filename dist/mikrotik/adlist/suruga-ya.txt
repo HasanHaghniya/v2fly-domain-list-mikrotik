@@ -1,0 +1,2 @@
+0.0.0.0 suruga-ya.com
+0.0.0.0 suruga-ya.jp

@@ -1,0 +1,5 @@
+0.0.0.0 apple-relay.apple.com
+0.0.0.0 apple-relay.cloudflare.com
+0.0.0.0 apple-relay.fastly-edge.com
+0.0.0.0 apple-relay.mask.apple-dns.net
+0.0.0.0 gspe1-ssl.ls.apple.com

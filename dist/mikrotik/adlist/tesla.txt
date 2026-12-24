@@ -1,0 +1,11 @@
+0.0.0.0 solarcity.com
+0.0.0.0 tesla.cn
+0.0.0.0 tesla.com
+0.0.0.0 tesla.com.cn
+0.0.0.0 tesla.services
+0.0.0.0 teslaenergy.services
+0.0.0.0 teslamotors.cn
+0.0.0.0 teslamotors.com
+0.0.0.0 teslamotors.com.cn
+0.0.0.0 teslazta.net
+0.0.0.0 ts.la

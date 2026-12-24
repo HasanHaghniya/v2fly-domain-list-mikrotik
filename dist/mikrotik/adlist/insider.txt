@@ -1,0 +1,16 @@
+0.0.0.0 businessinsider.co.za
+0.0.0.0 businessinsider.com
+0.0.0.0 businessinsider.com.au
+0.0.0.0 businessinsider.com.pl
+0.0.0.0 businessinsider.de
+0.0.0.0 businessinsider.es
+0.0.0.0 businessinsider.fr
+0.0.0.0 businessinsider.in
+0.0.0.0 businessinsider.jp
+0.0.0.0 businessinsider.mx
+0.0.0.0 businessinsider.my
+0.0.0.0 businessinsider.nl
+0.0.0.0 businessinsider.sg
+0.0.0.0 insider-intelligence.com
+0.0.0.0 insider.com
+0.0.0.0 insiderintelligence.com

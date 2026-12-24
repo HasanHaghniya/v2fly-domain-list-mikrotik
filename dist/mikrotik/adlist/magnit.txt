@@ -1,0 +1,4 @@
+0.0.0.0 kazanexpress.ru
+0.0.0.0 magnit.com
+0.0.0.0 magnit.ru
+0.0.0.0 mm.ru

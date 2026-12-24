@@ -1,0 +1,11 @@
+0.0.0.0 slack-core.com
+0.0.0.0 slack-edge.com
+0.0.0.0 slack-files.com
+0.0.0.0 slack-imgs.com
+0.0.0.0 slack-msgs.com
+0.0.0.0 slack-redir.net
+0.0.0.0 slack.com
+0.0.0.0 slackb.com
+0.0.0.0 slackcertified.com
+0.0.0.0 slackdemo.com
+0.0.0.0 slackhq.com

@@ -1,0 +1,5 @@
+0.0.0.0 dogatch.jp
+0.0.0.0 gorin.jp
+0.0.0.0 screens-lab.jp
+0.0.0.0 tver.co.jp
+0.0.0.0 tver.jp

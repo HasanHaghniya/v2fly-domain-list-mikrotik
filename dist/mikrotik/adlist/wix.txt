@@ -1,0 +1,9 @@
+0.0.0.0 editorx.com
+0.0.0.0 parastorage.com
+0.0.0.0 wix-code.com
+0.0.0.0 wix.com
+0.0.0.0 wixanswers.com
+0.0.0.0 wixapps.net
+0.0.0.0 wixmp.com
+0.0.0.0 wixsite.com
+0.0.0.0 wixstatic.com

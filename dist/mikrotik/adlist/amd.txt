@@ -1,0 +1,5 @@
+0.0.0.0 amd.com
+0.0.0.0 amd.com.cn
+0.0.0.0 amdfanstore.com
+0.0.0.0 amdgaming.com
+0.0.0.0 radeon.com

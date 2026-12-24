@@ -1,0 +1,9 @@
+0.0.0.0 affirmtrust.com
+0.0.0.0 atos.net
+0.0.0.0 certificat2.com
+0.0.0.0 entrust.cn
+0.0.0.0 entrust.com
+0.0.0.0 entrust.net
+0.0.0.0 entrustdatacard.com
+0.0.0.0 myatos.net
+0.0.0.0 trendmicro.com

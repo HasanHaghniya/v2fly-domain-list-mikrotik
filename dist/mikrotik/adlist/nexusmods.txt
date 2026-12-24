@@ -1,0 +1,2 @@
+0.0.0.0 nexus-cdn.com
+0.0.0.0 nexusmods.com

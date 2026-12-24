@@ -1,0 +1,3 @@
+0.0.0.0 myteamspeak.com
+0.0.0.0 teamspeak-services.com
+0.0.0.0 teamspeak.com

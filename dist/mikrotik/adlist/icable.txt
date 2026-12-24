@@ -1,0 +1,6 @@
+0.0.0.0 cabletv.com.hk
+0.0.0.0 fantv.hk
+0.0.0.0 hkopentv.com
+0.0.0.0 hoy.tv
+0.0.0.0 i-cable.com
+0.0.0.0 i-cablecomm.com

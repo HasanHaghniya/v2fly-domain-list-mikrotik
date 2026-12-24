@@ -1,0 +1,4 @@
+0.0.0.0 wisecoin.com
+0.0.0.0 wiseid.com
+0.0.0.0 wisekey.com
+0.0.0.0 wisekey.com.hk

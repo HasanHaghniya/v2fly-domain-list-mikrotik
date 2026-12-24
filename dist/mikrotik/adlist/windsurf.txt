@@ -1,0 +1,4 @@
+0.0.0.0 codeium.com
+0.0.0.0 codeiumdata.com
+0.0.0.0 windsurf.build
+0.0.0.0 windsurf.com

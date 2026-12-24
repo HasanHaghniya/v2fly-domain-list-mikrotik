@@ -1,0 +1,2 @@
+0.0.0.0 realtype.co.jp
+0.0.0.0 realtype.jp

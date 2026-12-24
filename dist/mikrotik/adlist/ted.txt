@@ -1,0 +1,2 @@
+0.0.0.0 ted.com
+0.0.0.0 tedcdn.com

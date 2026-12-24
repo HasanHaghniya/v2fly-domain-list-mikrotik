@@ -1,0 +1,5 @@
+0.0.0.0 cpce-polyu.edu.hk
+0.0.0.0 hkcc-polyu.edu.hk
+0.0.0.0 polyu.edu.hk
+0.0.0.0 polyu.hk
+0.0.0.0 speed-polyu.edu.hk

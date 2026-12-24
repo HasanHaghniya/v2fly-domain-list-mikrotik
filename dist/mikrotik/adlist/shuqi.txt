@@ -1,0 +1,11 @@
+0.0.0.0 11222.cn
+0.0.0.0 aliwx.com.cn
+0.0.0.0 aliwx.net
+0.0.0.0 ishuqi.com
+0.0.0.0 newstjk.com
+0.0.0.0 shuqi.com
+0.0.0.0 shuqiapi.com
+0.0.0.0 shuqiread.com
+0.0.0.0 shuqireader.com
+0.0.0.0 shuqistat.com
+0.0.0.0 sqreader.com

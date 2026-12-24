@@ -1,0 +1,4 @@
+0.0.0.0 barrons-advisor.com
+0.0.0.0 barrons-conferences.com
+0.0.0.0 barrons.com
+0.0.0.0 wsjbarrons.com

@@ -1,0 +1,4 @@
+0.0.0.0 gimy.cc
+0.0.0.0 gimy.co
+0.0.0.0 gimy.to
+0.0.0.0 gimy.tv

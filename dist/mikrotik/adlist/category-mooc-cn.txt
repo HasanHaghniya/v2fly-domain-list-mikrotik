@@ -1,0 +1,11 @@
+0.0.0.0 chinesemooc.org
+0.0.0.0 cnmooc.org
+0.0.0.0 icourse163.org
+0.0.0.0 icourses.cn
+0.0.0.0 icve.com.cn
+0.0.0.0 mooc.cn
+0.0.0.0 moocs.unipus.cn
+0.0.0.0 opencourse.pku.edu.cn
+0.0.0.0 openlearning.com
+0.0.0.0 pmphmooc.com
+0.0.0.0 study.163.com

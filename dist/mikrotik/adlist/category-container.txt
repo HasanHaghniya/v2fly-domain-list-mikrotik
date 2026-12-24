@@ -1,0 +1,9 @@
+0.0.0.0 azurecr.io
+0.0.0.0 docker.io
+0.0.0.0 ecr.aws
+0.0.0.0 gcr.io
+0.0.0.0 ghcr.io
+0.0.0.0 mcr.microsoft.com
+0.0.0.0 quay.io
+0.0.0.0 registry.gitlab.com
+0.0.0.0 registry.k8s.io

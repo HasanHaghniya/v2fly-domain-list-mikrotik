@@ -1,0 +1,3 @@
+0.0.0.0 fibank.bg
+0.0.0.0 meawallet.app
+0.0.0.0 myfin.bg

@@ -1,0 +1,3 @@
+0.0.0.0 aparat.com
+0.0.0.0 aparatkids.com
+0.0.0.0 aparatsport.com

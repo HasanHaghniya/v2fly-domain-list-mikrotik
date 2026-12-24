@@ -1,0 +1,2 @@
+0.0.0.0 nutaku.com
+0.0.0.0 nutaku.net

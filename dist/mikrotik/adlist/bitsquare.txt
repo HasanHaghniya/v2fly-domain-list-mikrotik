@@ -1,0 +1,3 @@
+0.0.0.0 bisq.io
+0.0.0.0 bisq.network
+0.0.0.0 bitsquare.io

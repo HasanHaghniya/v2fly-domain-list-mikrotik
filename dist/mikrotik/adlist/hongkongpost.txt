@@ -1,0 +1,2 @@
+0.0.0.0 ecert.gov.hk
+0.0.0.0 hongkongpost.gov.hk

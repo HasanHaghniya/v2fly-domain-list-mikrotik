@@ -1,0 +1,3 @@
+0.0.0.0 ymtc.cn
+0.0.0.0 ymtc.com
+0.0.0.0 ymtc.com.cn

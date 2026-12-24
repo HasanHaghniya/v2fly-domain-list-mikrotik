@@ -1,0 +1,2 @@
+0.0.0.0 konachan.com
+0.0.0.0 konachan.net

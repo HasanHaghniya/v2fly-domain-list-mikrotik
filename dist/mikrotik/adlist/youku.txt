@@ -1,0 +1,10 @@
+0.0.0.0 9xsecndns.cn
+0.0.0.0 kumiao.com
+0.0.0.0 soku.com
+0.0.0.0 tudou.com
+0.0.0.0 ykimg.alicdn.com
+0.0.0.0 ykimg.com
+0.0.0.0 youku.com
+0.0.0.0 youku.tv
+0.0.0.0 youkuhonor.com
+0.0.0.0 youkuplay.com

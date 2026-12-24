@@ -1,0 +1,2 @@
+0.0.0.0 spiceworks.com
+0.0.0.0 spiceworksstatic.com

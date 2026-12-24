@@ -1,0 +1,8 @@
+0.0.0.0 muji.com
+0.0.0.0 muji.com.cn
+0.0.0.0 muji.com.hk
+0.0.0.0 muji.eu
+0.0.0.0 muji.net
+0.0.0.0 muji.tw
+0.0.0.0 muji.us
+0.0.0.0 mujikorea.net

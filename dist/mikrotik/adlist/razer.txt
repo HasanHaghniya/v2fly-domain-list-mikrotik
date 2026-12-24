@@ -1,0 +1,9 @@
+0.0.0.0 razer.com
+0.0.0.0 razerapi.com
+0.0.0.0 razerofficial.com
+0.0.0.0 razersupport.com
+0.0.0.0 razersynapse.com
+0.0.0.0 razerzone.com
+0.0.0.0 razerzone.jp
+0.0.0.0 respawnbyrazer.com
+0.0.0.0 rzr.to

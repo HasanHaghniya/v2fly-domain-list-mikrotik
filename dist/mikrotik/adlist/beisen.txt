@@ -1,0 +1,8 @@
+0.0.0.0 beisen.cn
+0.0.0.0 beisen.com
+0.0.0.0 beisenapp.com
+0.0.0.0 beisencloud.com
+0.0.0.0 beisenpaas.com
+0.0.0.0 bsurl.cc
+0.0.0.0 bsurl.cn
+0.0.0.0 zhiye.com

@@ -1,0 +1,4 @@
+0.0.0.0 getsentry.com
+0.0.0.0 sentry-cdn.com
+0.0.0.0 sentry.dev
+0.0.0.0 sentry.io

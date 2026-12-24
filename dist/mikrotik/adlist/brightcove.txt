@@ -1,0 +1,14 @@
+0.0.0.0 bcove.video
+0.0.0.0 bcovlive-a.akamaihd.net
+0.0.0.0 bcovlive.io
+0.0.0.0 bcsecure01-a.akamaihd.net
+0.0.0.0 bcvp0rtal.com
+0.0.0.0 boltdns.net
+0.0.0.0 brightcove.com
+0.0.0.0 brightcove.imgix.net
+0.0.0.0 brightcove.net
+0.0.0.0 brightcove.services
+0.0.0.0 brightcovecdn.com
+0.0.0.0 videojs.com
+0.0.0.0 zencdn.net
+0.0.0.0 zencoder.com

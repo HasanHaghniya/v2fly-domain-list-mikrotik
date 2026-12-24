@@ -1,0 +1,5 @@
+0.0.0.0 framer.com
+0.0.0.0 framer.website
+0.0.0.0 framercanvas.com
+0.0.0.0 framerstatic.com
+0.0.0.0 framerusercontent.com

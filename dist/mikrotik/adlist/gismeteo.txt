@@ -1,0 +1,7 @@
+0.0.0.0 gismeteo.by
+0.0.0.0 gismeteo.com
+0.0.0.0 gismeteo.net
+0.0.0.0 gismeteo.ru
+0.0.0.0 gismeteo.st
+0.0.0.0 meteofor.com
+0.0.0.0 meteofor.st

@@ -1,0 +1,5 @@
+0.0.0.0 hecdn.net
+0.0.0.0 heweather.net
+0.0.0.0 qweather.com
+0.0.0.0 qweather.net
+0.0.0.0 qweatherapi.com

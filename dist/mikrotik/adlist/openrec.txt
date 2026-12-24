@@ -1,0 +1,2 @@
+0.0.0.0 dqd0jw5gvbchn.cloudfront.net
+0.0.0.0 openrec.tv

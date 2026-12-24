@@ -1,0 +1,4 @@
+0.0.0.0 10044.cn
+0.0.0.0 hainanairlines.com
+0.0.0.0 hnacargo.com
+0.0.0.0 hnair.com

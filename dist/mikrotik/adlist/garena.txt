@@ -1,0 +1,16 @@
+0.0.0.0 avatargarenanow-a.akamaihd.net
+0.0.0.0 cdngarenanow-a.akamaihd.net
+0.0.0.0 dlgarenanow-a.akamaihd.net
+0.0.0.0 dlmobilegarena-a.akamaihd.net
+0.0.0.0 garena.co.id
+0.0.0.0 garena.co.th
+0.0.0.0 garena.com
+0.0.0.0 garena.live
+0.0.0.0 garena.my
+0.0.0.0 garena.ph
+0.0.0.0 garena.sg
+0.0.0.0 garena.tv
+0.0.0.0 garena.tw
+0.0.0.0 garena.vn
+0.0.0.0 garenanow.com
+0.0.0.0 seagroup.com

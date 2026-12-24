@@ -1,0 +1,11 @@
+0.0.0.0 fluxer.app
+0.0.0.0 fluxer.com
+0.0.0.0 fluxer.dev
+0.0.0.0 fluxer.gg
+0.0.0.0 fluxer.gift
+0.0.0.0 fluxer.media
+0.0.0.0 fluxer.tools
+0.0.0.0 fluxerapp.com
+0.0.0.0 fluxerstatic.com
+0.0.0.0 fluxerstatus.com
+0.0.0.0 fluxerusercontent.com

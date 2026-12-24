@@ -1,0 +1,4 @@
+0.0.0.0 udn.com
+0.0.0.0 udn.com.tw
+0.0.0.0 udndata.com
+0.0.0.0 udnfunlife.com

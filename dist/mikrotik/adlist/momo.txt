@@ -1,0 +1,4 @@
+0.0.0.0 momo.dm
+0.0.0.0 momo5188.com
+0.0.0.0 momomall.com.tw
+0.0.0.0 momoshop.com.tw

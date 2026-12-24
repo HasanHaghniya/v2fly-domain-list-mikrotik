@@ -1,0 +1,7 @@
+0.0.0.0 pddcdn.com
+0.0.0.0 pddim.com
+0.0.0.0 pddpic.com
+0.0.0.0 pddugc.com
+0.0.0.0 pinduoduo.com
+0.0.0.0 pinduoduo.net
+0.0.0.0 yangkeduo.com

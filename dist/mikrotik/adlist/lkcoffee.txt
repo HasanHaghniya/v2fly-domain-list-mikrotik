@@ -1,0 +1,3 @@
+0.0.0.0 lkcoffee.com
+0.0.0.0 luckincoffeecdn.com
+0.0.0.0 yyds.co

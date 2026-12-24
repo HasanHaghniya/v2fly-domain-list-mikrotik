@@ -1,0 +1,6 @@
+0.0.0.0 caiyunai.com
+0.0.0.0 caiyunapp.com
+0.0.0.0 caiyuncdn.com
+0.0.0.0 colorfulclouds.com
+0.0.0.0 colorfulclouds.net
+0.0.0.0 xiaomengai.com

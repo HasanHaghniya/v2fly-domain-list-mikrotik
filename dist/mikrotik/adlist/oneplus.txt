@@ -1,0 +1,7 @@
+0.0.0.0 h2os.com
+0.0.0.0 oneplus.cn
+0.0.0.0 oneplus.com
+0.0.0.0 oneplus.net
+0.0.0.0 oneplusbbs.com
+0.0.0.0 oneplusmobile.com
+0.0.0.0 opstatics.com

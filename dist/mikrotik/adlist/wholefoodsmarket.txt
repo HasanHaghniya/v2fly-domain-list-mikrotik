@@ -1,0 +1,7 @@
+0.0.0.0 wfm.com
+0.0.0.0 wholecitiesfoundation.org
+0.0.0.0 wholefoods.com
+0.0.0.0 wholefoodsmarket.co.uk
+0.0.0.0 wholefoodsmarket.com
+0.0.0.0 wholekidsfoundation.org
+0.0.0.0 wholeplanetfoundation.org

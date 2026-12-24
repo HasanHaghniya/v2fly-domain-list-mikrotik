@@ -1,0 +1,4 @@
+0.0.0.0 afdian.com
+0.0.0.0 afdian.net
+0.0.0.0 afdiancdn.com
+0.0.0.0 ifdian.net

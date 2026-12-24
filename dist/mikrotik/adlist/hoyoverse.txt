@@ -1,0 +1,8 @@
+0.0.0.0 genshinimpact.com
+0.0.0.0 honkaiimpact3.com
+0.0.0.0 honkaistarrail.com
+0.0.0.0 hoyo.link
+0.0.0.0 hoyolab.com
+0.0.0.0 hoyoverse.com
+0.0.0.0 n0vadesktop.com
+0.0.0.0 zenlesszonezero.com

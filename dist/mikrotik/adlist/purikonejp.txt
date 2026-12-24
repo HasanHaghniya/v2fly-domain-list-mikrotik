@@ -1,0 +1,4 @@
+0.0.0.0 api-priconne-redive.cygames.jp
+0.0.0.0 omotenashi.cygames.jp
+0.0.0.0 prd-priconne-redive.akamaized.net
+0.0.0.0 priconne-redive.jp

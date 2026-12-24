@@ -1,0 +1,14 @@
+0.0.0.0 95516.com
+0.0.0.0 95516.net
+0.0.0.0 chinapay.com
+0.0.0.0 chinaums.com
+0.0.0.0 chinaunionpay.com
+0.0.0.0 chinaunionpay.com.cn
+0.0.0.0 chinaunionpay.net
+0.0.0.0 cup.com.cn
+0.0.0.0 cup62.cn
+0.0.0.0 unionpay.com
+0.0.0.0 unionpay.net
+0.0.0.0 unionpayintl.cn
+0.0.0.0 unionpayintl.com
+0.0.0.0 unionpaysecure.com

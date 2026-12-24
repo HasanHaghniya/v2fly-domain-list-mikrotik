@@ -1,0 +1,5 @@
+0.0.0.0 cctalk.com
+0.0.0.0 hjapi.com
+0.0.0.0 hjfile.cn
+0.0.0.0 hujiang.com
+0.0.0.0 yeshj.com

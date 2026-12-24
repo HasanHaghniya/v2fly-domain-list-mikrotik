@@ -1,0 +1,8 @@
+0.0.0.0 beastgames.com
+0.0.0.0 beastphilanthropy.org
+0.0.0.0 feastables.com
+0.0.0.0 lunchly.com
+0.0.0.0 mrbeast.store
+0.0.0.0 mrbeastburger.com
+0.0.0.0 mrbeastjobs.com
+0.0.0.0 themostdangerousgames.com

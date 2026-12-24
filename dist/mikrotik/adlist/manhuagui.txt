@@ -1,0 +1,2 @@
+0.0.0.0 manhuagui.com
+0.0.0.0 mhgui.com

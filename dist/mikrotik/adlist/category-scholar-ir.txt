@@ -1,0 +1,8 @@
+0.0.0.0 ac.ir
+0.0.0.0 edu.ir
+0.0.0.0 iranlms.ir
+0.0.0.0 jtt.ir
+0.0.0.0 sanjesh.org
+0.0.0.0 sharif.edu
+0.0.0.0 sharif.ir
+0.0.0.0 srttu.edu

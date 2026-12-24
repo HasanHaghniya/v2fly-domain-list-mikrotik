@@ -1,0 +1,10 @@
+0.0.0.0 hbabit.com
+0.0.0.0 hbfile.net
+0.0.0.0 htx.com
+0.0.0.0 huobi.com
+0.0.0.0 huobi.me
+0.0.0.0 huobi.pro
+0.0.0.0 huobi.sc
+0.0.0.0 huobiasia.vip
+0.0.0.0 huobigroup.com
+0.0.0.0 huobitoken.com

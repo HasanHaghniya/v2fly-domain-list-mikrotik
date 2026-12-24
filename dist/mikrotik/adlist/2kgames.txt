@@ -1,0 +1,6 @@
+0.0.0.0 2k.com
+0.0.0.0 2kcoretech.online
+0.0.0.0 2kct.onl
+0.0.0.0 2kgames.com
+0.0.0.0 2ksports.com
+0.0.0.0 2kweb.online

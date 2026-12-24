@@ -1,0 +1,6 @@
+0.0.0.0 archlinux.de
+0.0.0.0 archlinux.org
+0.0.0.0 archlinux.page
+0.0.0.0 archlinuxarm.org
+0.0.0.0 archlinuxcn.org
+0.0.0.0 pkgbuild.com

@@ -1,0 +1,6 @@
+0.0.0.0 bilibiligame.cn
+0.0.0.0 bilibiligame.co
+0.0.0.0 bilibiligame.net
+0.0.0.0 biligame.co
+0.0.0.0 biligame.com
+0.0.0.0 biligame.net

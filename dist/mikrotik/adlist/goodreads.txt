@@ -1,0 +1,2 @@
+0.0.0.0 goodreads.com
+0.0.0.0 gr-assets.com

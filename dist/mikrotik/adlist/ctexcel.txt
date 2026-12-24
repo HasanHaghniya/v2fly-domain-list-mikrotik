@@ -1,0 +1,5 @@
+0.0.0.0 ctexcel.ca
+0.0.0.0 ctexcel.com
+0.0.0.0 ctexcel.com.hk
+0.0.0.0 ctexcel.fr
+0.0.0.0 ctexcel.us

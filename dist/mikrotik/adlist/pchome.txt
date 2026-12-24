@@ -1,0 +1,12 @@
+0.0.0.0 ecapi-pchome.cdn.hinet.net
+0.0.0.0 ecimg.tw
+0.0.0.0 pchome.com.tw
+0.0.0.0 pchomeec.tw
+0.0.0.0 pchomeonline.com.tw
+0.0.0.0 pchomepay.com.tw
+0.0.0.0 pcloud.tw
+0.0.0.0 pcstore.com.tw
+0.0.0.0 piapp.com.tw
+0.0.0.0 rakuya.com.tw
+0.0.0.0 tagapie.com.tw
+0.0.0.0 toget.com.tw

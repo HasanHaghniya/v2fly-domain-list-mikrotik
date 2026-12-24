@@ -1,0 +1,7 @@
+0.0.0.0 gamedownloads-rockstargames-com.akamaized.net
+0.0.0.0 media-rockstargames-com.akamaized.net
+0.0.0.0 rockstargames.com
+0.0.0.0 rockstarnorth.com
+0.0.0.0 rsg.ms
+0.0.0.0 rsg.sc
+0.0.0.0 videos-rockstargames-com.akamaized.net

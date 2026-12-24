@@ -1,0 +1,6 @@
+0.0.0.0 cmpassport.com
+0.0.0.0 enrichgw.10010.com
+0.0.0.0 hap.10010.com
+0.0.0.0 hs.wosms.cn
+0.0.0.0 id6.me
+0.0.0.0 opencloud.wostore.cn

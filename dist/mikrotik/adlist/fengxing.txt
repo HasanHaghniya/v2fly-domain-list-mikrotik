@@ -1,0 +1,7 @@
+0.0.0.0 fspcdn.com
+0.0.0.0 fun.tv
+0.0.0.0 funshion.com
+0.0.0.0 funshion.net
+0.0.0.0 ibidian.com
+0.0.0.0 jvcsmart.cn
+0.0.0.0 jvcsmart.com.cn

@@ -1,0 +1,12 @@
+0.0.0.0 wenshushu.cn
+0.0.0.0 wenshushu.com
+0.0.0.0 wenxiaozhan.cn
+0.0.0.0 wenxiaozhan.com
+0.0.0.0 wenxiaozhan.net
+0.0.0.0 wss.cc
+0.0.0.0 wss.email
+0.0.0.0 wss.ink
+0.0.0.0 wss.pet
+0.0.0.0 wss.show
+0.0.0.0 wss.zone
+0.0.0.0 wss1.cn

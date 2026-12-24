@@ -1,0 +1,13 @@
+0.0.0.0 hualingdq.com.cn
+0.0.0.0 irsnp.com
+0.0.0.0 littleswan.com
+0.0.0.0 mdcdn.cn
+0.0.0.0 meizgd.com
+0.0.0.0 midea.cn
+0.0.0.0 midea.com
+0.0.0.0 midea.com.cn
+0.0.0.0 mideaepayuat.com
+0.0.0.0 msmartlife.cn
+0.0.0.0 msmartlife.com
+0.0.0.0 smartmidea.net
+0.0.0.0 xiaomaigui.com

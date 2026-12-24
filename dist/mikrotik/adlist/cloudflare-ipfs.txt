@@ -1,0 +1,2 @@
+0.0.0.0 cf-ipfs.com
+0.0.0.0 cloudflare-ipfs.com

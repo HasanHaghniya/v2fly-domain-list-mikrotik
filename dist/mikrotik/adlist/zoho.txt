@@ -1,0 +1,13 @@
+0.0.0.0 zoho.com
+0.0.0.0 zoho.com.au
+0.0.0.0 zoho.eu
+0.0.0.0 zoho.in
+0.0.0.0 zohocdn.com
+0.0.0.0 zohomeetups.com
+0.0.0.0 zohomerchandise.com
+0.0.0.0 zohopublic.com
+0.0.0.0 zohoschools.com
+0.0.0.0 zohostatic.com
+0.0.0.0 zohostatic.in
+0.0.0.0 zohouniversity.com
+0.0.0.0 zohowebstatic.com

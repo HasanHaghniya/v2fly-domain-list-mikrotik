@@ -1,0 +1,2 @@
+0.0.0.0 java.com
+0.0.0.0 java.net

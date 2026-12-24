@@ -1,0 +1,10 @@
+0.0.0.0 okex.com
+0.0.0.0 oklink.com
+0.0.0.0 okx-dns.com
+0.0.0.0 okx-dns1.com
+0.0.0.0 okx-dns2.com
+0.0.0.0 okx.ac
+0.0.0.0 okx.cab
+0.0.0.0 okx.com
+0.0.0.0 okx.com.cdn.cloudflare.net
+0.0.0.0 xlayer.tech

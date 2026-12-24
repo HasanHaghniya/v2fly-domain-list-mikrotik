@@ -1,0 +1,2 @@
+0.0.0.0 livejournal.com
+0.0.0.0 livejournal.net

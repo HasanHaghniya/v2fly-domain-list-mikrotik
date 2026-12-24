@@ -1,0 +1,10 @@
+0.0.0.0 marvel.com
+0.0.0.0 marvel10thanniversary.com
+0.0.0.0 marveldimensionofheroes.com
+0.0.0.0 marvelparty.net
+0.0.0.0 marvelpinball.com
+0.0.0.0 marvelsdoubleagent.com
+0.0.0.0 marvelspotlightplays.com
+0.0.0.0 marvelsuperheroseptember.com
+0.0.0.0 marvelsuperwar.com
+0.0.0.0 themarvelexperiencetour.com

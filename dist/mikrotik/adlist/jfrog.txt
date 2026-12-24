@@ -1,0 +1,4 @@
+0.0.0.0 bintray.com
+0.0.0.0 d29vzk4ow07wi7.cloudfront.net
+0.0.0.0 jfrog.com
+0.0.0.0 jfrog.org

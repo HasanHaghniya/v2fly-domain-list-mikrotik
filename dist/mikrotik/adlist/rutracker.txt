@@ -1,0 +1,9 @@
+0.0.0.0 maintracker.org
+0.0.0.0 rutracker.cc
+0.0.0.0 rutracker.cr
+0.0.0.0 rutracker.me
+0.0.0.0 rutracker.net
+0.0.0.0 rutracker.nl
+0.0.0.0 rutracker.org
+0.0.0.0 rutracker.wiki
+0.0.0.0 rutrk.org

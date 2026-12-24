@@ -1,0 +1,4 @@
+0.0.0.0 nic.ru
+0.0.0.0 nichost.ru
+0.0.0.0 r01.ru
+0.0.0.0 sweb.ru

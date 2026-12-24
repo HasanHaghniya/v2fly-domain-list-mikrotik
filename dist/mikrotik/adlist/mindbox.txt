@@ -1,0 +1,12 @@
+0.0.0.0 botmechanic.io
+0.0.0.0 ceosummit.ru
+0.0.0.0 mind-box.ru
+0.0.0.0 mindbox-notifications.ru
+0.0.0.0 mindbox.cloud
+0.0.0.0 mindbox.group
+0.0.0.0 mindbox.ru
+0.0.0.0 mindbox.site
+0.0.0.0 mindbox.so
+0.0.0.0 popmechanic.io
+0.0.0.0 popmechanic.ru
+0.0.0.0 summitceo.ru

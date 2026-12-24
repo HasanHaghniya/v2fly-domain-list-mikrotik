@@ -1,0 +1,7 @@
+0.0.0.0 hominis.media
+0.0.0.0 jsati.com
+0.0.0.0 jsatmobile.com
+0.0.0.0 skyperfectjsat.space
+0.0.0.0 skyperfectv.co.jp
+0.0.0.0 spcc-sp.com
+0.0.0.0 sptvbroadcast.com

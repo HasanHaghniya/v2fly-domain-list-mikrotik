@@ -1,0 +1,2 @@
+0.0.0.0 ruby-china.org
+0.0.0.0 rubyconfchina.org

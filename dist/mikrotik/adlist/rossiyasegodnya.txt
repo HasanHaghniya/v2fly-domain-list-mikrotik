@@ -1,0 +1,17 @@
+0.0.0.0 1prime.ru
+0.0.0.0 arctic.ru
+0.0.0.0 baltnews.com
+0.0.0.0 baltnews.lt
+0.0.0.0 inosmi.ru
+0.0.0.0 jinrieluosi.cn
+0.0.0.0 pressria.ru
+0.0.0.0 radiosputnik.ru
+0.0.0.0 ria.ru
+0.0.0.0 rossiyasegodnya.com
+0.0.0.0 sputnikglobe.com
+0.0.0.0 sputnikimages.com
+0.0.0.0 sputnikmediabank.com
+0.0.0.0 sputniknews.com
+0.0.0.0 tok.media
+0.0.0.0 ukraina.ru
+0.0.0.0 xn--c1acbl2abdlkab1og.xn--p1ai

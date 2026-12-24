@@ -1,0 +1,8 @@
+0.0.0.0 yfcache.com
+0.0.0.0 yfcalc.com
+0.0.0.0 yfcdn.net
+0.0.0.0 yfcloud.com
+0.0.0.0 yfdts.net
+0.0.0.0 yfp2p.net
+0.0.0.0 yfscdn.net
+0.0.0.0 yunfancdn.com

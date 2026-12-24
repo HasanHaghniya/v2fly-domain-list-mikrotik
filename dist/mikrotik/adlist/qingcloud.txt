@@ -1,0 +1,6 @@
+0.0.0.0 frontwize.com
+0.0.0.0 qingcache.com
+0.0.0.0 qingcloud.com
+0.0.0.0 qingstor.com
+0.0.0.0 routewize.com
+0.0.0.0 yunify.com

@@ -1,0 +1,9 @@
+0.0.0.0 fastly-edge.com
+0.0.0.0 fastly-insights.com
+0.0.0.0 fastly-terrarium.com
+0.0.0.0 fastly.com
+0.0.0.0 fastly.io
+0.0.0.0 fastly.net
+0.0.0.0 fastlydns.net
+0.0.0.0 fastlylabs.com
+0.0.0.0 fastlylb.net

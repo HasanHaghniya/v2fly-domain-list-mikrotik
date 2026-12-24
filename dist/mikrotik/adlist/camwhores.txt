@@ -1,0 +1,2 @@
+0.0.0.0 camwhores.tv
+0.0.0.0 camwhores.video

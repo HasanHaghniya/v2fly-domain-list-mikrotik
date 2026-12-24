@@ -1,0 +1,17 @@
+0.0.0.0 2k.com
+0.0.0.0 2kcoretech.online
+0.0.0.0 2kct.onl
+0.0.0.0 2kgames.com
+0.0.0.0 2ksports.com
+0.0.0.0 2kweb.online
+0.0.0.0 gamedownloads-rockstargames-com.akamaized.net
+0.0.0.0 media-rockstargames-com.akamaized.net
+0.0.0.0 rockstargames.com
+0.0.0.0 rockstarnorth.com
+0.0.0.0 rsg.ms
+0.0.0.0 rsg.sc
+0.0.0.0 take2games.com
+0.0.0.0 videos-rockstargames-com.akamaized.net
+0.0.0.0 zynga.com
+0.0.0.0 zyngaplayersupport.com
+0.0.0.0 zyngapoker.com

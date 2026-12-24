@@ -1,0 +1,2 @@
+0.0.0.0 mosmetro.ru
+0.0.0.0 mosmetro.tech

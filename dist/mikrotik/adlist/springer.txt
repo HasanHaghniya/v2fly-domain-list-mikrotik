@@ -1,0 +1,5 @@
+0.0.0.0 apress.com
+0.0.0.0 springer.com
+0.0.0.0 springerlink.com
+0.0.0.0 springernature.com
+0.0.0.0 wkap.nl

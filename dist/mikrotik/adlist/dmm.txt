@@ -1,0 +1,17 @@
+0.0.0.0 api-p.videomarket.jp
+0.0.0.0 bluekai.com
+0.0.0.0 dmm-extension.com
+0.0.0.0 dmm.co.jp
+0.0.0.0 dmm.com
+0.0.0.0 dmmapis.com
+0.0.0.0 dmmrex.com
+0.0.0.0 fanza.jp
+0.0.0.0 fout.jp
+0.0.0.0 gmossp-sp.jp
+0.0.0.0 i-mobile.co.jp
+0.0.0.0 im-apps.net
+0.0.0.0 impact-ad.jp
+0.0.0.0 ladsp.com
+0.0.0.0 microad.co.jp
+0.0.0.0 microad.jp
+0.0.0.0 socdm.com

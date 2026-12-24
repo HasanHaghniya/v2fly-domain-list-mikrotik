@@ -1,0 +1,8 @@
+0.0.0.0 delvenetworks.com
+0.0.0.0 limelight.com
+0.0.0.0 lldns.net
+0.0.0.0 llnw-trials.com
+0.0.0.0 llnw.com
+0.0.0.0 llnw.net
+0.0.0.0 llnwd.net
+0.0.0.0 llnwi.net

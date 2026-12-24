@@ -1,0 +1,2 @@
+0.0.0.0 flibusta.is
+0.0.0.0 flisland.net

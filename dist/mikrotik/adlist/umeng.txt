@@ -1,0 +1,11 @@
+0.0.0.0 cnzz.com
+0.0.0.0 mobmore.com
+0.0.0.0 new-aaid.umeng.com.gds.alibabadns.com
+0.0.0.0 puata.info
+0.0.0.0 shujupie.com
+0.0.0.0 umeng.com
+0.0.0.0 umengcloud.com
+0.0.0.0 umsns.com
+0.0.0.0 umtrack.com
+0.0.0.0 uyunad.com
+0.0.0.0 whalecloud.com

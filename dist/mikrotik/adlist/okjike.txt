@@ -1,0 +1,5 @@
+0.0.0.0 jike.city
+0.0.0.0 jikecdn.com
+0.0.0.0 okjike.com
+0.0.0.0 okjk.co
+0.0.0.0 ruguoapp.com

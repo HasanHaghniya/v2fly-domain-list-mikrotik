@@ -1,0 +1,5 @@
+0.0.0.0 diiing.cn
+0.0.0.0 dingdachuxing.com
+0.0.0.0 dingdatech.com
+0.0.0.0 jintdev.com
+0.0.0.0 xiangbababus.com

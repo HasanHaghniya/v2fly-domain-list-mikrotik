@@ -1,0 +1,10 @@
+0.0.0.0 lg.com
+0.0.0.0 lgappstv.com
+0.0.0.0 lge.co.kr
+0.0.0.0 lge.com
+0.0.0.0 lgecareers.com
+0.0.0.0 lgelectronics.122.2o7.net
+0.0.0.0 lghvac.com
+0.0.0.0 lghvacstory.com
+0.0.0.0 lgrecyclingprogram.com
+0.0.0.0 lgsalesportal.com

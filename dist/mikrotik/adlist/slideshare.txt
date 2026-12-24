@@ -1,0 +1,3 @@
+0.0.0.0 slideshare.com
+0.0.0.0 slideshare.net
+0.0.0.0 slidesharecdn.com

@@ -1,0 +1,6 @@
+0.0.0.0 affinity-beta.s3.amazonaws.com
+0.0.0.0 affinity-lessons.s3.amazonaws.com
+0.0.0.0 affinity.api.serifservices.com
+0.0.0.0 affinity.studio
+0.0.0.0 canva.com
+0.0.0.0 canvastatus.com

@@ -1,0 +1,2 @@
+0.0.0.0 myradio.com.hk
+0.0.0.0 myradio.hk

@@ -1,0 +1,15 @@
+0.0.0.0 100tal.com
+0.0.0.0 aoshu.com
+0.0.0.0 eduu.com
+0.0.0.0 eduuu.com
+0.0.0.0 gaokao.com
+0.0.0.0 kmf.com
+0.0.0.0 muchong.com
+0.0.0.0 speiyou.com
+0.0.0.0 tal.com
+0.0.0.0 xesimg.com
+0.0.0.0 xmcimg.com
+0.0.0.0 xueersi.com
+0.0.0.0 youjiao.com
+0.0.0.0 zhongkao.com
+0.0.0.0 zuowen.com

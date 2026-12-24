@@ -1,0 +1,9 @@
+0.0.0.0 w-mt.co
+0.0.0.0 wal-mart.com
+0.0.0.0 wal.co
+0.0.0.0 walmart-content.com
+0.0.0.0 walmart.cn
+0.0.0.0 walmart.com
+0.0.0.0 walmart.pharmacy
+0.0.0.0 walmartimages.com
+0.0.0.0 wmt.co

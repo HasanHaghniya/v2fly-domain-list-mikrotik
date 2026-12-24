@@ -1,0 +1,3 @@
+0.0.0.0 jquery.com
+0.0.0.0 jquerymobile.com
+0.0.0.0 jqueryui.com

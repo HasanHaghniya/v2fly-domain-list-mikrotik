@@ -1,0 +1,7 @@
+0.0.0.0 aorus.com
+0.0.0.0 aoruszone.cn
+0.0.0.0 gigabyte.cn
+0.0.0.0 gigabyte.com
+0.0.0.0 gigabyte2.azureedge.net
+0.0.0.0 sa78gs.wpc.edgecastcdn.net
+0.0.0.0 sni1dcb6gl.wpc.edgecastcdn.net

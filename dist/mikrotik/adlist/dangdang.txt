@@ -1,0 +1,2 @@
+0.0.0.0 dangdang.com
+0.0.0.0 ddimg.cn

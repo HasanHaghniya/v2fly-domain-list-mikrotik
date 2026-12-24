@@ -1,0 +1,17 @@
+0.0.0.0 addthis.com
+0.0.0.0 addthiscdn.com
+0.0.0.0 addthisedge.com
+0.0.0.0 ateam-oracle.com
+0.0.0.0 bronto.com
+0.0.0.0 covid19-rx.org
+0.0.0.0 covid19rx.org
+0.0.0.0 custhelp.com
+0.0.0.0 java.com
+0.0.0.0 java.net
+0.0.0.0 oracle.com
+0.0.0.0 oraclecloud.com
+0.0.0.0 oraclefoundation.org
+0.0.0.0 oracleimg.com
+0.0.0.0 oracleinfinity.io
+0.0.0.0 sun.com
+0.0.0.0 virtualbox.org

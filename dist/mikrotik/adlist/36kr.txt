@@ -1,0 +1,5 @@
+0.0.0.0 36dianping.com
+0.0.0.0 36kr.com
+0.0.0.0 36krcdn.com
+0.0.0.0 36krcnd.com
+0.0.0.0 36linkr.com

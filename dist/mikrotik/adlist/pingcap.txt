@@ -1,0 +1,7 @@
+0.0.0.0 asktug.com
+0.0.0.0 pingcap.cn
+0.0.0.0 pingcap.com
+0.0.0.0 tidb.ai
+0.0.0.0 tidb.net
+0.0.0.0 tidbcloud.com
+0.0.0.0 tikv.org

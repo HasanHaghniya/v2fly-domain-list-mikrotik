@@ -1,0 +1,5 @@
+0.0.0.0 kodik-storage.com
+0.0.0.0 kodik.biz
+0.0.0.0 kodik.cc
+0.0.0.0 kodik.info
+0.0.0.0 kodikplayer.com

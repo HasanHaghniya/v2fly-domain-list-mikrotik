@@ -1,0 +1,2 @@
+0.0.0.0 nginx.com
+0.0.0.0 nginx.org

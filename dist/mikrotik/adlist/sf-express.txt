@@ -1,0 +1,15 @@
+0.0.0.0 feng1.com
+0.0.0.0 ibobscs.com
+0.0.0.0 rongechain.com
+0.0.0.0 sf-airlines.com
+0.0.0.0 sf-cityrush.com
+0.0.0.0 sf-express.com
+0.0.0.0 sf-financial.com
+0.0.0.0 sf-international.com
+0.0.0.0 sf-saas.com
+0.0.0.0 sf-tech.com.cn
+0.0.0.0 sf.cn
+0.0.0.0 sfbuy.com
+0.0.0.0 sfcar.hk
+0.0.0.0 sffix.cn
+0.0.0.0 sfgy.org

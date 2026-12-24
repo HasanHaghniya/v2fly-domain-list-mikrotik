@@ -1,0 +1,3 @@
+0.0.0.0 termux.com
+0.0.0.0 termux.dev
+0.0.0.0 termux.org

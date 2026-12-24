@@ -1,0 +1,14 @@
+0.0.0.0 abow.jp
+0.0.0.0 angelbeats.jp
+0.0.0.0 anigema.jp
+0.0.0.0 charlotte-anime.jp
+0.0.0.0 clannad-movie.jp
+0.0.0.0 heaven-burns-red.com
+0.0.0.0 kamisama-day.jp
+0.0.0.0 kamisama-maeda-lab.com
+0.0.0.0 koubaibu.jp
+0.0.0.0 litbus-anime.com
+0.0.0.0 product.co.jp
+0.0.0.0 rewrite-anime.tv
+0.0.0.0 visual-arts.jp
+0.0.0.0 visualarts.gr.jp

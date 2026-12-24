@@ -1,0 +1,4 @@
+0.0.0.0 taikang.com
+0.0.0.0 taikanglife.com
+0.0.0.0 taikangzhijia.com
+0.0.0.0 tkhealthcare.com

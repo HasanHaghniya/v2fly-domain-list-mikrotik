@@ -1,0 +1,9 @@
+0.0.0.0 47gyosei.jp
+0.0.0.0 47news.jp
+0.0.0.0 kyodo-d.info
+0.0.0.0 kyodo-d.jp
+0.0.0.0 kyodoimages.jp
+0.0.0.0 kyodonews.jp
+0.0.0.0 kyodonews.net
+0.0.0.0 newsmart.jp
+0.0.0.0 nna.jp

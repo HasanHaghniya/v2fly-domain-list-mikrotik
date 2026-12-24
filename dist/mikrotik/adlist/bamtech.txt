@@ -1,0 +1,3 @@
+0.0.0.0 bamgrid.com
+0.0.0.0 bamtech.net
+0.0.0.0 dmed.technology

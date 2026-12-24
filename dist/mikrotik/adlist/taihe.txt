@@ -1,0 +1,6 @@
+0.0.0.0 91q.com
+0.0.0.0 dmhmusic.com
+0.0.0.0 showstart.com
+0.0.0.0 taihe.com
+0.0.0.0 taihemusic.cn
+0.0.0.0 th-music.com

@@ -1,0 +1,8 @@
+0.0.0.0 apple-tv-plus-press.apple.com
+0.0.0.0 hls-amt.itunes.apple.com
+0.0.0.0 hls.itunes.apple.com
+0.0.0.0 np-edge.itunes.apple.com
+0.0.0.0 play-edge.itunes.apple.com
+0.0.0.0 tv.apple.com
+0.0.0.0 tv.applemusic.com
+0.0.0.0 uts-api.itunes.apple.com

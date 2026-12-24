@@ -1,0 +1,9 @@
+0.0.0.0 56xiniao.com
+0.0.0.0 cainiao-inc.com
+0.0.0.0 cainiao.com
+0.0.0.0 cainiao.com.cn
+0.0.0.0 cainiaoyizhan.com
+0.0.0.0 danniao.com
+0.0.0.0 dianwoda.cn
+0.0.0.0 dianwoda.com
+0.0.0.0 guoguo-app.com

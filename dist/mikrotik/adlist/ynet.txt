@@ -1,0 +1,3 @@
+0.0.0.0 ynet.cn
+0.0.0.0 ynet.com
+0.0.0.0 ynet.com.cn

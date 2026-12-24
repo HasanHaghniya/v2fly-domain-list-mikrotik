@@ -1,0 +1,12 @@
+0.0.0.0 cortexrpg.com
+0.0.0.0 cursecdn.com
+0.0.0.0 dndbeyond.com
+0.0.0.0 fanatical.com
+0.0.0.0 fandom.com
+0.0.0.0 fandom.zendesk.com
+0.0.0.0 futhead.com
+0.0.0.0 gamepedia.com
+0.0.0.0 muthead.com
+0.0.0.0 wikia.com
+0.0.0.0 wikia.nocookie.net
+0.0.0.0 wikia.org

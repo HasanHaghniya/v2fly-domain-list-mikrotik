@@ -1,0 +1,2 @@
+0.0.0.0 guokr.com
+0.0.0.0 guokr.net

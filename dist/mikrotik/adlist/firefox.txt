@@ -1,0 +1,8 @@
+0.0.0.0 extendfirefox.com
+0.0.0.0 firefox-portal-detection.com
+0.0.0.0 firefox.com
+0.0.0.0 firefox.hu
+0.0.0.0 firefoxtweetmachine.com
+0.0.0.0 firefoxusercontent.com
+0.0.0.0 mozilla-ohttp.fastly-edge.com
+0.0.0.0 mozilla.map.fastly.net

@@ -1,0 +1,2 @@
+0.0.0.0 homedepot-static.com
+0.0.0.0 homedepot.com

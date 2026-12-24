@@ -1,0 +1,7 @@
+0.0.0.0 2025copy.com
+0.0.0.0 copy-manga.com
+0.0.0.0 copy20.com
+0.0.0.0 copy2000.online
+0.0.0.0 mangacopy.com
+0.0.0.0 mangafuna.xyz
+0.0.0.0 mangafunb.fun

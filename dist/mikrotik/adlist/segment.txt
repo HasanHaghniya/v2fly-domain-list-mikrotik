@@ -1,0 +1,4 @@
+0.0.0.0 segment.com
+0.0.0.0 segment.io
+0.0.0.0 segmenthub.com
+0.0.0.0 segmentify.com

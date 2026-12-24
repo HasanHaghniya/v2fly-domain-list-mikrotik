@@ -1,0 +1,4 @@
+0.0.0.0 hkust.edu.hk
+0.0.0.0 hkust.hk
+0.0.0.0 xn--pssu7ci2j23mp9ny48b.hk
+0.0.0.0 xn--pssu7ci2j23mp9ny48b.xn--j6w193g

@@ -1,0 +1,9 @@
+0.0.0.0 arewereadyyet.com
+0.0.0.0 cinny.in
+0.0.0.0 element.io
+0.0.0.0 fluffychat.im
+0.0.0.0 matrix.org
+0.0.0.0 matrix.to
+0.0.0.0 modular.im
+0.0.0.0 riot.im
+0.0.0.0 vector.im

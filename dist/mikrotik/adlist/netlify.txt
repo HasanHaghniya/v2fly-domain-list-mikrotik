@@ -1,0 +1,10 @@
+0.0.0.0 acd89244c803f7181.awsglobalaccelerator.com
+0.0.0.0 afa7f374f51cc8991.awsglobalaccelerator.com
+0.0.0.0 bitballoon.com
+0.0.0.0 d33wubrfki0l68.cloudfront.net
+0.0.0.0 netlify.app
+0.0.0.0 netlify.com
+0.0.0.0 netlifydns.com
+0.0.0.0 netlifystatus.com
+0.0.0.0 netlifyusercontent.com
+0.0.0.0 ntl.fyi

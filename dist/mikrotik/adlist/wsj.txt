@@ -1,0 +1,13 @@
+0.0.0.0 careerjournal.com
+0.0.0.0 collegejournal.com
+0.0.0.0 getwsj.com
+0.0.0.0 opinionjournal.com
+0.0.0.0 realestatejournal.com
+0.0.0.0 startupjournal.com
+0.0.0.0 wsj.com
+0.0.0.0 wsj.jobs
+0.0.0.0 wsj.net
+0.0.0.0 wsjmediakit.com
+0.0.0.0 wsjplus.com
+0.0.0.0 wsjshop.com
+0.0.0.0 wsjwine.com

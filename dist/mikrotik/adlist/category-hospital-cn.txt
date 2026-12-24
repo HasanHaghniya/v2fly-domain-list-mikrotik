@@ -1,0 +1,11 @@
+0.0.0.0 ba-hospital.com
+0.0.0.0 cd120.com
+0.0.0.0 cd120.info
+0.0.0.0 fuwai.com
+0.0.0.0 hnxzctec.com
+0.0.0.0 hospital.pku.edu.cn
+0.0.0.0 pkuh6.cn
+0.0.0.0 puh3.net.cn
+0.0.0.0 smuszh.com
+0.0.0.0 ss.bjmu.edu.cn
+0.0.0.0 yctdyy.com

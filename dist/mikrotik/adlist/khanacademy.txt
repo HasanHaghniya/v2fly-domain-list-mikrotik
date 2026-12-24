@@ -1,0 +1,2 @@
+0.0.0.0 kastatic.org
+0.0.0.0 khanacademy.org

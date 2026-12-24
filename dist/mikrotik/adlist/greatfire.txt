@@ -1,0 +1,12 @@
+0.0.0.0 applecensorship.com
+0.0.0.0 freebrowser.org
+0.0.0.0 freewechat.com
+0.0.0.0 freeweibo.com
+0.0.0.0 freezhihu.org
+0.0.0.0 googlecensorship.org
+0.0.0.0 googleplaycensorship.com
+0.0.0.0 greatfire.org
+0.0.0.0 greatfirevpn.com
+0.0.0.0 manyvoices.news
+0.0.0.0 pao-pao.net
+0.0.0.0 wikiunblocked.org

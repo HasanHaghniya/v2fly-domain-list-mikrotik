@@ -1,0 +1,10 @@
+0.0.0.0 fengkongbao.com
+0.0.0.0 fengkongcloud.cn
+0.0.0.0 fengkongcloud.com
+0.0.0.0 ishumei.com
+0.0.0.0 portal101.cn
+0.0.0.0 portal102.cn
+0.0.0.0 portal201.cn
+0.0.0.0 portal301.cn
+0.0.0.0 tebiefuza.cloud
+0.0.0.0 tebiefuza.cn

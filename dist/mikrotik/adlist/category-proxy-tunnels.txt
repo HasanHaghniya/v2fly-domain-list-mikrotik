@@ -1,0 +1,16 @@
+0.0.0.0 equinox.io
+0.0.0.0 ngrok-agent.com
+0.0.0.0 ngrok-free.app
+0.0.0.0 ngrok-free.dev
+0.0.0.0 ngrok-free.pizza
+0.0.0.0 ngrok.app
+0.0.0.0 ngrok.com
+0.0.0.0 ngrok.dev
+0.0.0.0 ngrok.io
+0.0.0.0 ngrok.pizza
+0.0.0.0 ngrok.pro
+0.0.0.0 pinggy.io
+0.0.0.0 pinggy.link
+0.0.0.0 tailscale.com
+0.0.0.0 tailscale.io
+0.0.0.0 ts.net

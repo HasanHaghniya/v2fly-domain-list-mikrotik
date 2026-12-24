@@ -1,0 +1,8 @@
+0.0.0.0 baikal-ttk.ru
+0.0.0.0 kttk.ru
+0.0.0.0 myttk.ru
+0.0.0.0 sakhttk.ru
+0.0.0.0 ttc-net.ru
+0.0.0.0 ttk.ru
+0.0.0.0 ttkdv.ru
+0.0.0.0 zsttk.net

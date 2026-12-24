@@ -1,0 +1,17 @@
+0.0.0.0 realclear.com
+0.0.0.0 realclearbooks.com
+0.0.0.0 realcleardefense.com
+0.0.0.0 realcleareducation.com
+0.0.0.0 realclearenergy.org
+0.0.0.0 realclearfoundation.org
+0.0.0.0 realclearhealth.com
+0.0.0.0 realclearhistory.com
+0.0.0.0 realclearinvestigations.com
+0.0.0.0 realclearlife.com
+0.0.0.0 realclearmarkets.com
+0.0.0.0 realclearpolicy.com
+0.0.0.0 realclearpolitics.com
+0.0.0.0 realclearpublicaffairs.com
+0.0.0.0 realclearreligion.org
+0.0.0.0 realclearscience.com
+0.0.0.0 realclearworld.com

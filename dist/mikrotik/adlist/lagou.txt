@@ -1,0 +1,2 @@
+0.0.0.0 lagou.com
+0.0.0.0 lgstatic.com

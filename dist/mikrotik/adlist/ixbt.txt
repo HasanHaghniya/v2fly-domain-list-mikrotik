@@ -1,0 +1,9 @@
+0.0.0.0 ixbt.com
+0.0.0.0 ixbt.games
+0.0.0.0 ixbt.market
+0.0.0.0 ixbt.media
+0.0.0.0 ixbt.pro
+0.0.0.0 ixbt.ru
+0.0.0.0 ixbt.shop
+0.0.0.0 ixbt.site
+0.0.0.0 ixbt.video

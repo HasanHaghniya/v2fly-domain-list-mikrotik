@@ -1,0 +1,2 @@
+0.0.0.0 deribit.cdn.prismic.io
+0.0.0.0 deribit.com

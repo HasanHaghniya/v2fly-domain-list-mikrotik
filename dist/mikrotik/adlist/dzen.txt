@@ -1,0 +1,2 @@
+0.0.0.0 dzen.ru
+0.0.0.0 dzeninfra.ru

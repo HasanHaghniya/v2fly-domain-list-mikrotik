@@ -1,0 +1,4 @@
+0.0.0.0 mysxl.cn
+0.0.0.0 sxl.cn
+0.0.0.0 sxlcdn.cn
+0.0.0.0 sxlcdn.com

@@ -1,0 +1,7 @@
+0.0.0.0 cian.ru
+0.0.0.0 cian.site
+0.0.0.0 ciangroup.ru
+0.0.0.0 dmir.ru
+0.0.0.0 poudobnee.com
+0.0.0.0 xn--80aaafbpzn5blfby1p.xn--p1ai
+0.0.0.0 xn--80aaeib8abrryx4k.xn--p1ai

@@ -1,0 +1,4 @@
+0.0.0.0 disq.us
+0.0.0.0 disqus.com
+0.0.0.0 disquscdn.com
+0.0.0.0 disqusservice.com

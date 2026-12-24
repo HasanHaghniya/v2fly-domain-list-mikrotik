@@ -1,0 +1,12 @@
+0.0.0.0 askdiandian.com
+0.0.0.0 diandianlife.top
+0.0.0.0 redelight.cn
+0.0.0.0 rednote.com
+0.0.0.0 rednote.com.my
+0.0.0.0 rednotecdn.com
+0.0.0.0 rnote.com
+0.0.0.0 xhscdn.com
+0.0.0.0 xhscdn.net
+0.0.0.0 xhslink.com
+0.0.0.0 xhsrcdn.com
+0.0.0.0 xiaohongshu.com

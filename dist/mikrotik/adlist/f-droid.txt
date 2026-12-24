@@ -1,0 +1,4 @@
+0.0.0.0 f-dro1d.org
+0.0.0.0 f-droid.com
+0.0.0.0 f-droid.org
+0.0.0.0 fdroid.org

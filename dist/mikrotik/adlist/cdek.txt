@@ -1,0 +1,3 @@
+0.0.0.0 ad-cdek.ru
+0.0.0.0 cdek.ru
+0.0.0.0 cdek.shopping

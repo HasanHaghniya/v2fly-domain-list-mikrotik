@@ -1,0 +1,3 @@
+0.0.0.0 lighter.exchange
+0.0.0.0 lighter.xyz
+0.0.0.0 zklighter.elliot.ai

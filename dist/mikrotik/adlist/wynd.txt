@@ -1,0 +1,2 @@
+0.0.0.0 wynd.network
+0.0.0.0 wyndlabs.ai

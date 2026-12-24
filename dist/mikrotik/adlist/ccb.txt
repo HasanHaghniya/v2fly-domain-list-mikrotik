@@ -1,0 +1,16 @@
+0.0.0.0 ccb-life.com.cn
+0.0.0.0 ccb.cn
+0.0.0.0 ccb.com
+0.0.0.0 ccb.com.cn
+0.0.0.0 ccbcos.com
+0.0.0.0 ccbfund.cn
+0.0.0.0 ccbfund.com
+0.0.0.0 ccbfund.com.cn
+0.0.0.0 ccbfutures.cn
+0.0.0.0 ccbfutures.com
+0.0.0.0 ccbintl.com.hk
+0.0.0.0 ccbleasing.com
+0.0.0.0 ccblife-test.com.cn
+0.0.0.0 ccbseoul.com
+0.0.0.0 ccbtrust.com.cn
+0.0.0.0 ccbxt.com

@@ -1,0 +1,2 @@
+0.0.0.0 pluto.tv
+0.0.0.0 plutotv.net

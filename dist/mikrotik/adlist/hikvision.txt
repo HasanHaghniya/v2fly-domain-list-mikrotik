@@ -1,0 +1,8 @@
+0.0.0.0 eziot.com
+0.0.0.0 ezviz.com
+0.0.0.0 hik-cloud.com
+0.0.0.0 hik-express.com
+0.0.0.0 hikiot.com
+0.0.0.0 hikmall.com
+0.0.0.0 hikvision.com
+0.0.0.0 ys7.com

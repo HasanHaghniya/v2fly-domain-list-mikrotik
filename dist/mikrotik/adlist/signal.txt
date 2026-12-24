@@ -1,0 +1,8 @@
+0.0.0.0 signal.art
+0.0.0.0 signal.group
+0.0.0.0 signal.link
+0.0.0.0 signal.me
+0.0.0.0 signal.org
+0.0.0.0 signal.tube
+0.0.0.0 signalusers.org
+0.0.0.0 whispersystems.org

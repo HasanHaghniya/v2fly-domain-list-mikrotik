@@ -1,0 +1,3 @@
+0.0.0.0 managedpki.ne.jp
+0.0.0.0 secom.co.jp
+0.0.0.0 secomtrust.net

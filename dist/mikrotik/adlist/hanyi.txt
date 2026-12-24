@@ -1,0 +1,7 @@
+0.0.0.0 fontstar.com.cn
+0.0.0.0 hanyi.com
+0.0.0.0 hanyi.com.cn
+0.0.0.0 hellofont.cn
+0.0.0.0 hellofontpreview.oss-cn-beijing.aliyuncs.com
+0.0.0.0 hellowebfont.com
+0.0.0.0 hellowebfonts.oss-cn-beijing.aliyuncs.com

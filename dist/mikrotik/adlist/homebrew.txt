@@ -1,0 +1,2 @@
+0.0.0.0 brew.sh
+0.0.0.0 homebrew.bintray.com

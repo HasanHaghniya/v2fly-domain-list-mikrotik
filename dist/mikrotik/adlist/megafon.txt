@@ -1,0 +1,17 @@
+0.0.0.0 inplat.ru
+0.0.0.0 megafon.cloud
+0.0.0.0 megafon.com
+0.0.0.0 megafon.ru
+0.0.0.0 megafonpro.ru
+0.0.0.0 megapbx.ru
+0.0.0.0 megatech-it.ru
+0.0.0.0 mgfn.ru
+0.0.0.0 mobileid.ru
+0.0.0.0 multifon.ru
+0.0.0.0 report-megafon.ru
+0.0.0.0 scartel.ru
+0.0.0.0 xn--80a9a4b.xn--p1ai
+0.0.0.0 xn--80aj3b.xn--p1ai
+0.0.0.0 xn--80arpq.xn--p1ai
+0.0.0.0 yota.ru
+0.0.0.0 yotagamer.ru

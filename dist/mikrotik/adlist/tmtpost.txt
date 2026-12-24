@@ -1,0 +1,8 @@
+0.0.0.0 72whys.com
+0.0.0.0 chaindd.com
+0.0.0.0 checkzeit.com
+0.0.0.0 tigeek.net.cn
+0.0.0.0 tivitv.com
+0.0.0.0 tmtpost.com
+0.0.0.0 tmtsmartlife.com
+0.0.0.0 tmtsmartrun.com

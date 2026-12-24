@@ -1,0 +1,3 @@
+0.0.0.0 amazontrust.com
+0.0.0.0 awstrust.com
+0.0.0.0 ss2.us

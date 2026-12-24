@@ -1,0 +1,3 @@
+0.0.0.0 mystrikingly.com
+0.0.0.0 strikingly.com
+0.0.0.0 strikinglycdn.com

@@ -1,0 +1,4 @@
+0.0.0.0 95504.net
+0.0.0.0 95504test.com
+0.0.0.0 cnpc.com.cn
+0.0.0.0 petrochina.com.cn

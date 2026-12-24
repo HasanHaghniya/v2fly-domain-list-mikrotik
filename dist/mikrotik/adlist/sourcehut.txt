@@ -1,0 +1,2 @@
+0.0.0.0 sourcehut.org
+0.0.0.0 sr.ht

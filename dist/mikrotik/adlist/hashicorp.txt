@@ -1,0 +1,8 @@
+0.0.0.0 consul.io
+0.0.0.0 hashicorp.com
+0.0.0.0 nomadproject.io
+0.0.0.0 packer.io
+0.0.0.0 terraform.io
+0.0.0.0 vagrantcloud.com
+0.0.0.0 vagrantup.com
+0.0.0.0 vaultproject.io

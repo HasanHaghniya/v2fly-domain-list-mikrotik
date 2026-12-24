@@ -1,0 +1,12 @@
+0.0.0.0 alt1-mtalk.google.com
+0.0.0.0 alt2-mtalk.google.com
+0.0.0.0 alt3-mtalk.google.com
+0.0.0.0 alt4-mtalk.google.com
+0.0.0.0 alt5-mtalk.google.com
+0.0.0.0 alt6-mtalk.google.com
+0.0.0.0 alt7-mtalk.google.com
+0.0.0.0 alt8-mtalk.google.com
+0.0.0.0 mtalk-dev.google.com
+0.0.0.0 mtalk-staging.google.com
+0.0.0.0 mtalk.google.com
+0.0.0.0 mtalk4.google.com

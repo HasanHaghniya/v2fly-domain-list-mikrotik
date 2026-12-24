@@ -1,0 +1,3 @@
+0.0.0.0 adsgram.ai
+0.0.0.0 nicegram.app
+0.0.0.0 nicegram.cloud

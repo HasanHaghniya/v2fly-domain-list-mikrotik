@@ -1,0 +1,2 @@
+0.0.0.0 wallhaven.cc
+0.0.0.0 whvn.cc

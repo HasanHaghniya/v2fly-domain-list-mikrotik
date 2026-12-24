@@ -1,0 +1,2 @@
+0.0.0.0 catchplay.com
+0.0.0.0 tra-ww000-cp.akamaized.net

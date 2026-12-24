@@ -1,0 +1,6 @@
+0.0.0.0 doure.net
+0.0.0.0 kuaipa.net
+0.0.0.0 miaopa.net
+0.0.0.0 yunlaopo.cc
+0.0.0.0 yunlaopo.com
+0.0.0.0 yunlaopo.net

@@ -1,0 +1,4 @@
+0.0.0.0 baltamatica.cn
+0.0.0.0 baltamatica.com
+0.0.0.0 baltamatica.net
+0.0.0.0 baltamatica.org.cn

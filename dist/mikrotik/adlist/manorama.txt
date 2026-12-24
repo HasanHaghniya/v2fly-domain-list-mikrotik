@@ -1,0 +1,12 @@
+0.0.0.0 malayalamanorama.com
+0.0.0.0 manorama.com
+0.0.0.0 manoramanews.com
+0.0.0.0 manoramaonline.com
+0.0.0.0 manoramayearbook.in
+0.0.0.0 onmanorama.com
+0.0.0.0 radiomango.fm
+0.0.0.0 theman.in
+0.0.0.0 theweek.in
+0.0.0.0 vanitaonline.com
+0.0.0.0 vanitha.in
+0.0.0.0 vanithaveedu.com

@@ -1,0 +1,12 @@
+0.0.0.0 amp-api-edge.media.apple.com
+0.0.0.0 applemusic.berlin
+0.0.0.0 applemusic.co
+0.0.0.0 applemusic.com
+0.0.0.0 applemusic.com.au
+0.0.0.0 applemusic.hamburg
+0.0.0.0 applemusic.wang
+0.0.0.0 applemusicconnect.com
+0.0.0.0 applemusicfestival.com
+0.0.0.0 music.apple.com
+0.0.0.0 musickit.net
+0.0.0.0 wwwapplemusic.com

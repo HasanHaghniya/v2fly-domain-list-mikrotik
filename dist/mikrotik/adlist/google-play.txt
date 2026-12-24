@@ -1,0 +1,7 @@
+0.0.0.0 googleplay.com
+0.0.0.0 play-fe.googleapis.com
+0.0.0.0 play-games.googleusercontent.com
+0.0.0.0 play-lh.googleusercontent.com
+0.0.0.0 play.google.com
+0.0.0.0 play.googleapis.com
+0.0.0.0 xn--ngstr-lra8j.com

@@ -1,0 +1,13 @@
+0.0.0.0 aki-game.com
+0.0.0.0 aki-game.net
+0.0.0.0 aki-game2.com
+0.0.0.0 aki-game2.net
+0.0.0.0 kurobbs.com
+0.0.0.0 kurogame-service.com
+0.0.0.0 kurogame.com
+0.0.0.0 kurogame.net
+0.0.0.0 kurogame.xyz
+0.0.0.0 kurogames-ads.com
+0.0.0.0 kurogames.com
+0.0.0.0 kurogames.net
+0.0.0.0 wutheringwaves.cn

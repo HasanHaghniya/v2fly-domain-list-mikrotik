@@ -1,0 +1,4 @@
+0.0.0.0 natgeomaps.com
+0.0.0.0 nationalgeographic.com
+0.0.0.0 nationalgeographicpartners.com
+0.0.0.0 ngeo.com

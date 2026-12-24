@@ -1,0 +1,6 @@
+0.0.0.0 apkpure.com
+0.0.0.0 apkpure.net
+0.0.0.0 apkpures.xyz
+0.0.0.0 cdnpure.com
+0.0.0.0 pureapk.com
+0.0.0.0 winudf.com

@@ -1,0 +1,14 @@
+0.0.0.0 benliton.com
+0.0.0.0 chinatimes.com
+0.0.0.0 chinatimes.com.tw
+0.0.0.0 ctee.com.tw
+0.0.0.0 ctitv.com.tw
+0.0.0.0 ctv.com.tw
+0.0.0.0 ctwant.com
+0.0.0.0 infotimes.com.tw
+0.0.0.0 lecoin.cc
+0.0.0.0 loveparents.org
+0.0.0.0 superstation.com.tw
+0.0.0.0 want-media.com
+0.0.0.0 wantblogger.com
+0.0.0.0 zwtvusa.com

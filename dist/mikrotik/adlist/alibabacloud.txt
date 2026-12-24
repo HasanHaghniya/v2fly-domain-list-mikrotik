@@ -1,0 +1,9 @@
+0.0.0.0 alibabacloud.co.in
+0.0.0.0 alibabacloud.com
+0.0.0.0 alibabacloud.com.au
+0.0.0.0 alibabacloud.com.hk
+0.0.0.0 alibabacloud.com.my
+0.0.0.0 alibabacloud.com.sg
+0.0.0.0 alibabacloud.com.tw
+0.0.0.0 alibabacloudsso.com
+0.0.0.0 alicloud.com

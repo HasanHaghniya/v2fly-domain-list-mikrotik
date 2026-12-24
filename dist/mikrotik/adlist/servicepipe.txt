@@ -1,0 +1,2 @@
+0.0.0.0 servicepipe.ru
+0.0.0.0 servicepipe.tech

@@ -1,0 +1,2 @@
+0.0.0.0 duolingo.cn
+0.0.0.0 duolingo.com

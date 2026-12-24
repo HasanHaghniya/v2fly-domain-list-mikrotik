@@ -1,0 +1,7 @@
+0.0.0.0 ebi.ac.uk
+0.0.0.0 embl-hamburg.de
+0.0.0.0 embl.de
+0.0.0.0 embl.fr
+0.0.0.0 embl.it
+0.0.0.0 embl.org
+0.0.0.0 emblstatic.net

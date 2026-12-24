@@ -1,0 +1,5 @@
+0.0.0.0 cursor-cdn.com
+0.0.0.0 cursor.com
+0.0.0.0 cursor.sh
+0.0.0.0 cursorapi.com
+0.0.0.0 cursorvm.com

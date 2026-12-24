@@ -1,0 +1,5 @@
+0.0.0.0 borneo.world
+0.0.0.0 borneoasia.com
+0.0.0.0 borneoschematic.com
+0.0.0.0 bosharso.net
+0.0.0.0 hostborneo.org

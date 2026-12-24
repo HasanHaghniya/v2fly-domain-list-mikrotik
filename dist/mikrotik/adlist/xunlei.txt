@@ -1,0 +1,13 @@
+0.0.0.0 00cdn.com
+0.0.0.0 88cdn.com
+0.0.0.0 8uri.cn
+0.0.0.0 guangyacdn.com
+0.0.0.0 guangyapan.com
+0.0.0.0 kanimg.com
+0.0.0.0 p2cdn.com
+0.0.0.0 sandai.net
+0.0.0.0 thundercdn.com
+0.0.0.0 thunderurl.com
+0.0.0.0 xunlei.com
+0.0.0.0 xycdn.com
+0.0.0.0 xycloud.com

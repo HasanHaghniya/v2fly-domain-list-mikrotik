@@ -1,0 +1,11 @@
+0.0.0.0 ads-pixiv.net
+0.0.0.0 booth.pm
+0.0.0.0 fanbox.cc
+0.0.0.0 pixiv-recommend.net
+0.0.0.0 pixiv.co.jp
+0.0.0.0 pixiv.help
+0.0.0.0 pixiv.me
+0.0.0.0 pixiv.net
+0.0.0.0 pixiv.org
+0.0.0.0 pixivision.net
+0.0.0.0 pximg.net

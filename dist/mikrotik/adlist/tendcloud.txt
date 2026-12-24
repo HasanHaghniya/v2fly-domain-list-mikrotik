@@ -1,0 +1,4 @@
+0.0.0.0 cpatrk.net
+0.0.0.0 talkingdata.com
+0.0.0.0 talkinggame.com
+0.0.0.0 tendcloud.com

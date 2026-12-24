@@ -1,0 +1,14 @@
+0.0.0.0 cell.com
+0.0.0.0 clinicalkey.com
+0.0.0.0 els-cdn.com
+0.0.0.0 elsevier-ae.com
+0.0.0.0 elsevier.com
+0.0.0.0 elsevier.io
+0.0.0.0 engineeringvillage.com
+0.0.0.0 evise.com
+0.0.0.0 fundinginstitutional.com
+0.0.0.0 knovel.com
+0.0.0.0 mendeley.com
+0.0.0.0 reaxys.com
+0.0.0.0 scival.com
+0.0.0.0 scopus.com

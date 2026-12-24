@@ -1,0 +1,4 @@
+0.0.0.0 newcoder.com
+0.0.0.0 nowcoder.com
+0.0.0.0 nowcoder.net
+0.0.0.0 nowcoder.org

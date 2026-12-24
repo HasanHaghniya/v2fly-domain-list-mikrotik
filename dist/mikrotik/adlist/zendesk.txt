@@ -1,0 +1,6 @@
+0.0.0.0 outbound.io
+0.0.0.0 zdassets.com
+0.0.0.0 zdusercontent.com
+0.0.0.0 zendesk.com
+0.0.0.0 zndsk.com
+0.0.0.0 zopim.com

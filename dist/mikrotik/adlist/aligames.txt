@@ -1,0 +1,5 @@
+0.0.0.0 9game.cn
+0.0.0.0 aligames.com
+0.0.0.0 jiaoyimao.cn
+0.0.0.0 jiaoyimao.com
+0.0.0.0 lingxigames.com

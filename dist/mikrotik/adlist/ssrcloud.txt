@@ -1,0 +1,3 @@
+0.0.0.0 airport-gov-cn.com
+0.0.0.0 cnix-gov-cn.com
+0.0.0.0 xn--d4ty0ojsqzfd.com

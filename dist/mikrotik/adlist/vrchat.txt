@@ -1,0 +1,3 @@
+0.0.0.0 vrchat.cloud
+0.0.0.0 vrchat.com
+0.0.0.0 vrchat.net

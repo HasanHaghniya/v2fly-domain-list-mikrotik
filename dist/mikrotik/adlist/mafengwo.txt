@@ -1,0 +1,3 @@
+0.0.0.0 mafengwo.cn
+0.0.0.0 mafengwo.com
+0.0.0.0 mafengwo.net

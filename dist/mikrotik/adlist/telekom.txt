@@ -1,0 +1,3 @@
+0.0.0.0 telekom.com
+0.0.0.0 telekom.de
+0.0.0.0 telesec.de

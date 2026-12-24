@@ -1,0 +1,11 @@
+0.0.0.0 dtf.ru
+0.0.0.0 joyreactor.cc
+0.0.0.0 opennet.dev
+0.0.0.0 opennet.ru
+0.0.0.0 pikabu.ru
+0.0.0.0 prodota.ru
+0.0.0.0 tischenko.su
+0.0.0.0 vc.ru
+0.0.0.0 yap.ru
+0.0.0.0 yapfiles.ru
+0.0.0.0 yaplakal.com

@@ -1,0 +1,7 @@
+0.0.0.0 dreamteamfc.com
+0.0.0.0 page3.com
+0.0.0.0 sunbingo.co.uk
+0.0.0.0 talksport.com
+0.0.0.0 thescottishsun.co.uk
+0.0.0.0 thesun.co.uk
+0.0.0.0 thesun.ie

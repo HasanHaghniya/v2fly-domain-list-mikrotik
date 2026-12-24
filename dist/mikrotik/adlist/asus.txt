@@ -1,0 +1,4 @@
+0.0.0.0 asus.com
+0.0.0.0 asus.com.cn
+0.0.0.0 asuscloud.com
+0.0.0.0 asuswebstorage.com

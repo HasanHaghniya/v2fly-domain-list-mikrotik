@@ -1,0 +1,6 @@
+0.0.0.0 fanfictionero.com
+0.0.0.0 fic.fan
+0.0.0.0 ficador.com
+0.0.0.0 ficbook.net
+0.0.0.0 ficmania.com
+0.0.0.0 teinon.net

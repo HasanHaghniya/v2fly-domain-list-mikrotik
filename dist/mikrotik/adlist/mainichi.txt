@@ -1,0 +1,10 @@
+0.0.0.0 machigoto.jp
+0.0.0.0 mainichi-athletepartners.jp
+0.0.0.0 mainichi.jp
+0.0.0.0 mainichibooks.com
+0.0.0.0 meijinsen.jp
+0.0.0.0 mirailab.tech
+0.0.0.0 mottainai.info
+0.0.0.0 newsgawakaru.com
+0.0.0.0 sponichi.co.jp
+0.0.0.0 weekly-economist.com

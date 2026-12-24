@@ -1,0 +1,7 @@
+0.0.0.0 coolbuy.com
+0.0.0.0 ifanr.cn
+0.0.0.0 ifanr.com
+0.0.0.0 ifanr.in
+0.0.0.0 ifanrusercontent.com
+0.0.0.0 ifanrx.com
+0.0.0.0 minapp.com

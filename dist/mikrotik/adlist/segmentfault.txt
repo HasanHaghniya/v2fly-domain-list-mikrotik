@@ -1,0 +1,2 @@
+0.0.0.0 segmentfault.com
+0.0.0.0 sifou.com

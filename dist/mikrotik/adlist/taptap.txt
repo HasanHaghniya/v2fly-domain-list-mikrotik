@@ -1,0 +1,7 @@
+0.0.0.0 tapapks.com
+0.0.0.0 tapimg.com
+0.0.0.0 tapimg.net
+0.0.0.0 taptap.cn
+0.0.0.0 taptap.com
+0.0.0.0 taptap.io
+0.0.0.0 taptapdada.com

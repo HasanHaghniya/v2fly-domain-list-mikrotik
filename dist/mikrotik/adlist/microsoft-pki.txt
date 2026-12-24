@@ -1,0 +1,6 @@
+0.0.0.0 crl.microsoft.com
+0.0.0.0 mscrl.microsoft.com
+0.0.0.0 msocsp.com
+0.0.0.0 ocsp.microsoft.com
+0.0.0.0 oneocsp.microsoft.com
+0.0.0.0 www.microsoft.com

@@ -1,0 +1,2 @@
+0.0.0.0 soyjak.party
+0.0.0.0 soyjak.st

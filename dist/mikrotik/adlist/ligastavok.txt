@@ -1,0 +1,4 @@
+0.0.0.0 ligadobra.ru
+0.0.0.0 ligastavok-csr.ru
+0.0.0.0 ligastavok.ru
+0.0.0.0 sozvezdie-dobra.ru

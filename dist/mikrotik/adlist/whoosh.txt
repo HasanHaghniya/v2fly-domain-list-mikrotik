@@ -1,0 +1,2 @@
+0.0.0.0 whoosh-bike.ru
+0.0.0.0 whoosh.bike

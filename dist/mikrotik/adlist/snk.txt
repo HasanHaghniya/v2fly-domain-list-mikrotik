@@ -1,0 +1,4 @@
+0.0.0.0 snk-corp.co.jp
+0.0.0.0 snk-corp.info
+0.0.0.0 snkesports.com
+0.0.0.0 snkplaymore.info

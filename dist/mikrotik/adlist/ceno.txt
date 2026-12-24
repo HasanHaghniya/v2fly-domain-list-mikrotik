@@ -1,0 +1,2 @@
+0.0.0.0 ceno.app
+0.0.0.0 censorship.no

@@ -1,0 +1,7 @@
+0.0.0.0 bbtv.cn
+0.0.0.0 bestv.com.cn
+0.0.0.0 bestvcdn.cn
+0.0.0.0 bestvcdn.com
+0.0.0.0 bestvcdn.com.cn
+0.0.0.0 bestvcdn.net
+0.0.0.0 smgbb.cn

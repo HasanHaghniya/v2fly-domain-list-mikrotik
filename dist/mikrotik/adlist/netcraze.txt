@@ -1,0 +1,5 @@
+0.0.0.0 crazedns.ru
+0.0.0.0 netcraze.club
+0.0.0.0 netcraze.link
+0.0.0.0 netcraze.pro
+0.0.0.0 netcraze.ru

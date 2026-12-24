@@ -1,0 +1,8 @@
+0.0.0.0 annas-archive.gd
+0.0.0.0 annas-archive.gl
+0.0.0.0 annas-archive.in
+0.0.0.0 annas-archive.li
+0.0.0.0 annas-archive.org
+0.0.0.0 annas-archive.pk
+0.0.0.0 annas-archive.pm
+0.0.0.0 annas-archive.se

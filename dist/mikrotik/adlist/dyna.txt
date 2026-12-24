@@ -1,0 +1,5 @@
+0.0.0.0 dynacw.co.jp
+0.0.0.0 dynacw.com
+0.0.0.0 dynacw.com.cn
+0.0.0.0 dynacw.com.hk
+0.0.0.0 dynacw.com.tw

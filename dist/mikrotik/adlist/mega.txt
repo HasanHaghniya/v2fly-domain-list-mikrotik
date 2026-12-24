@@ -1,0 +1,7 @@
+0.0.0.0 mega.co.nz
+0.0.0.0 mega.io
+0.0.0.0 mega.nz
+0.0.0.0 megaad.nz
+0.0.0.0 megapay.nz
+0.0.0.0 megas4.com
+0.0.0.0 transfer.it

@@ -1,0 +1,9 @@
+0.0.0.0 udalogistic.cn
+0.0.0.0 udalogistic.com
+0.0.0.0 ydsys.cn
+0.0.0.0 yunda56.com
+0.0.0.0 yundaex.cn
+0.0.0.0 yundaex.com
+0.0.0.0 yundalog.com
+0.0.0.0 yundaltl.com
+0.0.0.0 yundasys.com

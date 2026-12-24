@@ -1,0 +1,17 @@
+0.0.0.0 appdomain.cloud
+0.0.0.0 bluemix.com
+0.0.0.0 bluemix.net
+0.0.0.0 consul.io
+0.0.0.0 hashicorp.com
+0.0.0.0 ibm.com
+0.0.0.0 ibm.eu
+0.0.0.0 ibm.net
+0.0.0.0 ibm.us
+0.0.0.0 nomadproject.io
+0.0.0.0 packer.io
+0.0.0.0 s-bluemix.net
+0.0.0.0 s81c.com
+0.0.0.0 terraform.io
+0.0.0.0 vagrantcloud.com
+0.0.0.0 vagrantup.com
+0.0.0.0 vaultproject.io

@@ -1,0 +1,10 @@
+0.0.0.0 videopress.com
+0.0.0.0 w.org
+0.0.0.0 wordcamp.org
+0.0.0.0 wordpress.com
+0.0.0.0 wordpress.net
+0.0.0.0 wordpress.org
+0.0.0.0 wordpress.tv
+0.0.0.0 wp-themes.com
+0.0.0.0 wp.com
+0.0.0.0 wpvip.com

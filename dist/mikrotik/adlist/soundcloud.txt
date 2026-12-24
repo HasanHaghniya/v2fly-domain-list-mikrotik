@@ -1,0 +1,3 @@
+0.0.0.0 sndcdn.com
+0.0.0.0 soundcloud.cloud
+0.0.0.0 soundcloud.com

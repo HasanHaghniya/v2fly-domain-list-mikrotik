@@ -1,0 +1,8 @@
+0.0.0.0 hihonor.cn
+0.0.0.0 hihonor.com
+0.0.0.0 hihonorcdn.com
+0.0.0.0 hihonorcloud.com
+0.0.0.0 honor.cn
+0.0.0.0 honor.com
+0.0.0.0 honor.com.cn
+0.0.0.0 honorfile.com

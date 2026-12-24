@@ -1,0 +1,3 @@
+0.0.0.0 zynga.com
+0.0.0.0 zyngaplayersupport.com
+0.0.0.0 zyngapoker.com

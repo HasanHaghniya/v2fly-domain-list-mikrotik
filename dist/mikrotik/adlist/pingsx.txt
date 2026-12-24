@@ -1,0 +1,2 @@
+0.0.0.0 ping.sx
+0.0.0.0 public-us-pingsx.api.clonoth.com

@@ -1,0 +1,4 @@
+0.0.0.0 onekey-asset.com
+0.0.0.0 onekey.so
+0.0.0.0 onekey.zendesk.com
+0.0.0.0 onekeycn.com

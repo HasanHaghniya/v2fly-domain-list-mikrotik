@@ -1,0 +1,4 @@
+0.0.0.0 xda-cdn.com
+0.0.0.0 xda-developers.com
+0.0.0.0 xdaforums.com
+0.0.0.0 xdaimages.com

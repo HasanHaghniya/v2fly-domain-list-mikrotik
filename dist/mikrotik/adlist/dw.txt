@@ -1,0 +1,2 @@
+0.0.0.0 deutschewelle.h-cdn.com
+0.0.0.0 dw.com

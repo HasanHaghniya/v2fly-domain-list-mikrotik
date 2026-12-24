@@ -1,0 +1,14 @@
+0.0.0.0 2gis.ae
+0.0.0.0 2gis.am
+0.0.0.0 2gis.az
+0.0.0.0 2gis.by
+0.0.0.0 2gis.com
+0.0.0.0 2gis.com.cy
+0.0.0.0 2gis.cz
+0.0.0.0 2gis.ge
+0.0.0.0 2gis.kg
+0.0.0.0 2gis.kz
+0.0.0.0 2gis.ru
+0.0.0.0 2gis.tech
+0.0.0.0 2gis.tj
+0.0.0.0 2gis.uz

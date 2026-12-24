@@ -1,0 +1,3 @@
+0.0.0.0 fly.dev
+0.0.0.0 fly.io
+0.0.0.0 flyio.net

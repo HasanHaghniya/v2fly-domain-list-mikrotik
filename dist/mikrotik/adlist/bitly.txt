@@ -1,0 +1,3 @@
+0.0.0.0 bit.ly
+0.0.0.0 bitly.com
+0.0.0.0 bitly.is

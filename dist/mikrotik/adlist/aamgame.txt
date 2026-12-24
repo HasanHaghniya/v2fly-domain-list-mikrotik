@@ -1,0 +1,5 @@
+0.0.0.0 aamgame.com
+0.0.0.0 aamgame.mobi
+0.0.0.0 aamgame.net
+0.0.0.0 aamsmart.com
+0.0.0.0 singworld.net

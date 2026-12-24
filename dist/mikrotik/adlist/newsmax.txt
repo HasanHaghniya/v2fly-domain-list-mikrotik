@@ -1,0 +1,4 @@
+0.0.0.0 andysparis.com
+0.0.0.0 newsmax.com
+0.0.0.0 newsmax.in
+0.0.0.0 newsmaxtv.com

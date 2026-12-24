@@ -1,0 +1,5 @@
+0.0.0.0 kinopoisk-ru.clstorage.net
+0.0.0.0 kinopoisk.ru
+0.0.0.0 kp-config-smart-tv.akamaized.net
+0.0.0.0 kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
+0.0.0.0 kp.yandex.net

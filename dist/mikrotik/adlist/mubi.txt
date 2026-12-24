@@ -1,0 +1,2 @@
+0.0.0.0 mubi.com
+0.0.0.0 mubicdn.net

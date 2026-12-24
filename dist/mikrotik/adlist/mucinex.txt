@@ -1,0 +1,8 @@
+0.0.0.0 mucinex.ca
+0.0.0.0 mucinex.cn
+0.0.0.0 mucinex.co.nz
+0.0.0.0 mucinex.com
+0.0.0.0 mucinex.com.cn
+0.0.0.0 mucinex.net
+0.0.0.0 mucinex.tv
+0.0.0.0 mucinexprofessional.com

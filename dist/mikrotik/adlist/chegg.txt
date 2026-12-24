@@ -1,0 +1,2 @@
+0.0.0.0 chegg.com
+0.0.0.0 cheggcdn.com

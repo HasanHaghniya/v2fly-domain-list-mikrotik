@@ -1,0 +1,10 @@
+0.0.0.0 gongqingyun.cn
+0.0.0.0 jzfz.net
+0.0.0.0 sumkoo.cn
+0.0.0.0 sumkoo.com
+0.0.0.0 sumkoo.net
+0.0.0.0 veeqi.net
+0.0.0.0 wenmingban.com
+0.0.0.0 zhiyuanhe.cn
+0.0.0.0 zhiyuanyun.com.cn
+0.0.0.0 zyhe.com.cn

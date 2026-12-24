@@ -1,0 +1,14 @@
+0.0.0.0 bilicdn1.com
+0.0.0.0 bilicdn2.com
+0.0.0.0 bilicdn3.com
+0.0.0.0 bilicdn4.com
+0.0.0.0 bilicdn5.com
+0.0.0.0 biliimg.com
+0.0.0.0 bilivideo.cn
+0.0.0.0 bilivideo.com
+0.0.0.0 bilivideo.net
+0.0.0.0 hdslb.com
+0.0.0.0 hdslb.org
+0.0.0.0 maoercdn.com
+0.0.0.0 mincdn.com
+0.0.0.0 upos-hz-mirrorakam.akamaized.net

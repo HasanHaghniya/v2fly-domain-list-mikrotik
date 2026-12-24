@@ -1,0 +1,12 @@
+0.0.0.0 codei.sh
+0.0.0.0 codeish.co
+0.0.0.0 codeish.io
+0.0.0.0 heroku-app.com
+0.0.0.0 heroku-charge.com
+0.0.0.0 heroku.co
+0.0.0.0 heroku.com
+0.0.0.0 heroku.me
+0.0.0.0 herokuapp.com
+0.0.0.0 herokucdn.com
+0.0.0.0 herokucharge.com
+0.0.0.0 herokussl.com

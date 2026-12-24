@@ -1,0 +1,9 @@
+0.0.0.0 pm.me
+0.0.0.0 proton.me
+0.0.0.0 protonmail.ch
+0.0.0.0 protonmail.com
+0.0.0.0 protonstatus.com
+0.0.0.0 protontech.ch
+0.0.0.0 protonvpn.ch
+0.0.0.0 protonvpn.com
+0.0.0.0 protonweb.com

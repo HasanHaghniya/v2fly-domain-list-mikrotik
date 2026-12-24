@@ -1,0 +1,16 @@
+0.0.0.0 webex.ca
+0.0.0.0 webex.co.in
+0.0.0.0 webex.co.it
+0.0.0.0 webex.co.jp
+0.0.0.0 webex.co.kr
+0.0.0.0 webex.co.nz
+0.0.0.0 webex.co.uk
+0.0.0.0 webex.com
+0.0.0.0 webex.com.au
+0.0.0.0 webex.com.br
+0.0.0.0 webex.com.cn
+0.0.0.0 webex.com.hk
+0.0.0.0 webex.com.mx
+0.0.0.0 webex.de
+0.0.0.0 webex.es
+0.0.0.0 webex.fr

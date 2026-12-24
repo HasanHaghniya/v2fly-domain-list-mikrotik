@@ -1,0 +1,2 @@
+0.0.0.0 applysquare.com
+0.0.0.0 applysquare.net

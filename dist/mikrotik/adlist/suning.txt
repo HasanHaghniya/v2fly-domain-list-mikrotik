@@ -1,0 +1,6 @@
+0.0.0.0 cnsuning.com
+0.0.0.0 suning.cn
+0.0.0.0 suning.com
+0.0.0.0 suningcloud.com
+0.0.0.0 suningestate.com
+0.0.0.0 suningholdings.com

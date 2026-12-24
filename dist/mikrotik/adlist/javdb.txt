@@ -1,0 +1,4 @@
+0.0.0.0 jav.app
+0.0.0.0 javdb.com
+0.0.0.0 jdbimgs.com
+0.0.0.0 jdbstatic.com

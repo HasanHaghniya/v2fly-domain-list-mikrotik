@@ -1,0 +1,7 @@
+0.0.0.0 cdpred.services
+0.0.0.0 cdprojekt.com
+0.0.0.0 cdprojekt.red
+0.0.0.0 cdprojektred.com
+0.0.0.0 cyberpunk.net
+0.0.0.0 playgwent.com
+0.0.0.0 thewitcher.com

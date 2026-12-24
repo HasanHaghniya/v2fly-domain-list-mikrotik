@@ -1,0 +1,10 @@
+0.0.0.0 biji.com
+0.0.0.0 ddmogo.com
+0.0.0.0 dedao.cn
+0.0.0.0 igetget.cn
+0.0.0.0 igetget.com
+0.0.0.0 luojilab.com
+0.0.0.0 mogoo.com
+0.0.0.0 sao.cn
+0.0.0.0 saolife.com
+0.0.0.0 umiwi.com

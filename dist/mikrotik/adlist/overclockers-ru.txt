@@ -1,0 +1,12 @@
+0.0.0.0 ovcl.ru
+0.0.0.0 overclock.ru
+0.0.0.0 overclocker.ru
+0.0.0.0 overclockers.ru
+0.0.0.0 overclocking.ru
+0.0.0.0 overi.ru
+0.0.0.0 xn--80aglfyfk.xn--p1ai
+0.0.0.0 xn--80aglzei.xn--p1ai
+0.0.0.0 xn--b1agatafrepfl.xn--p1ai
+0.0.0.0 xn--b1agpaeoen.xn--p1ai
+0.0.0.0 xn--b1agzk.xn--p1ai
+0.0.0.0 xn--b1agzk9c.xn--p1ai

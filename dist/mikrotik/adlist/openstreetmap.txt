@@ -1,0 +1,9 @@
+0.0.0.0 openmaps.org
+0.0.0.0 openstreetmap.com
+0.0.0.0 openstreetmap.net
+0.0.0.0 openstreetmap.org
+0.0.0.0 openstreetmaps.org
+0.0.0.0 osm.org
+0.0.0.0 osmfoundation.org
+0.0.0.0 stateofthemap.com
+0.0.0.0 stateofthemap.org

@@ -1,0 +1,6 @@
+0.0.0.0 sci-hub.ee
+0.0.0.0 sci-hub.it.nf
+0.0.0.0 sci-hub.mksa.top
+0.0.0.0 sci-hub.se
+0.0.0.0 sci-hub.st
+0.0.0.0 sci.hubg.org

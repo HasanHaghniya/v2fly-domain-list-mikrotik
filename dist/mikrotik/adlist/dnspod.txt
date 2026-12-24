@@ -1,0 +1,14 @@
+0.0.0.0 dns.pub
+0.0.0.0 dnsapi.cn
+0.0.0.0 dnspod.cn
+0.0.0.0 dnspod.com
+0.0.0.0 dnspod.com.cn
+0.0.0.0 dnspod.mobi
+0.0.0.0 dnspod.net
+0.0.0.0 dnspod.org
+0.0.0.0 dnsv2.com
+0.0.0.0 dnsv3.com
+0.0.0.0 dnsv4.com
+0.0.0.0 dnsv5.com
+0.0.0.0 doh.pub
+0.0.0.0 dot.pub

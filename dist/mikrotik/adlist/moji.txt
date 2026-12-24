@@ -1,0 +1,6 @@
+0.0.0.0 airnut.com
+0.0.0.0 moji.com
+0.0.0.0 moji001.com
+0.0.0.0 moji002.com
+0.0.0.0 mojicdn.com
+0.0.0.0 mojichina.com

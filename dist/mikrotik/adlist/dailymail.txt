@@ -1,0 +1,17 @@
+0.0.0.0 anm.co.uk
+0.0.0.0 dailym.ai
+0.0.0.0 dailymail.co.uk
+0.0.0.0 dailymail.com
+0.0.0.0 dailymail.com.au
+0.0.0.0 dailymail.dk
+0.0.0.0 dailymailonline.com
+0.0.0.0 dmgmediaprivacy.co.uk
+0.0.0.0 mailhealth.com
+0.0.0.0 mailonline.co.uk
+0.0.0.0 mailonline.com
+0.0.0.0 mailonsunday.co.uk
+0.0.0.0 mailonsunday.ie
+0.0.0.0 metro.co.uk
+0.0.0.0 mol.im
+0.0.0.0 thisismoney.co.uk
+0.0.0.0 thismon.ee

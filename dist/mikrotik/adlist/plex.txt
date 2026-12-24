@@ -1,0 +1,4 @@
+0.0.0.0 plex.com
+0.0.0.0 plex.services
+0.0.0.0 plex.tv
+0.0.0.0 plexapp.com

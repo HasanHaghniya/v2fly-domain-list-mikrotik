@@ -1,0 +1,2 @@
+0.0.0.0 omaps.app
+0.0.0.0 organicmaps.app

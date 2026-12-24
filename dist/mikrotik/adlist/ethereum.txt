@@ -1,0 +1,4 @@
+0.0.0.0 devcon.org
+0.0.0.0 ethereum.foundation
+0.0.0.0 ethereum.org
+0.0.0.0 etherscan.io

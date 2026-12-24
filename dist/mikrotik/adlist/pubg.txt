@@ -1,0 +1,4 @@
+0.0.0.0 kraftonde.com
+0.0.0.0 playbattlegrounds.com
+0.0.0.0 pubg.com
+0.0.0.0 pubg1.battleye.com

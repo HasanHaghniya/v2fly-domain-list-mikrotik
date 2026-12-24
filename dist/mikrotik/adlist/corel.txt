@@ -1,0 +1,5 @@
+0.0.0.0 corel.com
+0.0.0.0 corel.net
+0.0.0.0 coreldraw.app
+0.0.0.0 coreldraw.com
+0.0.0.0 corelstore.com

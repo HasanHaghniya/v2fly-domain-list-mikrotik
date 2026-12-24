@@ -1,0 +1,8 @@
+0.0.0.0 ai.meta.com
+0.0.0.0 aidemos.meta.com
+0.0.0.0 llama.com
+0.0.0.0 meta.ai
+0.0.0.0 metaaiusercontent.com
+0.0.0.0 metaaivm.com
+0.0.0.0 muse.ai
+0.0.0.0 vibes.ai

@@ -1,0 +1,5 @@
+0.0.0.0 gannett-cdn.com
+0.0.0.0 gannett.com
+0.0.0.0 gannettdigital.com
+0.0.0.0 usatoday.com
+0.0.0.0 usatodaynetworkservice.com

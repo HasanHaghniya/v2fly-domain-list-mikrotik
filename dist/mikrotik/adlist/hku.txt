@@ -1,0 +1,4 @@
+0.0.0.0 hku.edu.hk
+0.0.0.0 hku.hk
+0.0.0.0 xn--pssu7cv61af44b.hk
+0.0.0.0 xn--pssu7cv61af44b.xn--j6w193g

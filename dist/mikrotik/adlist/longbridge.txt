@@ -1,0 +1,12 @@
+0.0.0.0 lbctrl.com
+0.0.0.0 lbkrs.com
+0.0.0.0 longbridge.cloud
+0.0.0.0 longbridge.cn
+0.0.0.0 longbridge.com
+0.0.0.0 longbridge.global
+0.0.0.0 longbridge.hk
+0.0.0.0 longbridge.sg
+0.0.0.0 longbridgeapp.com
+0.0.0.0 longbridgehk.com
+0.0.0.0 longportapp.com
+0.0.0.0 wbrks.com

@@ -1,0 +1,8 @@
+0.0.0.0 cuhk.edu.hk
+0.0.0.0 cuhk.hk
+0.0.0.0 xn--fiq80y.hk
+0.0.0.0 xn--fiq80y.xn--j6w193g
+0.0.0.0 xn--fiq80y3xbiwr.hk
+0.0.0.0 xn--fiq80y3xbiwr.xn--j6w193g
+0.0.0.0 xn--fiq80y3xbiwrs0kiu9d.hk
+0.0.0.0 xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g

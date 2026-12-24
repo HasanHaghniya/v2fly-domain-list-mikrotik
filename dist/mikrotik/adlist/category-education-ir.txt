@@ -1,0 +1,10 @@
+0.0.0.0 done.ir
+0.0.0.0 faradars.org
+0.0.0.0 git.ir
+0.0.0.0 iranlms.org
+0.0.0.0 learnby.ir
+0.0.0.0 maktabkhooneh.org
+0.0.0.0 melotar.com
+0.0.0.0 newdars.com
+0.0.0.0 toplearn.com
+0.0.0.0 webinarplus.online

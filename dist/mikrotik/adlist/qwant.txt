@@ -1,0 +1,4 @@
+0.0.0.0 qwant.com
+0.0.0.0 qwant.de
+0.0.0.0 qwant.fr
+0.0.0.0 qwant.it

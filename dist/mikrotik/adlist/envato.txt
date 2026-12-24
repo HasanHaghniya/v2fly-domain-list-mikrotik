@@ -1,0 +1,4 @@
+0.0.0.0 envato-static.com
+0.0.0.0 envato.com
+0.0.0.0 envatousercontent.com
+0.0.0.0 themeforest.net

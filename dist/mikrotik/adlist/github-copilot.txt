@@ -1,0 +1,7 @@
+0.0.0.0 copilot-proxy.githubusercontent.com
+0.0.0.0 copilot-telemetry-service.githubusercontent.com
+0.0.0.0 copilot-telemetry.githubusercontent.com
+0.0.0.0 copilot-workspace.githubnext.com
+0.0.0.0 copilotprodattachments.blob.core.windows.net
+0.0.0.0 githubcopilot.com
+0.0.0.0 production-copilot-host-westus.webpubsub.azure.com

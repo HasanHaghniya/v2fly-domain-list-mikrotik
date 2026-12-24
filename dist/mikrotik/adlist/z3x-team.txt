@@ -1,0 +1,2 @@
+0.0.0.0 easy-jtag.com
+0.0.0.0 z3x-team.com

@@ -1,0 +1,2 @@
+0.0.0.0 bitflyer.com
+0.0.0.0 bitflyer.jp

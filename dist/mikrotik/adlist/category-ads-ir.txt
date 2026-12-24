@@ -1,0 +1,7 @@
+0.0.0.0 adivery.com
+0.0.0.0 adivery.ir
+0.0.0.0 kaprila.com
+0.0.0.0 najva.com
+0.0.0.0 sabavision.com
+0.0.0.0 tapsell.ir
+0.0.0.0 yektanet.com

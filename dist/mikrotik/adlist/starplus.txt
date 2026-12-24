@@ -1,0 +1,6 @@
+0.0.0.0 star.api.edge.bamgrid.com
+0.0.0.0 star.connections.edge.bamgrid.com
+0.0.0.0 star.content.edge.bamgrid.com
+0.0.0.0 star.playback.edge.bamgrid.com
+0.0.0.0 starott.com
+0.0.0.0 starplus.com

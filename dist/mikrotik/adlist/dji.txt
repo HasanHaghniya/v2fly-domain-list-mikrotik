@@ -1,0 +1,10 @@
+0.0.0.0 dji.com
+0.0.0.0 dji.ink
+0.0.0.0 dji.net
+0.0.0.0 djicdn.com
+0.0.0.0 djigate.com
+0.0.0.0 djiits.com
+0.0.0.0 djiops.com
+0.0.0.0 djiservice.org
+0.0.0.0 robomaster.com
+0.0.0.0 skypixel.com

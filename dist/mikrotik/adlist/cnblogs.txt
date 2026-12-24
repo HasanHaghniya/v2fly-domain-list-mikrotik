@@ -1,0 +1,8 @@
+0.0.0.0 blogjava.net
+0.0.0.0 cnblogs.com
+0.0.0.0 cnblogs.vip
+0.0.0.0 cnitblog.com
+0.0.0.0 cnweblog.com
+0.0.0.0 cppblog.com
+0.0.0.0 phpweblog.net
+0.0.0.0 teachblog.net

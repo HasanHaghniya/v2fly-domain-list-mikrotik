@@ -1,0 +1,3 @@
+0.0.0.0 jinshuju.net
+0.0.0.0 jinshujucdn.com
+0.0.0.0 jsj.top

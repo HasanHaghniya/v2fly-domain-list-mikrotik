@@ -1,0 +1,11 @@
+0.0.0.0 dtci.co
+0.0.0.0 dtci.technology
+0.0.0.0 espn.api.edge.bamgrid.com
+0.0.0.0 espn.co.uk
+0.0.0.0 espn.com
+0.0.0.0 espn.hb.omtrdc.net
+0.0.0.0 espn.net
+0.0.0.0 espncdn.com
+0.0.0.0 espndotcom.tt.omtrdc.net
+0.0.0.0 espnqa.com
+0.0.0.0 watchespn.com

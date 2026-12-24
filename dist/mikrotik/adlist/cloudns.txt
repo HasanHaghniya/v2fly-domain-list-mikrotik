@@ -1,0 +1,2 @@
+0.0.0.0 cloudns.nz
+0.0.0.0 cloudns.ph

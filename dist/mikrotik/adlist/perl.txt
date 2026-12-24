@@ -1,0 +1,5 @@
+0.0.0.0 cpan.org
+0.0.0.0 metacpan.org
+0.0.0.0 modperl.pl
+0.0.0.0 perl.apache.org
+0.0.0.0 perl.org

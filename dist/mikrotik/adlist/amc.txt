@@ -1,0 +1,5 @@
+0.0.0.0 amc.com
+0.0.0.0 amcn.com
+0.0.0.0 amcnetworks.com
+0.0.0.0 amcplus.com
+0.0.0.0 e5a6ae085b6c43020dea230eb0c0ecc33a188227507da97b8ecc05eb8beace6.us-east-1.prod.service.minerva.devices.a2z.com

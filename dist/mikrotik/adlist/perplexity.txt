@@ -1,0 +1,5 @@
+0.0.0.0 perplexity.ai
+0.0.0.0 perplexity.com
+0.0.0.0 ppl-ai-file-upload.s3.amazonaws.com
+0.0.0.0 pplx-res.cloudinary.com
+0.0.0.0 pplx.ai
