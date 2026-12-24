@@ -1,0 +1,34 @@
+name: Mirror v2fly to MikroTik & Universal Lists
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout mirror repo
+        uses: actions/checkout@v4
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Fetch latest v2fly & generate all categories
+        run: cargo run --release
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dist/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: mirror v2fly lists ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No changes detected."
+          fi
