@@ -1,43 +1,43 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:airchina"]
-/ip dns static add name="airchina.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchina.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchinacargo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchinagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchinalimited.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchinalimited.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="airchinalimited.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="fly-airchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="phoenixmiles.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="phoenixmiles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
-/ip dns static add name="phoenixmiles.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina"
+:do { /ip dns static add name="airchina.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchina.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchinacargo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchinagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchinalimited.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchinalimited.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="airchinalimited.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="fly-airchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="phoenixmiles.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="phoenixmiles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}
+:do { /ip dns static add name="phoenixmiles.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:airchina" } on-error={}

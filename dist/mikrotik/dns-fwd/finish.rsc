@@ -1,44 +1,44 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:finish"]
-/ip dns static add name="dishwashingexpert.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finish.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finisharabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishbrasil.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishdishwashing.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishdishwashing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishinfo.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishkilpailu.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="finishwin.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
-/ip dns static add name="yarininsuyu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish"
+:do { /ip dns static add name="dishwashingexpert.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finish.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finisharabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishbrasil.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishdishwashing.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishdishwashing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishinfo.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishkilpailu.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="finishwin.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}
+:do { /ip dns static add name="yarininsuyu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:finish" } on-error={}

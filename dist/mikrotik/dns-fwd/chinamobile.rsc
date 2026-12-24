@@ -1,42 +1,42 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:chinamobile"]
-/ip dns static add name="10086.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="139.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="5gxcx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="andfx.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="andfx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="chinamobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="chinamobiledevice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="chinamobileltd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmcc-cs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmdcxls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmecloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmft.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmicapm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmicrwx.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmicvip.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmread.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cmvideo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cxzx10086.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="cytxl.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="ecpan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="fetion-portal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="fetionpic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="fxltsbl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="hfx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="komect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="migu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="migucloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="migufun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="miguvideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="mmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="mmarket6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="mnc000.mcc460.pub.3gppnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="mnc002.mcc460.pub.3gppnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="mnc004.mcc460.pub.3gppnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="mnc007.mcc460.pub.3gppnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="online-cmcc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
-/ip dns static add name="zdsdp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile"
+:do { /ip dns static add name="10086.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="139.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="5gxcx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="andfx.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="andfx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="chinamobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="chinamobiledevice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="chinamobileltd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmcc-cs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmdcxls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmecloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmft.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmicapm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmicrwx.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmicvip.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmread.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cmvideo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cxzx10086.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="cytxl.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="ecpan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="fetion-portal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="fetionpic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="fxltsbl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="hfx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="komect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="migu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="migucloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="migufun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="miguvideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="mmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="mmarket6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="mnc000.mcc460.pub.3gppnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="mnc002.mcc460.pub.3gppnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="mnc004.mcc460.pub.3gppnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="mnc007.mcc460.pub.3gppnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="online-cmcc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}
+:do { /ip dns static add name="zdsdp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:chinamobile" } on-error={}

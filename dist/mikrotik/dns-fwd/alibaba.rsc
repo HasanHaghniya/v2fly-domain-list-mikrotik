@@ -1,376 +1,376 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:alibaba"]
-/ip dns static add name="11222.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="1688.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="25pp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="56che.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="56xiniao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="88cha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="95095.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="9game.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="9xsecndns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="a-map.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="a-map.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="a-map.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="a-map.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="acloudrender.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="adash.man.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ae-rus.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aedns.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aeplatform.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aestatic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ali-health.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliapp.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibaba-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibaba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabachengdun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabachengdun.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacloud.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacloud.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacloud.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacloud.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacloud.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacloud.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacloudsso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabacorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabadesign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabadoctor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabafonts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabafoundation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabafuturehotel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabapictures.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabaplanet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabaued.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alibabausercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alicloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alicloudccp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alidayu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alidns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliexpress-media.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliexpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliexpress.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alifanyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aligames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aligenie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aligfwaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alihealth.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alihealth.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alihealth.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alihive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alikmd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alikunlun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alikunlun.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alimama.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alimama.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alimebot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alimei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alimmdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alios.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipay-eco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipay.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipay.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipaydns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipaylog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipaymo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipayobjects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alipayplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alisoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alisports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alitianji.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alitrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliunicorn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alivecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliwx.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliwx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alixiaomi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyun-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyun-iot-share.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyuncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyuncdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyundrive.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyundrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyundrive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyunfile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyunidaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="aliyunpds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alizhaopin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alyms.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="alysm.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="amap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="amap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="amapauto.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="anav.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="antfin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="antfortune.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="antgroup-inc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="antgroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ap-southeast-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="asczwa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="asczxcefsv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="asmlink.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="atatech.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="autonavi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="b2byao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="bazai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="bcvbw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cainiao-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cainiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cainiao.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cainiaoyizhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cdngslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cheng.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cloudeagle.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cn-beijing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cn-chengdu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cn-guangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cn-hangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cn-hongkong.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cn-shanghai.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cnzz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="cueme.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="damai.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="danniao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dayu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ddurl.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dfkhgj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dianwoda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dianwoda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dingding.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dingstore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dingtalk.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dingtalk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dingtalk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dingtalkapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dingtalkcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="doctoryou.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="doctoryou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dongting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="doservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="dratio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="duanqu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ele.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ele.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="eleme.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="eleme.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="elemecdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="elemecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="elenet.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="emas-poc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="etao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="fcapp.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="feizhu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="feizhu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="fengniaojipei.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="fliggy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="fliggy.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="freshhema.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="freshippo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="fund123.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="gaode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="gongyi.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="goofish.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="guoguo-app.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hemamax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hemaos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hemashare.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hichina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hmxs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hotfix-api.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hupan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hzchengdun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="hzchengdun.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ialicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ica-alliance.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="iconfont.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ics.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="imgcook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ishuqi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="iuynfg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="jhgtgb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="jiaoyimao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="jiaoyimao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="jiyoujia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="juhuasuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kanbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kaola.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kaolacdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="koubei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kumiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunaq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunluncan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlungem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlungr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunhuf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunli.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunpi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunsa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunsl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunvi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="kunlunwe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="laiwang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lazada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="liangxinyao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lingshoujia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lingxigames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="log-global.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lwurl.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lydaas.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lydaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lydaas.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lydaas.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lydass.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lydass.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="lydass.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="m-now.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="maitix.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mappcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mashort.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mayibao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mdeer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="miaostreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="miaoya.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mmstat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mobmore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mshare.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="mxhichina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="myalicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="myquark.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="newstjk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="nic.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="npmmirror.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="open-uc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-northeast-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-northeast-2.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-south-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-southeast-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-southeast-2.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-southeast-3.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-southeast-5.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-southeast-6.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-ap-southeast-7.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-beijing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-chengdu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-guangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-hangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-heyuan.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-hongkong.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-huhehaote.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-nanjing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-qingdao.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-shanghai.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-shenzhen.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-wulanchabu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-cn-zhangjiakou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-enet.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-eu-central-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-eu-west-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-me-east-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-us-east-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="oss-us-west-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="pailitao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="philanthropy.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="phpwind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="phpwind.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="pp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="puata.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="qingtingtrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="quark.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="registry.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="rexpos.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="saee.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shejijia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shenjing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shujupie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shuqi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shuqiapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shuqiread.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shuqireader.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shuqistat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="shyhhema.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="sm.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="soku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="sparenode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="sqreader.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="supet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tanx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="taobao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="taobao.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="taobao.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="taobaocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="taobizhong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="taopiaopiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="taotian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tbcache.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tbcdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tburl.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="teambition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="teambition.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="teambitionapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tmall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tmall.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tmall.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tmalltv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tmjl.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ttpod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="tudou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="uc-engine.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="uc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="uc123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ucfly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ucweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="uczzd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="umeng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="umengcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="umsns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="umtrack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="uyunad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="wandoujia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="wdjimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="whalecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="xiami.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="xiami.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="xiami.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="xin.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="xinlingshou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="xixikf.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="yisou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ykimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="youku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="youku.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="youkuhonor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="youkuplay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="yowhale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="yunos-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="yunos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="yushanfang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="zhisheng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="zimgs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="ztna-dingtalk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
-/ip dns static add name="zuodao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba"
+:do { /ip dns static add name="11222.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="1688.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="25pp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="56che.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="56xiniao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="88cha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="95095.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="9game.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="9xsecndns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="a-map.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="a-map.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="a-map.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="a-map.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="acloudrender.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="adash.man.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ae-rus.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aedns.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aeplatform.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aestatic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ali-health.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliapp.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibaba-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibaba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabachengdun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabachengdun.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacloud.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacloud.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacloud.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacloud.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacloud.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacloud.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacloudsso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabacorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabadesign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabadoctor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabafonts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabafoundation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabafuturehotel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabapictures.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabaplanet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabaued.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alibabausercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alicloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alicloudccp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alidayu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alidns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliexpress-media.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliexpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliexpress.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alifanyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aligames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aligenie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aligfwaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alihealth.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alihealth.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alihealth.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alihive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alikmd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alikunlun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alikunlun.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alimama.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alimama.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alimebot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alimei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alimmdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alios.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipay-eco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipay.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipay.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipaydns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipaylog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipaymo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipayobjects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alipayplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alisoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alisports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alitianji.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alitrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliunicorn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alivecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliwx.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliwx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alixiaomi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyun-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyun-iot-share.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyuncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyuncdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyundrive.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyundrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyundrive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyunfile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyunidaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="aliyunpds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alizhaopin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alyms.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="alysm.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="amap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="amap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="amapauto.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="anav.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="antfin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="antfortune.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="antgroup-inc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="antgroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ap-southeast-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="asczwa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="asczxcefsv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="asmlink.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="atatech.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="autonavi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="b2byao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="bazai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="bcvbw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cainiao-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cainiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cainiao.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cainiaoyizhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cdngslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cheng.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cloudeagle.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cn-beijing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cn-chengdu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cn-guangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cn-hangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cn-hongkong.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cn-shanghai.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cnzz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="cueme.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="damai.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="danniao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dayu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ddurl.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dfkhgj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dianwoda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dianwoda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dingding.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dingstore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dingtalk.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dingtalk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dingtalk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dingtalkapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dingtalkcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="doctoryou.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="doctoryou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dongting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="doservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="dratio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="duanqu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ele.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ele.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="eleme.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="eleme.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="elemecdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="elemecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="elenet.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="emas-poc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="etao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="fcapp.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="feizhu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="feizhu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="fengniaojipei.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="fliggy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="fliggy.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="freshhema.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="freshippo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="fund123.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="gaode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="gongyi.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="goofish.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="guoguo-app.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hemamax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hemaos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hemashare.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hichina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hmxs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hotfix-api.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hupan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hzchengdun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="hzchengdun.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ialicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ica-alliance.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="iconfont.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ics.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="imgcook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ishuqi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="iuynfg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="jhgtgb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="jiaoyimao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="jiaoyimao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="jiyoujia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="juhuasuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kanbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kaola.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kaolacdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="koubei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kumiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunaq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunluncan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlungem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlungr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunhuf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunli.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunpi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunsa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunsl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunvi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="kunlunwe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="laiwang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lazada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="liangxinyao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lingshoujia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lingxigames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="log-global.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lwurl.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lydaas.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lydaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lydaas.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lydaas.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lydass.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lydass.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="lydass.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="m-now.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="maitix.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mappcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mashort.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mayibao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mdeer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="miaostreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="miaoya.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mmstat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mobmore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mshare.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="mxhichina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="myalicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="myquark.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="newstjk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="nic.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="npmmirror.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="open-uc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-northeast-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-northeast-2.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-south-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-southeast-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-southeast-2.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-southeast-3.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-southeast-5.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-southeast-6.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-ap-southeast-7.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-beijing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-chengdu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-guangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-hangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-heyuan.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-hongkong.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-huhehaote.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-nanjing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-qingdao.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-shanghai.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-shenzhen.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-wulanchabu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-cn-zhangjiakou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-enet.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-eu-central-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-eu-west-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-me-east-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-us-east-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="oss-us-west-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="pailitao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="philanthropy.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="phpwind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="phpwind.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="pp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="puata.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="qingtingtrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="quark.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="registry.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="rexpos.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="saee.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shejijia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shenjing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shujupie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shuqi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shuqiapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shuqiread.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shuqireader.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shuqistat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="shyhhema.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="sm.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="soku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="sparenode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="sqreader.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="supet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tanx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="taobao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="taobao.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="taobao.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="taobaocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="taobizhong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="taopiaopiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="taotian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tbcache.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tbcdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tburl.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="teambition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="teambition.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="teambitionapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tmall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tmall.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tmall.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tmalltv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tmjl.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ttpod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="tudou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="uc-engine.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="uc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="uc123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ucfly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ucweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="uczzd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="umeng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="umengcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="umsns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="umtrack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="uyunad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="wandoujia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="wdjimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="whalecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="xiami.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="xiami.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="xiami.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="xin.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="xinlingshou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="xixikf.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="yisou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ykimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="youku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="youku.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="youkuhonor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="youkuplay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="yowhale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="yunos-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="yunos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="yushanfang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="zhisheng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="zimgs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="ztna-dingtalk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="zuodao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}

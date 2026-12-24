@@ -1,67 +1,67 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:hbo"]
-/ip dns static add name="beforeigners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="brightline.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="cinemax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="discomax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="elpionero.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="forthethrone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="h264.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo-europe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.com.c.footprint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.com.edgesuite.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbo.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hboaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hboarchives.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hboasia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hboenterprises.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hboespana.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogo.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogo.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogo.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogoasia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogoasia.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogoasia.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogoasia.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogoasia.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogoasia.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbogoasia.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hboinflight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbolacontent.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbolaunchpad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbomailman.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbomax-images.warnermediacdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbomax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbomax.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbomaxcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbomaxdash.s.llnwi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbomediarelations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbonordic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbonordic.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbonow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hboportugal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hboprod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbospain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="hbotvsales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="homebox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="homeboxoffice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="max.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="maxgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
-/ip dns static add name="redbyhbo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo"
+:do { /ip dns static add name="beforeigners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="brightline.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="cinemax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="discomax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="elpionero.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="forthethrone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="h264.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo-europe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.com.c.footprint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.com.edgesuite.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbo.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hboaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hboarchives.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hboasia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hboenterprises.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hboespana.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogo.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogo.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogo.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogoasia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogoasia.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogoasia.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogoasia.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogoasia.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogoasia.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbogoasia.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hboinflight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbolacontent.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbolaunchpad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbomailman.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbomax-images.warnermediacdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbomax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbomax.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbomaxcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbomaxdash.s.llnwi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbomediarelations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbonordic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbonordic.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbonow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hboportugal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hboprod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbospain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="hbotvsales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="homebox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="homeboxoffice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="max.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="maxgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="redbyhbo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}

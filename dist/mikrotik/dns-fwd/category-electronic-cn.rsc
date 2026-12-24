@@ -1,103 +1,103 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-electronic-cn"]
-/ip dns static add name="allwinnertech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="analog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="arrow.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="avermedia.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="boe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="boe.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="bouffalolab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="cambricon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="cxmt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="eda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="elecfans.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="esp32.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="esp8266.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="esp8266.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="esp8266.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="espressif.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="espressif.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="espressif.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="fa-part.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="forface3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="gosinoic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="h3c.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="hqchip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="hqdoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="hqpcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="infineon.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="iotronic.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-3dp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-3dp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-bbs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-cad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-cam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-cnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-dfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-drm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-ecad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-erp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-fpc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-gw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-jh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-layout.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-pcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-smt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlc3dp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlccad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlccam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlccnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlcdfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlcecad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlceda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlceda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlcerp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlcfa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlcgroup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlcops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlcsj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="jlcsmt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="lceda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="lckfb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="listenai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="maixhub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="moedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="mthreads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="nanocorechip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="oshwhub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="quecmall.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="quectel.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="rock-chips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="sanweihou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="seeed.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="seeed.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="seeed.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="seeedstudio.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="sipeed.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="southchip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="sz-jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="szjlc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="szlcsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="t-head.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="thunis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="ti.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="tsinghuaic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="tsingtengms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="unicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="unigroup.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="uniscan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="unisdigital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="unisemicon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="unisoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="unispc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="uniswdc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="wch-ic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="wch.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="ymtc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="ymtc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="ymtc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="zs-jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
-/ip dns static add name="zxhgroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn"
+:do { /ip dns static add name="allwinnertech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="analog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="arrow.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="avermedia.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="boe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="boe.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="bouffalolab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="cambricon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="cxmt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="eda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="elecfans.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="esp32.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="esp8266.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="esp8266.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="esp8266.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="espressif.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="espressif.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="espressif.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="fa-part.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="forface3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="gosinoic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="h3c.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="hqchip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="hqdoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="hqpcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="infineon.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="iotronic.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-3dp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-3dp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-bbs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-cad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-cam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-cnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-dfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-drm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-ecad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-erp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-fpc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-gw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-jh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-layout.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-pcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-smt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlc3dp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlccad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlccam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlccnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlcdfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlcecad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlceda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlceda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlcerp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlcfa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlcgroup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlcops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlcsj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="jlcsmt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="lceda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="lckfb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="listenai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="maixhub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="moedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="mthreads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="nanocorechip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="oshwhub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="quecmall.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="quectel.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="rock-chips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="sanweihou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="seeed.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="seeed.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="seeed.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="seeedstudio.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="sipeed.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="southchip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="sz-jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="szjlc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="szlcsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="t-head.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="thunis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="ti.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="tsinghuaic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="tsingtengms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="unicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="unigroup.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="uniscan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="unisdigital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="unisemicon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="unisoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="unispc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="uniswdc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="wch-ic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="wch.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="ymtc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="ymtc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="ymtc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="zs-jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}
+:do { /ip dns static add name="zxhgroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-electronic-cn" } on-error={}

@@ -1,305 +1,305 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:huawei"]
-/ip dns static add name="26r9y.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="2gkjr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="3ili6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="576nt.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="59bob.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="6ts7c.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="7k2k1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="8gcdp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="8n82b.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="9coof.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="aadcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="aadcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="abhouses.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="acgab.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="agconnect.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="ami-alliance.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="azkr2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="b2bgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="bisheng.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="bishengcompiler.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="buf35.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc10.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc10.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc7.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc8.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc9.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwc9.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcaip122.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcajk17.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcaoc115.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcatq08.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcbie120.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcbni108.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcbqs106.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcbvo20.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcbzj102.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcchh18.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwccmz121.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwccvo19.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcdkd21.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcdvg22.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcead111.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcedi10.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcedt124.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwceft18.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwceod109.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcfzp15.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcggk22.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcgnc118.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcgqa21.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcgrb01.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcgvs16.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwchcg02.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcibv122.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcick110.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcidu117.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcjbj05.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcjkl10.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcjlg112.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcjog12.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcjqv17.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcjsb120.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwckbw08.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwckfd24.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwckfz116.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwckon103.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcljk104.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwclkl04.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcllh11.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwclnh23.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwclrd102.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwclsl119.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwclxu105.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwclxw05.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcoem01.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcofl101.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcogx108.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcohm19.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcojn124.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwconz06.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcoph123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcozb112.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcpcw110.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcpqh13.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcprh113.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcpsd13.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcqgw115.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcqir15.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcqrr114.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcqve117.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcqvk105.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcqwg14.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcrgg07.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcrpp12.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcscc123.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcsjs09.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcsux118.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwctmz11.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwctnm107.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwctxz24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwctyd116.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcuim119.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcupf06.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcurq03.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcurr103.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcuwd107.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcuxc121.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcvix16.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcwqz113.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcxcy07.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcxsi14.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcywp03.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcyxb02.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczba04.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczic111.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczid104.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczjt20.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczks109.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczmn114.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczoy106.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczth23.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwcztu09.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cdnhwczxh101.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="chaspark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="cza84.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="dbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="dbankcdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="dbankcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="dbankcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="dbankcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="dbankcloud.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="dbankedge.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="dbankedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="devui.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="eduapaashwc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="fpxyo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="functiongraph.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="gneec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="gneec.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="gneec3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="gneec4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="gneec7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="harmonyos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hc-cdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hc-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hc-sre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hiascend.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hiascend.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hiclc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hikunpeng.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hikunpeng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hikunpeng.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hikunpeng.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hima.auto" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hisilicon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hisilicon.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hiu58.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huawei.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huawei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huawei.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweiacad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweiapaas.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweiapaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-dns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-dns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-idme.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-idme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-koophone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-koophone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-smn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-smn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud-smn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloudapis.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloudapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloudlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloudsite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloudsite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloudwaf.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweicloudwaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweiief.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweiief.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweimarketplace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweioneaccess.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweioneaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweisafedns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweisafedns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweisafehub.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweisre.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweisre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweistatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweiyun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="huaweiyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwastro.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwastro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwccpc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwccpc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwcdnsre.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwcdnsre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwclouds-dns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwclouds-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwclouds-dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwclouds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwclouds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwclouds.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwclouds.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwcloudsite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwcloudsite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwcloudvis.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwcloudvis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hweventgrid.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hweventgrid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwht.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwocloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="hwtrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="idonguapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="idonguapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="imc-oneaccess.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="imcapptest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="inanguapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="inanguapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="ivwi3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="ixiguapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="ka9bv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="kfomn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="km6g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="km7g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="km8g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="km9g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="kma1g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="kmcb-cn-east-3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="kmcb-cn-north-4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="kmop-cn-east-3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="kmop-cn-north-4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="le5vb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="livehwc3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="lu1da.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="mindspore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="mle5p.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="modelarts-infer.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="modelarts-infer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="modelarts-maas.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="modelarts-maas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="ms2tg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhuaweicloud-custom.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhuaweicloud-custom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhuaweicloud-koodrive.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhuaweicloud-koodrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhuaweicloud-obs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhuaweicloud-obs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhuaweicloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhuaweicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhwcdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhwcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhwcloudlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhwclouds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhwclouds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhwclouds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="myhwclouds.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="ns95c.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="o7mu8.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="owsgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="pagescube.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="pagescube.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="petalmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="petalmaps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="powerapp.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="r8zc9.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="saasops.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="shanhaitujian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="tc3bl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="teleows.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="tm2a8.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="tm7sg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="tzygd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="uwtmy.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="vm45e.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="vmall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="vmallres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="vo6z2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="x9exk.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="y43f6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
-/ip dns static add name="z95rr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei"
+:do { /ip dns static add name="26r9y.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="2gkjr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="3ili6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="576nt.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="59bob.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="6ts7c.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="7k2k1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="8gcdp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="8n82b.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="9coof.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="aadcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="aadcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="abhouses.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="acgab.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="agconnect.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="ami-alliance.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="azkr2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="b2bgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="bisheng.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="bishengcompiler.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="buf35.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc10.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc10.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc7.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc8.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc9.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwc9.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcaip122.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcajk17.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcaoc115.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcatq08.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcbie120.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcbni108.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcbqs106.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcbvo20.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcbzj102.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcchh18.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwccmz121.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwccvo19.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcdkd21.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcdvg22.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcead111.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcedi10.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcedt124.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwceft18.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwceod109.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcfzp15.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcggk22.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcgnc118.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcgqa21.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcgrb01.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcgvs16.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwchcg02.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcibv122.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcick110.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcidu117.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcjbj05.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcjkl10.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcjlg112.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcjog12.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcjqv17.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcjsb120.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwckbw08.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwckfd24.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwckfz116.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwckon103.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcljk104.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwclkl04.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcllh11.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwclnh23.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwclrd102.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwclsl119.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwclxu105.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwclxw05.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcoem01.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcofl101.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcogx108.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcohm19.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcojn124.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwconz06.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcoph123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcozb112.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcpcw110.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcpqh13.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcprh113.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcpsd13.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcqgw115.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcqir15.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcqrr114.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcqve117.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcqvk105.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcqwg14.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcrgg07.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcrpp12.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcscc123.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcsjs09.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcsux118.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwctmz11.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwctnm107.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwctxz24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwctyd116.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcuim119.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcupf06.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcurq03.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcurr103.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcuwd107.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcuxc121.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcvix16.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcwqz113.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcxcy07.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcxsi14.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcywp03.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcyxb02.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczba04.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczic111.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczid104.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczjt20.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczks109.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczmn114.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczoy106.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczth23.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwcztu09.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cdnhwczxh101.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="chaspark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="cza84.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="dbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="dbankcdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="dbankcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="dbankcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="dbankcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="dbankcloud.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="dbankedge.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="dbankedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="devui.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="eduapaashwc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="fpxyo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="functiongraph.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="gneec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="gneec.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="gneec3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="gneec4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="gneec7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="harmonyos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hc-cdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hc-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hc-sre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hiascend.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hiascend.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hiclc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hikunpeng.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hikunpeng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hikunpeng.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hikunpeng.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hima.auto" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hisilicon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hisilicon.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hiu58.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huawei.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huawei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huawei.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweiacad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweiapaas.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweiapaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-dns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-dns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-idme.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-idme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-koophone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-koophone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-smn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-smn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud-smn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloudapis.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloudapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloudlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloudsite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloudsite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloudwaf.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweicloudwaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweiief.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweiief.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweimarketplace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweioneaccess.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweioneaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweisafedns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweisafedns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweisafehub.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweisre.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweisre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweistatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweiyun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="huaweiyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwastro.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwastro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwccpc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwccpc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwcdnsre.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwcdnsre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwclouds-dns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwclouds-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwclouds-dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwclouds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwclouds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwclouds.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwclouds.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwcloudsite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwcloudsite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwcloudvis.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwcloudvis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hweventgrid.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hweventgrid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwht.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwocloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="hwtrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="idonguapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="idonguapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="imc-oneaccess.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="imcapptest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="inanguapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="inanguapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="ivwi3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="ixiguapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="ka9bv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="kfomn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="km6g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="km7g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="km8g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="km9g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="kma1g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="kmcb-cn-east-3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="kmcb-cn-north-4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="kmop-cn-east-3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="kmop-cn-north-4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="le5vb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="livehwc3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="lu1da.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="mindspore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="mle5p.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="modelarts-infer.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="modelarts-infer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="modelarts-maas.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="modelarts-maas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="ms2tg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhuaweicloud-custom.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhuaweicloud-custom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhuaweicloud-koodrive.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhuaweicloud-koodrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhuaweicloud-obs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhuaweicloud-obs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhuaweicloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhuaweicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhwcdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhwcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhwcloudlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhwclouds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhwclouds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhwclouds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="myhwclouds.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="ns95c.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="o7mu8.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="owsgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="pagescube.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="pagescube.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="petalmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="petalmaps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="powerapp.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="r8zc9.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="saasops.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="shanhaitujian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="tc3bl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="teleows.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="tm2a8.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="tm7sg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="tzygd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="uwtmy.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="vm45e.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="vmall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="vmallres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="vo6z2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="x9exk.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="y43f6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}
+:do { /ip dns static add name="z95rr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:huawei" } on-error={}

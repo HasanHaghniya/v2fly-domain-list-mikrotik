@@ -1,131 +1,131 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-anticensorship"]
-/ip dns static add name="2dust.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="4everland.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ahmia.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="akasha.world" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="amnezia.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="applecensorship.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="browserleaks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="bypasscensorship.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="c4rex.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ceno.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="censorship.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="censorship.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="cf-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="citizenlab.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="citizenlab.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="clashmi.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="clashparty.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="clashverge.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="clashyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="cloudflare-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="crustwebsites.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="dat.foundation" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="democracy.earth" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="docs.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="dweb.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="eff.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="epicbrowser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ffprofile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="flclashx.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="flowvy.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="freebrowser.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="freenetproject.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="freewechat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="freeweibo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="freezhihu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="fteproxy.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="gateway.pinata.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="geti2p.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="getlantern.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="getoutline.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="gfw.report" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="googlecensorship.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="googleplaycensorship.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="greatfire.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="greatfirevpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="guardianproject.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="happ.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="happ.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="haveibeenpwned.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="hiddify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="huarun.win" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="incy.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs-gateway.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.anonymize.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.best-practice.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.eternum.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.eth.aragon.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.fleek.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.lain.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.runfission.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipfs.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ipns.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="jitsi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="jorropo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="karing.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="lantern.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="log.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="lokinet.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="manyvoices.news" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="metacubex.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="nftstorage.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="nsloon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ntc.party" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="onexray.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="onionshare.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="ooni.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="opengw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="openvpn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="pao-pao.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="paskoocheh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="privacytools.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="prizrak.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="proxifier.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="psiphon.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="psiphon3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="pwnedpasswords.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="remna.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="remna.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="sagernet.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="shadowlaunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="shadowsocks.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="sing-box.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="softether-download.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="softether.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="sspanel.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="stash.wiki" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="stash.ws" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="stunnel.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="telex.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="torproject.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="tribler.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="try.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="tunsafe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="turkeyblocks.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="twister.net.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="uproxy.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="v2fly.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="v2ray.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="v2ray.cool" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="via0.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="vpngate.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="vpngate.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="vpnrouter.homes" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="vuvuzela.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="wgtunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="whonix.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="wikileaks.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="wikiunblocked.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="wireguard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="wiresock.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="zeronet.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship"
-/ip dns static add name="matsuridayo.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship"
-/ip dns static add name="metacubex.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship"
-/ip dns static add name="rabbit-hole-1.gitbook.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship"
-/ip dns static add name="throneproj.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship"
-/ip dns static add name="trojan-gfw.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship"
-/ip dns static add name="xtls.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship"
+:do { /ip dns static add name="2dust.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="4everland.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ahmia.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="akasha.world" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="amnezia.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="applecensorship.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="browserleaks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="bypasscensorship.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="c4rex.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ceno.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="censorship.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="censorship.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="cf-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="citizenlab.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="citizenlab.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="clashmi.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="clashparty.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="clashverge.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="clashyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="cloudflare-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="crustwebsites.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="dat.foundation" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="democracy.earth" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="docs.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="dweb.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="eff.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="epicbrowser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ffprofile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="flclashx.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="flowvy.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="freebrowser.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="freenetproject.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="freewechat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="freeweibo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="freezhihu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="fteproxy.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="gateway.pinata.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="geti2p.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="getlantern.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="getoutline.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="gfw.report" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="googlecensorship.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="googleplaycensorship.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="greatfire.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="greatfirevpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="guardianproject.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="happ.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="happ.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="haveibeenpwned.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="hiddify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="huarun.win" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="incy.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs-gateway.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.anonymize.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.best-practice.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.eternum.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.eth.aragon.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.fleek.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.lain.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.runfission.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipfs.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ipns.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="jitsi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="jorropo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="karing.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="lantern.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="log.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="lokinet.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="manyvoices.news" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="metacubex.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="nftstorage.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="nsloon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ntc.party" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="onexray.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="onionshare.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="ooni.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="opengw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="openvpn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="pao-pao.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="paskoocheh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="privacytools.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="prizrak.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="proxifier.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="psiphon.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="psiphon3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="pwnedpasswords.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="remna.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="remna.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="sagernet.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="shadowlaunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="shadowsocks.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="sing-box.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="softether-download.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="softether.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="sspanel.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="stash.wiki" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="stash.ws" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="stunnel.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="telex.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="torproject.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="tribler.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="try.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="tunsafe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="turkeyblocks.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="twister.net.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="uproxy.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="v2fly.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="v2ray.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="v2ray.cool" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="via0.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="vpngate.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="vpngate.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="vpnrouter.homes" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="vuvuzela.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="wgtunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="whonix.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="wikileaks.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="wikiunblocked.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="wireguard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="wiresock.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="zeronet.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="matsuridayo.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="metacubex.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="rabbit-hole-1.gitbook.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="throneproj.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="trojan-gfw.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship" } on-error={}
+:do { /ip dns static add name="xtls.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-anticensorship" } on-error={}

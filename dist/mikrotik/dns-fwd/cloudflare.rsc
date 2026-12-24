@@ -1,79 +1,79 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:cloudflare"]
-/ip dns static add name="argotunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="browser.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cf-china.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cf-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cf-ns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cf-ns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cf-ns.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cf-ns.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cfargotunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cfdata.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cfl.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cftest5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cftest6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cftest7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cftest8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare-ech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare-esni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare-gateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare-quic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare-terms-of-service-abuse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare.pay" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflare.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareanycast.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarebolt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarebrowser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarechallenge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarechina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareclient.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarecn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarecp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareglobal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareinsights-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarepartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareperf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareportal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarepreview.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareprod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareregistrar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareresolve.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflaressl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarestaging.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarestatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarestorage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarestoragegw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarestream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflaresupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflaretest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflarewarp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="cloudflareworkers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="encryptedsni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="every1dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="foundationdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="foundationdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="foundationdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="imagedelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="isbgpsafeyet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="one.one.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="pacloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="pages.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="r2.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="trycloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="videodelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="warp.plus" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
-/ip dns static add name="workers.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare"
+:do { /ip dns static add name="argotunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="browser.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cf-china.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cf-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cf-ns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cf-ns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cf-ns.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cf-ns.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cfargotunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cfdata.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cfl.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cftest5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cftest6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cftest7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cftest8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare-ech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare-esni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare-gateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare-quic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare-terms-of-service-abuse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare.pay" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflare.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareanycast.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarebolt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarebrowser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarechallenge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarechina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareclient.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarecn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarecp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareglobal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareinsights-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarepartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareperf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareportal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarepreview.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareprod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareregistrar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareresolve.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflaressl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarestaging.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarestatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarestorage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarestoragegw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarestream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflaresupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflaretest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflarewarp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="cloudflareworkers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="encryptedsni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="every1dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="foundationdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="foundationdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="foundationdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="imagedelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="isbgpsafeyet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="one.one.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="pacloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="pages.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="r2.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="trycloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="videodelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="warp.plus" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}
+:do { /ip dns static add name="workers.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cloudflare" } on-error={}

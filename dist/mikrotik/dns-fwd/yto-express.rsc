@@ -1,46 +1,46 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:yto-express"]
-/ip dns static add name="gpall.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="gpall.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="kjwugx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="mamayz.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="mamayz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="mumbuy365.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="nellit.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="nellit.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="nellit.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="nellit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="nellit.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="nellit.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="nellit.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="sxgou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="tianxiajiameng.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="tianxiajiameng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yt0.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto-jsd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto-lgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto-lgs.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto56.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto56.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yto56test.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytocargo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytocargo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytoexpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytoholding.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytojg.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytokj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytokj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytokj.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytokj.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytokj.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytoluohan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytoluohan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytoluohan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="ytoluohan.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yuantongyizhan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
-/ip dns static add name="yuantongyizhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express"
+:do { /ip dns static add name="gpall.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="gpall.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="kjwugx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="mamayz.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="mamayz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="mumbuy365.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="nellit.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="nellit.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="nellit.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="nellit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="nellit.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="nellit.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="nellit.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="sxgou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="tianxiajiameng.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="tianxiajiameng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yt0.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto-jsd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto-lgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto-lgs.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto56.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto56.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yto56test.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytocargo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytocargo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytoexpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytoholding.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytojg.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytokj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytokj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytokj.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytokj.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytokj.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytoluohan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytoluohan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytoluohan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="ytoluohan.xin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yuantongyizhan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}
+:do { /ip dns static add name="yuantongyizhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yto-express" } on-error={}

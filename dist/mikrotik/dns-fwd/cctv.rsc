@@ -1,49 +1,49 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:cctv"]
-/ip dns static add name="cctv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctv.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctv4g.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctvlib.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctvlib.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctvlibrary.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctvlibrary.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctvpic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctvpro.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cctvpro.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="chinaepg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="chinalive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="chinaott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="citv.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cmgadx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cnms.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cntv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cntv.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cntvwb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="cri.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="gjgbdszt.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="gjgbdszt.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="gjgbdszt.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="icntvcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="ipanda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="ipanda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="ipanda.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="ipanda.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="livechina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="livechina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="olympicchannelchina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="ottcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="tvcc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="tvcc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="xn--fiq53l6wcx3kp9bc7joo6apn8a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="xn--fiq53l90et9fpncc7joo6apn8a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="xn--kprv4ewxfr9cpxcc7joo6apn8a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="yangshipin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="yspapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="zggbdszt.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="zggbdszt.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="zggbdszt.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
-/ip dns static add name="zygbdszt.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv"
+:do { /ip dns static add name="cctv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctv.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctv4g.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctvlib.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctvlib.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctvlibrary.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctvlibrary.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctvpic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctvpro.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cctvpro.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="chinaepg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="chinalive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="chinaott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="citv.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cmgadx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cnms.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cntv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cntv.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cntvwb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="cri.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="gjgbdszt.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="gjgbdszt.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="gjgbdszt.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="icntvcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="ipanda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="ipanda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="ipanda.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="ipanda.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="livechina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="livechina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="olympicchannelchina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="ottcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="tvcc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="tvcc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="xn--fiq53l6wcx3kp9bc7joo6apn8a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="xn--fiq53l90et9fpncc7joo6apn8a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="xn--kprv4ewxfr9cpxcc7joo6apn8a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="yangshipin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="yspapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="zggbdszt.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="zggbdszt.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="zggbdszt.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}
+:do { /ip dns static add name="zygbdszt.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:cctv" } on-error={}

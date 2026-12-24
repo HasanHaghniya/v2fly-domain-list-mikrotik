@@ -1,216 +1,216 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:mini"]
-/ip dns static add name="4myminicard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="aboutyourmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="atlantaminidealers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="greatergothammini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="midatlanticbmwmotorcycles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-abudhabi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-antilles.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-bahrain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-bosnia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-clubs-international.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-connected.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-corporate-sales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-coupe.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-dubai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-e.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-egypt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-georgia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-grouparchiv.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-grouparchive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-jordan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-ksa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-kuwait.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-lebanon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-me.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-oman.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-qatar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-srilanka.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-stjohns.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-stjohns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-tahiti.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-vietnam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-windsor.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini-windsor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.co.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.bn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.mo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.dz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.gp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.ma" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.mq" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.mu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.nc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.tm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.tn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mini101.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniargentina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minibrossard.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minibrossard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minicanada.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minicaribbean.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniccrc.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minicooper.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minidealer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minidealernet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minidowntown.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minidowntown.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minidrivingexperienceusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minidurham.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minidurham.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minifs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minigeorgian.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minigrandriver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minihalifax.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minihalifax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minihk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniinvasion.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniitalianjob.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minikelowna.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minikelowna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minilangley.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minilangley.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minilat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minilaval.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minilaval.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minilondon.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minilondon.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimarkham.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimarkham.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimoncton.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimoncton.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimontrealcentre.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimontroyal.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimontroyal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimotoringrewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimotoringschool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minimotorsport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mininanaimo.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="mininanaimo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minioakville.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniofmonrovia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minipetfriendly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minirichmond.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minirichmond.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minisaskatoon.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minisaskatoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minishop.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minispace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minispecialoffers.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minispygear.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="ministcatharines.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="ministeagathe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="ministjohns.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minitakesthestates.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minitoronto.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minitroisrivieres.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniusaservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniusatires.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minivalueservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minivancouver.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minivaughanwest.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minivaughanwest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minivictoria.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minivictoria.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minivilledequebec.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="minivilledequebec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniwholesaleconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniwidget.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniwindsor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniworkshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="miniyaletown.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="pugetsoundmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="shopminiusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="southfloridamini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="trmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
-/ip dns static add name="troisrivieresmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini"
+:do { /ip dns static add name="4myminicard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="aboutyourmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="atlantaminidealers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="greatergothammini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="midatlanticbmwmotorcycles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-abudhabi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-antilles.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-bahrain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-bosnia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-clubs-international.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-connected.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-corporate-sales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-coupe.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-dubai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-e.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-egypt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-georgia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-grouparchiv.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-grouparchive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-jordan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-ksa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-kuwait.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-lebanon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-me.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-oman.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-qatar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-srilanka.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-stjohns.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-stjohns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-tahiti.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-vietnam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-windsor.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini-windsor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.co.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.bn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.mo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.dz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.gp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.ma" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.mq" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.mu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.nc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.tm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.tn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mini101.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniargentina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minibrossard.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minibrossard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minicanada.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minicaribbean.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniccrc.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minicooper.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minidealer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minidealernet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minidowntown.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minidowntown.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minidrivingexperienceusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minidurham.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minidurham.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minifs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minigeorgian.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minigrandriver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minihalifax.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minihalifax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minihk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniinvasion.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniitalianjob.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minikelowna.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minikelowna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minilangley.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minilangley.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minilat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minilaval.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minilaval.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minilondon.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minilondon.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimarkham.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimarkham.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimoncton.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimoncton.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimontrealcentre.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimontroyal.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimontroyal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimotoringrewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimotoringschool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minimotorsport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mininanaimo.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="mininanaimo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minioakville.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniofmonrovia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minipetfriendly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minirichmond.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minirichmond.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minisaskatoon.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minisaskatoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minishop.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minispace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minispecialoffers.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minispygear.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="ministcatharines.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="ministeagathe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="ministjohns.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minitakesthestates.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minitoronto.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minitroisrivieres.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniusaservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniusatires.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minivalueservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minivancouver.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minivaughanwest.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minivaughanwest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minivictoria.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minivictoria.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minivilledequebec.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="minivilledequebec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniwholesaleconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniwidget.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniwindsor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniworkshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="miniyaletown.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="pugetsoundmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="shopminiusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="southfloridamini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="trmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}
+:do { /ip dns static add name="troisrivieresmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mini" } on-error={}

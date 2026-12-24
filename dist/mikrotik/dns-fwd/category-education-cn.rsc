@@ -1,214 +1,214 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-education-cn"]
-/ip dns static add name="100tal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="17zuoye.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="17zuoye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="17zuoye.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="21cnjy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="53inside.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="53zaixian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="91yunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="aiyunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="aoshu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="applysquare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="applysquare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="baicizhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="baicizhan.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="banmaaike.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="banxiaoer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="banxiaoer.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="baoxuexi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="baoxuexiedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="baydn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="bczcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="bczeducation.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="beie.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="biyehome.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="burningvocabulary.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="burningvocabulary.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="cbern.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="cctalk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="cedf.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="cedf.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="centuryenglish.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="cepsp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chdi.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chei.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chesicc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chesicc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chesicc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chesicc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chesicc.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chesicc.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chinayz.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chinesemooc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chsi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="chsi.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="cnmooc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="cugbonline.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="dcshfu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="dearedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="dgjy.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="dict.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="diyifanwen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="duifene.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="dxsbb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="edu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="eduei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="eduu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="eduuu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="eduyun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="eoffcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="eol.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="fbstatic.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="fenbi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="fenbike.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="fenbike.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="fenbilantian.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="fenbilantian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gaodun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gaodunwangxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gaojidata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gaokao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gaokao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gatzs.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gfbzb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gfbzb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gfbzb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gfbzb.gov.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gfbzb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gk100.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="guojibk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="gzasc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="hanyuguoxue.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="haofenshu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="hep.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="hjapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="hjfile.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="huatu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="hugecore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="huijiaoyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="hujiang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="icourse163.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="icourses.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="ictbda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="ictbda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="icve.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="iyunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="j-test.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="jinrongren.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="jyeoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="jyeoo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="jzagile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="keboyunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="ketangpai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="kmf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="koocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="koolearn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="koopass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="kuaiduizuoye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="liulishuo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="llsapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="llscdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="llsserver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="lxzwedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="magedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="maimemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="maimemostatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="markji.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="mddclass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="modex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="mojidict.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="mooc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="muchong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="mypep.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="nattest-china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="ncss.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="ncss.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="neea.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="neoscholar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="neoschool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="offcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="oldboyedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="openlearning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="peeavp.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="pep.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="pigai.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="pmphmooc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="qgzb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="qgzb.gov.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="qgzb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="qianxuecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="qianxueyunke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="qingtingai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="quyixian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="rainclassroom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="rongdeji.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="rudder.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="saduck.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="schoopia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="shanbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="shareintelli.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="sksight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="smartedu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="sparke.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="speiyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="stzy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="sydw8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="szu.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="szu.moe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="tal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="tesoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="tongxuepie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="unipus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="univs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="weilaiyunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="winyoungreading.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="wjwai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="x-cloud.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xesimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xiaoyuankousuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xiguacity.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xir.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xiyouyingyu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xkw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xmcimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xueersi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="xuetangx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="ybccode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yeshj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yooc.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="youjiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="ystbds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yuanfudao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yuansouti.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yuantiku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yudou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yuketang.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yunzhuxue.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="yushiyan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zbbm.gov.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zbbm.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zggqzp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zggx100.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zgjsks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zgsydw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zhihuishu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zhixingyunke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zhongkao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zjzs.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zuowen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zuowen8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zuowenjun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zuowenku.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zuowenwang.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zuoyebang.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zuoyebang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zww.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zxxk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zybang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="zysn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn"
-/ip dns static add name="study.163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-education-cn"
+:do { /ip dns static add name="100tal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="17zuoye.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="17zuoye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="17zuoye.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="21cnjy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="53inside.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="53zaixian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="91yunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="aiyunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="aoshu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="applysquare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="applysquare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="baicizhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="baicizhan.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="banmaaike.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="banxiaoer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="banxiaoer.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="baoxuexi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="baoxuexiedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="baydn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="bczcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="bczeducation.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="beie.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="biyehome.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="burningvocabulary.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="burningvocabulary.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="cbern.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="cctalk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="cedf.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="cedf.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="centuryenglish.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="cepsp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chdi.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chei.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chesicc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chesicc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chesicc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chesicc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chesicc.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chesicc.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chinayz.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chinesemooc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chsi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="chsi.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="cnmooc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="cugbonline.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="dcshfu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="dearedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="dgjy.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="dict.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="diyifanwen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="duifene.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="dxsbb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="edu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="eduei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="eduu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="eduuu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="eduyun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="eoffcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="eol.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="fbstatic.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="fenbi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="fenbike.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="fenbike.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="fenbilantian.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="fenbilantian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gaodun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gaodunwangxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gaojidata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gaokao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gaokao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gatzs.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gfbzb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gfbzb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gfbzb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gfbzb.gov.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gfbzb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gk100.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="guojibk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="gzasc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="hanyuguoxue.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="haofenshu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="hep.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="hjapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="hjfile.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="huatu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="hugecore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="huijiaoyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="hujiang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="icourse163.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="icourses.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="ictbda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="ictbda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="icve.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="iyunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="j-test.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="jinrongren.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="jyeoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="jyeoo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="jzagile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="keboyunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="ketangpai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="kmf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="koocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="koolearn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="koopass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="kuaiduizuoye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="liulishuo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="llsapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="llscdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="llsserver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="lxzwedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="magedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="maimemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="maimemostatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="markji.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="mddclass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="modex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="mojidict.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="mooc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="muchong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="mypep.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="nattest-china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="ncss.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="ncss.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="neea.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="neoscholar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="neoschool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="offcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="oldboyedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="openlearning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="peeavp.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="pep.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="pigai.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="pmphmooc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="qgzb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="qgzb.gov.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="qgzb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="qianxuecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="qianxueyunke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="qingtingai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="quyixian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="rainclassroom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="rongdeji.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="rudder.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="saduck.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="schoopia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="shanbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="shareintelli.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="sksight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="smartedu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="sparke.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="speiyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="stzy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="sydw8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="szu.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="szu.moe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="tal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="tesoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="tongxuepie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="unipus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="univs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="weilaiyunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="winyoungreading.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="wjwai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="x-cloud.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xesimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xiaoyuankousuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xiguacity.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xir.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xiyouyingyu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xkw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xmcimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xueersi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="xuetangx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="ybccode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yeshj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yooc.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="youjiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="ystbds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yuanfudao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yuansouti.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yuantiku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yudou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yuketang.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yunxiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yunzhuxue.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="yushiyan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zbbm.gov.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zbbm.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zggqzp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zggx100.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zgjsks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zgsydw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zhihuishu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zhixingyunke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zhongkao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zjzs.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zuowen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zuowen8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zuowenjun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zuowenku.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zuowenwang.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zuoyebang.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zuoyebang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zww.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zxxk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zybang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="zysn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-cn" } on-error={}
+:do { /ip dns static add name="study.163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-education-cn" } on-error={}

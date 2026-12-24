@@ -1,59 +1,59 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:itunes"]
-/ip dns static add name="12diasdepresentesdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.com.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.com.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12diasderegalosdeitunes.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="12joursdecadeauxdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="apple-itunes.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itun.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunbes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="ituneas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes-apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes-radio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.rio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunes12days.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesessentials.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesfestivals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesiradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="ituneslatino.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="ituneslogin.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesmatch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesparty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesradio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesradio.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesradio.rio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesradio.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesradio.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesstore.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="itunesu.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="iutunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="wwwitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes"
-/ip dns static add name="iosapps.itunes.g.aaplimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:itunes"
-/ip dns static add name="itunesconnect.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:itunes"
-/ip dns static add name="osxapps.itunes.g.aaplimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:itunes"
+:do { /ip dns static add name="12diasdepresentesdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="12joursdecadeauxdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="apple-itunes.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itun.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunbes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="ituneas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes-apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes-radio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.rio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunes12days.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesessentials.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesfestivals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesiradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="ituneslatino.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="ituneslogin.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesmatch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesparty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesradio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesradio.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesradio.rio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesradio.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesradio.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesstore.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesu.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="iutunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="wwwitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="iosapps.itunes.g.aaplimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="itunesconnect.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:itunes" } on-error={}
+:do { /ip dns static add name="osxapps.itunes.g.aaplimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:itunes" } on-error={}

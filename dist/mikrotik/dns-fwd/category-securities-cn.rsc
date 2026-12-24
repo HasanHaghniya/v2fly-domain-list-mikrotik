@@ -1,174 +1,174 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-securities-cn"]
-/ip dns static add name="5ifund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="99fund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="abc-ca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ajzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="avicfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="avicsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="bdfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="bobbns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="boscam.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="bosera.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="bse.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="bseinfo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ccfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ccnew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cczq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cczq.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cfsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cfund108.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cfzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cgws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="changanfunds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="chinaclear.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="chinahtz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="chinalions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="chinanature.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="chinastock.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cib-fund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cicc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ciccwm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cindasc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cjsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cnhbstock.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cnht.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cnindex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cninfo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="cryuantafund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="csco.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="csfounder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="csindex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ctfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ctsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="daton.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="dbfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="dfham.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="dfzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="dgzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="dtsbc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="dwjq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="dxzq.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="easec.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="efunds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="essence.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ewww.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="fadfunds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="fcsc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="foresightfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="founderff.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="fsfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ftfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="fullgoal.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="fund123.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="furamc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="fzfinancing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="galaxyasset.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gefund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gf.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gffunds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ghsl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ghzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gjzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gkzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="glsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gowinamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="grzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gsgh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gszq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gtja.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="guodu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="guosen.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="gyzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hazq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hczq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hffunds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hftfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hfzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hlzqgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hongdefund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hongtastock.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="howbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hrsec.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hsbc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hsbcinsurance.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hsbcqh.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hsfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="htsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="htsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="huaan.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="huajingsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="huajinsc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="huayingsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hx168.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="hxzq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="i618.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="igwfmc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="iztzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="jhzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="jpmorganchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="jsfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="jtamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="jyzq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="jzsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="kysec.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="lczq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="lhzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="longone.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="lufunds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="mfcteda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="morganstanleyhuaxin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="msjyfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="mszq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="nesc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="nffund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="njzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="nomuraoi-sec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ocfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="orient-fund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="phfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="postfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="py-axa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="shgsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="shhxzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="shzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="sse.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="sseinfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ssetech.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="stocke.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="swhysc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="swsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="swsmu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="szse.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="szsi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="taipingfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="tebon.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="tfzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="thfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="tongtaiamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="tpyzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ubssdic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="vanho.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="west95582.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="wkzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="wlzq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="wxzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="xcsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="xf-fund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="xqfunds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="xsdzq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="xyzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ydamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ydsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="yhfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ykzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ytzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="zdzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="zhfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="zlfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="zofund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="zszq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="ztfsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
-/ip dns static add name="zts.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn"
+:do { /ip dns static add name="5ifund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="99fund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="abc-ca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ajzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="avicfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="avicsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="bdfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="bobbns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="boscam.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="bosera.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="bse.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="bseinfo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ccfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ccnew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cczq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cczq.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cfsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cfund108.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cfzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cgws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="changanfunds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="chinaclear.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="chinahtz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="chinalions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="chinanature.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="chinastock.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cib-fund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cicc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ciccwm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cindasc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cjsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cnhbstock.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cnht.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cnindex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cninfo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="cryuantafund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="csco.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="csfounder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="csindex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ctfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ctsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="daton.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="dbfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="dfham.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="dfzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="dgzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="dtsbc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="dwjq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="dxzq.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="easec.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="efunds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="essence.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ewww.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="fadfunds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="fcsc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="foresightfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="founderff.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="fsfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ftfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="fullgoal.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="fund123.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="furamc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="fzfinancing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="galaxyasset.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gefund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gf.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gffunds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ghsl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ghzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gjzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gkzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="glsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gowinamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="grzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gsgh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gszq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gtja.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="guodu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="guosen.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="gyzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hazq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hczq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hffunds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hftfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hfzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hlzqgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hongdefund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hongtastock.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="howbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hrsec.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hsbc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hsbcinsurance.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hsbcqh.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hsfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="htsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="htsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="huaan.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="huajingsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="huajinsc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="huayingsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hx168.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="hxzq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="i618.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="igwfmc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="iztzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="jhzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="jpmorganchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="jsfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="jtamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="jyzq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="jzsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="kysec.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="lczq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="lhzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="longone.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="lufunds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="mfcteda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="morganstanleyhuaxin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="msjyfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="mszq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="nesc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="nffund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="njzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="nomuraoi-sec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ocfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="orient-fund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="phfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="postfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="py-axa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="shgsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="shhxzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="shzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="sse.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="sseinfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ssetech.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="stocke.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="swhysc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="swsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="swsmu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="szse.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="szsi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="taipingfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="tebon.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="tfzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="thfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="tongtaiamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="tpyzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ubssdic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="vanho.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="west95582.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="wkzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="wlzq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="wxzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="xcsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="xf-fund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="xqfunds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="xsdzq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="xyzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ydamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ydsc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="yhfund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ykzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ytzq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="zdzq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="zhfund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="zlfund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="zofund.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="zszq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="ztfsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}
+:do { /ip dns static add name="zts.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-securities-cn" } on-error={}

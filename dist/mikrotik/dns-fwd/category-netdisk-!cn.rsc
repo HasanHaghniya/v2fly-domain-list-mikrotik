@@ -1,62 +1,62 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-netdisk-!cn"]
-/ip dns static add name="1024terabox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="1drv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="1drv.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="addtodropbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="bestclouddrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dash.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="db.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="docsend.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropbox-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropbox.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxbusiness.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxcaptcha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxexperiment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxforum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxforums.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxinsiders.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxlegal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxpartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropboxusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="freeterabox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="getdropbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="hellofax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="hellosign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="livefilestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="mega.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="mega.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="mega.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="megaad.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="megapay.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="megas4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="mypikpak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="mypikpak.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="nephobox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="onedrive.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="onedrive.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="onedrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="onedrive.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="onedrive.live.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="onedrive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="onedrive.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="pickpackapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="pikpak.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="pikpak.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="pikpakdrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="storage.live.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="terabox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="terabox1024.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="teraboxcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="transfer.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="userdrive.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="usersdrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="dropbox.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="o4504926511693824.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-netdisk-!cn"
-/ip dns static add name="paper-attachments.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-netdisk-!cn"
+:do { /ip dns static add name="1024terabox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="1drv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="1drv.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="addtodropbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="bestclouddrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dash.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="db.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="docsend.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropbox-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropbox.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxbusiness.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxcaptcha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxexperiment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxforum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxforums.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxinsiders.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxlegal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxpartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropboxusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="freeterabox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="getdropbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="hellofax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="hellosign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="livefilestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="mega.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="mega.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="mega.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="megaad.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="megapay.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="megas4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="mypikpak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="mypikpak.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="nephobox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="onedrive.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="onedrive.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="onedrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="onedrive.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="onedrive.live.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="onedrive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="onedrive.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="pickpackapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="pikpak.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="pikpak.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="pikpakdrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="storage.live.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="terabox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="terabox1024.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="teraboxcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="transfer.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="userdrive.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="usersdrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="dropbox.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="o4504926511693824.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-netdisk-!cn" } on-error={}
+:do { /ip dns static add name="paper-attachments.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-netdisk-!cn" } on-error={}

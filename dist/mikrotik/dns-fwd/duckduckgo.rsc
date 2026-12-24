@@ -1,47 +1,47 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:duckduckgo"]
-/ip dns static add name="cispaletter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="cispaletter.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="cometotheduckside.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="ddg.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="ddg.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="ddh.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="dgg.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="dontbubble.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="donttrack.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duck.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duck.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duck.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckco.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckgo.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckduckhack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="ducksear.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="duckside.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="dukgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="enteentegeh.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="fixtracking.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="goduckgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="hacksear.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="justduckit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="privacysimplified.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="privatebrowsingmyths.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
-/ip dns static add name="spreadprivacy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo"
+:do { /ip dns static add name="cispaletter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="cispaletter.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="cometotheduckside.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="ddg.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="ddg.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="ddh.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="dgg.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="dontbubble.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="donttrack.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duck.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duck.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duck.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckco.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckgo.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckduckhack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="ducksear.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="duckside.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="dukgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="enteentegeh.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="fixtracking.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="goduckgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="hacksear.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="justduckit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="privacysimplified.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="privatebrowsingmyths.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}
+:do { /ip dns static add name="spreadprivacy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:duckduckgo" } on-error={}

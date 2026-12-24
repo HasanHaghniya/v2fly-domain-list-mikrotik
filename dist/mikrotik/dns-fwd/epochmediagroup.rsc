@@ -1,71 +1,71 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:epochmediagroup"]
-/ip dns static add name="dajiyuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="dajiyuan.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="edninfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epoch.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epoch.org.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochbase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochcar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochhk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochmall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochmediagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochstories.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes-bg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes-romania.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimes.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimeshk.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochtimestr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochweek.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="epochweekly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="erabaru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="etviet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="lagranepoca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="minghui.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntd.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv-dc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtv.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdtvla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdvideo.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="ntdvn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="persianepochtimes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="renminbao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="theepochtimes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="theepochtimessubscribe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
-/ip dns static add name="velkaepocha.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup"
+:do { /ip dns static add name="dajiyuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="dajiyuan.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="edninfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epoch.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epoch.org.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochbase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochcar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochhk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochmall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochmediagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochstories.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes-bg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes-romania.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimes.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimeshk.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochtimestr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochweek.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="epochweekly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="erabaru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="etviet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="lagranepoca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="minghui.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntd.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv-dc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtv.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdtvla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdvideo.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="ntdvn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="persianepochtimes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="renminbao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="theepochtimes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="theepochtimessubscribe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}
+:do { /ip dns static add name="velkaepocha.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:epochmediagroup" } on-error={}

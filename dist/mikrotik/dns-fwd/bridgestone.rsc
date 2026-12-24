@@ -1,100 +1,100 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:bridgestone"]
-/ip dns static add name="bandag.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bandag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bastropfirestone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="blizzak-juken.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bookmybridgestonetyre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone-asiapacific.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone-bandag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone-brand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone-business-service.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone-korea.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone-plt-eng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone-tac-oman.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestone.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestoneamericas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonearena.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonecntc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonecomercial.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonecomercial.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonecomercial.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonecomercial.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonecomercial.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonecomercial.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonegolf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonegz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonela.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonemarketing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonemerchandise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonenationalfleet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestoneperformance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestoneperformancemedia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonerapiddelivery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonerewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonesyb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonetire.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonetire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonetyre.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonevan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bridgestonewx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bs-adreview.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bs-awh.ne.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bsw.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="bsw.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="carcare-and-tireshop.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="cfna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="crossfitfirestone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="daytontrucktires.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="ecoforme.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestone.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestone.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestone.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestone.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestone.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestone.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonebpco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonecomercial.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonecomercial.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonecomercial.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonecomercial.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonecomercial.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonecomercial.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonecompleteautocare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonedrivestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestoneip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonerewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonetire.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="firestonetire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="gcrtires.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="hibdontire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="jsbridgestone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="menshin-channel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="monitrix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="mr-tireman.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="mybridgestoneeducation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="nokiantyres.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="nokiantyres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="playz.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="potenza.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="prodrive-japan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="store-bridgestonesports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="thetread.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="tiresplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
-/ip dns static add name="wheelworks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone"
+:do { /ip dns static add name="bandag.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bandag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bastropfirestone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="blizzak-juken.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bookmybridgestonetyre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone-asiapacific.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone-bandag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone-brand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone-business-service.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone-korea.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone-plt-eng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone-tac-oman.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestone.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestoneamericas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonearena.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonecntc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonecomercial.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonecomercial.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonecomercial.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonecomercial.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonecomercial.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonecomercial.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonegolf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonegz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonela.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonemarketing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonemerchandise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonenationalfleet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestoneperformance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestoneperformancemedia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonerapiddelivery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonerewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonesyb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonetire.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonetire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonetyre.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonevan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bridgestonewx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bs-adreview.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bs-awh.ne.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bsw.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="bsw.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="carcare-and-tireshop.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="cfna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="crossfitfirestone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="daytontrucktires.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="ecoforme.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestone.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestone.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestone.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestone.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestone.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestone.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonebpco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonecomercial.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonecomercial.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonecomercial.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonecomercial.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonecomercial.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonecomercial.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonecompleteautocare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonedrivestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestoneip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonerewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonetire.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="firestonetire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="gcrtires.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="hibdontire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="jsbridgestone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="menshin-channel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="monitrix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="mr-tireman.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="mybridgestoneeducation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="nokiantyres.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="nokiantyres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="playz.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="potenza.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="prodrive-japan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="store-bridgestonesports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="thetread.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="tiresplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}
+:do { /ip dns static add name="wheelworks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bridgestone" } on-error={}

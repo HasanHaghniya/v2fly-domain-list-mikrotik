@@ -1,79 +1,79 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:google-scholar"]
-/ip dns static add name="scholar.google.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.cat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.cu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.ly" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.google.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.googleusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
-/ip dns static add name="scholar.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar"
+:do { /ip dns static add name="scholar.google.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.cat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.cu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.ly" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.google.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.googleusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}
+:do { /ip dns static add name="scholar.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-scholar" } on-error={}

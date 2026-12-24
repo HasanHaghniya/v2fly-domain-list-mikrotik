@@ -1,46 +1,46 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:feishu"]
-/ip dns static add name="anycross.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="blmpb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="bytedancehermestest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="falconsending.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="fei-shu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu-3rd-party-services.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu-boe.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu-customer.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu-pre.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu-pre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu-psc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu-staging.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishu.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuapp-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishudoc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishudoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuhuiyi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuhuiyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuimg-boe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuimg-pre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishukacdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishumeetings.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishumeetings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuoffice.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuoffice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuopenplatformrecord.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishupkg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishustatus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuvc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="feishuvc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="getfeishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="getfeishu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="getsays.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="getsays.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="lackvc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="securityfeishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="securityfs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
-/ip dns static add name="statusfeishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu"
+:do { /ip dns static add name="anycross.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="blmpb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="bytedancehermestest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="falconsending.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="fei-shu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu-3rd-party-services.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu-boe.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu-customer.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu-pre.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu-pre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu-psc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu-staging.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishu.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuapp-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishudoc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishudoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuhuiyi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuhuiyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuimg-boe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuimg-pre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishukacdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishumeetings.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishumeetings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuoffice.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuoffice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuopenplatformrecord.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishupkg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishustatus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuvc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="feishuvc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="getfeishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="getfeishu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="getsays.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="getsays.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="lackvc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="securityfeishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="securityfs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}
+:do { /ip dns static add name="statusfeishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:feishu" } on-error={}

@@ -1,153 +1,153 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:azure"]
-/ip dns static add name="21vbc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="21vbluecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="21vbluecloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="aadrm.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="aadrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="aggresmart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="apihub-internal.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="appserviceenvironment.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdne.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdnr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azchcdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azcrmc-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azcrmc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azk8s.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="aznbcontent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="aztask.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-api.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-apihub.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-automation.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-connectedvehicles-stage.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-connectedvehicles.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-devices-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-devices-provisioning.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-devices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-devices.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-10.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-7.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-8.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns-9.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-dns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-mobile.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-mobile.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-sphere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure-test.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecomcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecomm.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecontainer.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecosmos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecosmosdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecosmosdb.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecosmosdb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecr-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurecr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuredatabricks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuredevopslaunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuredigitaltwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuredigitaltwins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuredigitaltwins.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuredns-prd.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuredns-prd.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureedge-test.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureedge.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurefd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurehdinsight.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureiotcentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureiotsolutions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureiotsuite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureiotsuite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuremresolver.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureplanetscale.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureplanetscale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureprivatedns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurerms.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuresandbox.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azureserviceprofiler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azuresmartspaces.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurestackvalidation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurestaticapps.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azurewebsites.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="b2clogin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="b3itech.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="blueaggrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="bluecloudprod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="botframework.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="cegid-cloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="chinacloud-mobile.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="chinacloudapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="chinacloudapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="chinacloudsites.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="cosmosdb.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="cosmosdb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="devopsms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="gotcosmos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="hdinsightservices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="management-azure-devices-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="management-azure-devices-provisioning.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="management-azure-devices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="management-azure-devices.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="mcchcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="mgmt-azure-api.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="microsoftazuread-sso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="microsoftazuresponsorships.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="microsoftazurestatus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="microsofteca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="microsoftiotcentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="microsoftmetrics.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="mncmsidlab1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="msappproxy.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="mschcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="msftcloudes.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="msidentity.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="msidlabpbmc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="msn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="playfab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="playfabapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="serverlesslibrary.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="sovcloud-mx.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="sovcloud-static.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="sovcloud-usercontent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="sovcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="trafficmanager.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="trustcenter.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="tryfunctions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="windowsazure.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="windowsazure.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="windowsazurestatus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure"
-/ip dns static add name="azure.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:azure"
-/ip dns static add name="azuremarketplace.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:azure"
+:do { /ip dns static add name="21vbc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="21vbluecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="21vbluecloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="aadrm.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="aadrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="aggresmart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="apihub-internal.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="appserviceenvironment.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdne.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdnr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azchcdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azcrmc-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azcrmc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azk8s.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="aznbcontent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="aztask.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-api.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-apihub.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-automation.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-connectedvehicles-stage.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-connectedvehicles.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-devices-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-devices-provisioning.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-devices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-devices.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-10.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-7.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-8.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns-9.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-dns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-mobile.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-mobile.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-sphere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure-test.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecomcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecomm.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecontainer.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecosmos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecosmosdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecosmosdb.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecosmosdb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecr-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurecr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuredatabricks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuredevopslaunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuredigitaltwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuredigitaltwins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuredigitaltwins.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuredns-prd.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuredns-prd.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureedge-test.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureedge.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurefd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurehdinsight.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureiotcentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureiotsolutions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureiotsuite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureiotsuite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuremresolver.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureplanetscale.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureplanetscale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureprivatedns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurerms.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuresandbox.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azureserviceprofiler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuresmartspaces.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurestackvalidation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurestaticapps.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azurewebsites.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="b2clogin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="b3itech.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="blueaggrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="bluecloudprod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="botframework.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="cegid-cloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="chinacloud-mobile.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="chinacloudapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="chinacloudapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="chinacloudsites.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="cosmosdb.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="cosmosdb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="devopsms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="gotcosmos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="hdinsightservices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="management-azure-devices-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="management-azure-devices-provisioning.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="management-azure-devices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="management-azure-devices.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="mcchcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="mgmt-azure-api.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="microsoftazuread-sso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="microsoftazuresponsorships.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="microsoftazurestatus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="microsofteca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="microsoftiotcentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="microsoftmetrics.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="mncmsidlab1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="msappproxy.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="mschcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="msftcloudes.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="msidentity.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="msidlabpbmc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="msn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="playfab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="playfabapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="serverlesslibrary.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="sovcloud-mx.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="sovcloud-static.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="sovcloud-usercontent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="sovcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="trafficmanager.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="trustcenter.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="tryfunctions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="windowsazure.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="windowsazure.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="windowsazurestatus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azure.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:azure" } on-error={}
+:do { /ip dns static add name="azuremarketplace.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:azure" } on-error={}

@@ -1,46 +1,46 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:netease"]
-/ip dns static add name="126.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="126.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="126.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="127.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="127.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="163cn.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="163industry.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="163jiasu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="163mail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="163qiyukf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="163yun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="166.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="166.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="188.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="321fenx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="easebar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="haowu.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="icourse163.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="kada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="lf126.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="lf127.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="lofter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="nease.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="netease-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="netease.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="netease.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="netstatic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="qiyukf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="qiyukf.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="qiyukf.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="static163.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="weiyang.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="ydshengxue.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="ydstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="yeah.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="yjwujian.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="youdao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="youdaoads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="yunxindns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="yunxinfw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="yysls.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
-/ip dns static add name="zhuanzfx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease"
+:do { /ip dns static add name="126.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="126.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="126.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="127.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="127.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="163cn.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="163industry.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="163jiasu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="163mail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="163qiyukf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="163yun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="166.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="166.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="188.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="321fenx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="easebar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="haowu.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="icourse163.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="kada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="lf126.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="lf127.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="lofter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="nease.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="netease-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="netease.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="netease.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="netstatic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="qiyukf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="qiyukf.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="qiyukf.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="static163.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="weiyang.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="ydshengxue.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="ydstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="yeah.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="yjwujian.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="youdao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="youdaoads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="yunxindns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="yunxinfw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="yysls.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}
+:do { /ip dns static add name="zhuanzfx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:netease" } on-error={}

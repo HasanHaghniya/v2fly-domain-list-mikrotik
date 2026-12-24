@@ -1,125 +1,125 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-orgs"]
-/ip dns static add name="acousticbrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="aomedia.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="attestation.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="atypi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="bookbrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ccstatic.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="change.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="computer.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="comsoc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="coverartarchive.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="creativecommons.engineering" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="creativecommons.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="critiquebrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="csis.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="datasheets360.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="embs.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="emcs.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="emojipedia.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="f-dro1d.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="f-droid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="f-droid.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="fdroid.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="globalsecurity.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="globalspec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.foundation" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.ovh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.page" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grapheneos.social" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="grss-ieee.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="iana.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="iccf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-aess.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-cas.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-ccnc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-ceda.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-ecce.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-edusociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-ies.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-ims.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-into-focus.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-isto.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-npss.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-pels.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-pes.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-ras.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-region6.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-sensors.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-tems.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-uffc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee-vics.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieee.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeeaps.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeecsc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeecss.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeeday.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeedeis.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeefoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeemagnetics.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeemce.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeenano.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeeoes.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeer10.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeer5.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeer8.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeesmc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeesystemscouncil.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ieeeusa.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ietf.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="itsoc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="itu.int" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="licensebuttons.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="listenbrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="messybrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="metabrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="mtt.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="musicbrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="nist.gov" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="openmaps.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="openstreetmap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="openstreetmap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="openstreetmap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="openstreetmaps.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="opte.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="osm.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="osmfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="paskoocheh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="photonicssociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="ppy.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="rolfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="rolsociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="seamlessupdate.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="signalprocessingsociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="smpte.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="standardsuniversity.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="stateofthemap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="stateofthemap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="technologyandsociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="techstreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="time.gov" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="tryengineering.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="un.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="vanadium.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="vtsociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="w3.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="who.int" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="wi-fi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="worldemojiawards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="worldemojiday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="wto.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="xn--yt8h.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs"
-/ip dns static add name="csis-prod.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-orgs"
+:do { /ip dns static add name="acousticbrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="aomedia.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="attestation.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="atypi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="bookbrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ccstatic.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="change.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="computer.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="comsoc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="coverartarchive.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="creativecommons.engineering" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="creativecommons.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="critiquebrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="csis.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="datasheets360.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="embs.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="emcs.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="emojipedia.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="f-dro1d.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="f-droid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="f-droid.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="fdroid.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="globalsecurity.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="globalspec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.foundation" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.ovh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.page" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grapheneos.social" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="grss-ieee.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="iana.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="iccf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-aess.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-cas.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-ccnc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-ceda.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-ecce.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-edusociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-ies.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-ims.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-into-focus.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-isto.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-npss.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-pels.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-pes.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-ras.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-region6.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-sensors.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-tems.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-uffc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee-vics.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieee.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeeaps.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeecsc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeecss.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeeday.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeedeis.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeefoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeemagnetics.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeemce.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeenano.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeeoes.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeer10.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeer5.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeer8.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeesmc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeesystemscouncil.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ieeeusa.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ietf.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="itsoc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="itu.int" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="licensebuttons.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="listenbrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="messybrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="metabrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="mtt.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="musicbrainz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="nist.gov" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="openmaps.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="openstreetmap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="openstreetmap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="openstreetmap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="openstreetmaps.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="opte.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="osm.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="osmfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="paskoocheh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="photonicssociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="ppy.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="rolfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="rolsociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="seamlessupdate.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="signalprocessingsociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="smpte.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="standardsuniversity.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="stateofthemap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="stateofthemap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="technologyandsociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="techstreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="time.gov" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="tryengineering.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="un.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="vanadium.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="vtsociety.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="w3.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="who.int" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="wi-fi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="worldemojiawards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="worldemojiday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="wto.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="xn--yt8h.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-orgs" } on-error={}
+:do { /ip dns static add name="csis-prod.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-orgs" } on-error={}

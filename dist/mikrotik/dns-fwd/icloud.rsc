@@ -1,56 +1,56 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:icloud"]
-/ip dns static add name="apple-icloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="appleicloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="applemx-icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud-apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud-content.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud-content.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud-isupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud-sandbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.com.edgekey.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloud.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudads.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudbox.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudbrowser.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudhome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudmail.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudmusic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudos.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudpay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudsecure.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="icloudsetup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="ios-icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="me.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="myicloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="mylcloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
-/ip dns static add name="wwwicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud"
+:do { /ip dns static add name="apple-icloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="appleicloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="applemx-icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud-apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud-content.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud-content.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud-isupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud-sandbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.com.edgekey.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloud.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudads.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudbox.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudbrowser.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudhome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudmail.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudmusic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudos.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudpay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudsecure.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="icloudsetup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="ios-icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="me.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="myicloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="mylcloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}
+:do { /ip dns static add name="wwwicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:icloud" } on-error={}

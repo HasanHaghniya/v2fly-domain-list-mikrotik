@@ -1,127 +1,127 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:nintendo"]
-/ip dns static add name="100classicbooks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="ac-pocketcamp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="amiibo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="ayudanintendo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="bowsersinsidestory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="dialga.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="diddykongracing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="dkr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="donkeykongcountryreturns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="drmario-world.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="excitebots.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="fire-emblem-heroes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="fireemblemawakening.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="flipnotestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="giratina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="gloryofheracles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="hackyourconsole.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="kirbysepicyarn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="kirbysuperstarultra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="kyurem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="legendofzelda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="legendofzelda.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="marioandluigidreamteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="mariobroswii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="mariokart.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="mariokart.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="mariokart7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="mariokart8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="mariosupersluggers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="miitomo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="miitomo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="miiverse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nentindo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="newsupermariobrosu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo-europe-sales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo-europe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.com.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendo3ds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendodsi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendoeurope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendolabo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendonetwork.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendonyc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendostore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendoswitch.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendoswitch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendoswitch.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendoswitch.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendoswitchtogether.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="nintendowii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="personaltrainermath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="playnintendo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokedex3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemon-moon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemon-sun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemon-sunmoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemon-unitepgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonblackwhite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonbw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonchampionships.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemongoldsilver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonhome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonletsgoeevee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonletsgopikachu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonmysterydungeon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonpicross.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonplatinum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonrubysapphire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonsunmoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonswordshield.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonultrasunmoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonvgc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="pokemonwifi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="splatoon2tournament.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="starfox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="supermario.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="supermario3dworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="supermariobros.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="supermariogalaxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="supermariorun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="superpapermario.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="supersmashbros.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="supersmashbros.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="thelegendarystarfy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="thewonderful101.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wariolandshakeit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wariowarediy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wii-u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wiifit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wiifitu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wiipartyu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wiisports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wiisportsresort.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wiiugamepad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="wiivc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="xenoblade.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="xn--mts47c3w9b1qr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="xn--mts47c3w9b1qr.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
-/ip dns static add name="yoshisnewisland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo"
+:do { /ip dns static add name="100classicbooks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="ac-pocketcamp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="amiibo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="ayudanintendo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="bowsersinsidestory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="dialga.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="diddykongracing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="dkr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="donkeykongcountryreturns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="drmario-world.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="excitebots.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="fire-emblem-heroes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="fireemblemawakening.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="flipnotestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="giratina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="gloryofheracles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="hackyourconsole.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="kirbysepicyarn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="kirbysuperstarultra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="kyurem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="legendofzelda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="legendofzelda.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="marioandluigidreamteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="mariobroswii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="mariokart.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="mariokart.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="mariokart7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="mariokart8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="mariosupersluggers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="miitomo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="miitomo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="miiverse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nentindo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="newsupermariobrosu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo-europe-sales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo-europe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.com.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendo3ds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendodsi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendoeurope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendolabo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendonetwork.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendonyc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendostore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendoswitch.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendoswitch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendoswitch.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendoswitch.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendoswitchtogether.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="nintendowii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="personaltrainermath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="playnintendo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokedex3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemon-moon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemon-sun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemon-sunmoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemon-unitepgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonblackwhite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonbw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonchampionships.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemongoldsilver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonhome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonletsgoeevee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonletsgopikachu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonmysterydungeon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonpicross.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonplatinum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonrubysapphire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonsunmoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonswordshield.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonultrasunmoon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonvgc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="pokemonwifi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="splatoon2tournament.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="starfox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="supermario.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="supermario3dworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="supermariobros.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="supermariogalaxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="supermariorun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="superpapermario.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="supersmashbros.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="supersmashbros.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="thelegendarystarfy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="thewonderful101.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wariolandshakeit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wariowarediy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wii-u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wiifit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wiifitu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wiipartyu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wiisports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wiisportsresort.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wiiugamepad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="wiivc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="xenoblade.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="xn--mts47c3w9b1qr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="xn--mts47c3w9b1qr.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}
+:do { /ip dns static add name="yoshisnewisland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:nintendo" } on-error={}

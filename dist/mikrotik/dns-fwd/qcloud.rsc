@@ -1,290 +1,290 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:qcloud"]
-/ip dns static add name="acctdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="acctdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="aegis.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="aitransfy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="apaas-zone-test.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="apdcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="apdcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="apigwtencent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="bkapigw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="bkapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="bkclouds.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="bktencent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="build9s.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="byodonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdn-go.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdndoctor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdngot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdntip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdntips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdntips.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdnv1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdnv2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cdnv3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cloud-industry-delivery.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cloudbase.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cloudbase.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cloudidaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cloudsite.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="cncqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="computeinit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="comsenz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="coolsite.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dcloudlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dcloudlive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dcloudsp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dcloudsp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dcloudstc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dcloudstc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dcloudvod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dcloudvod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="discuz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="discuz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dns.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnsapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse0.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse0.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnse5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnspod.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnspod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnspod.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnspod.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnspod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnspod.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnsv1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnsv1.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnsv2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnsv3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnsv4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dnsv5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="doh.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dot.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="dothework.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="ectencent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="ectencent.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="edgeone.cool" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="edgeonedy1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="essurl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="exmailgz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="fsphere.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="gaapqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="gitdrone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="gmedev.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="govqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="gsadds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="gtm.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="hr-welink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="idcgcloudcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="iemiq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="igtm-meeting-tencent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="igtm.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="intltencentcos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="isd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="ispqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="itopsdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="jrzk.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="m1.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="m6.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="m9.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="ma.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="my-imcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="my-qcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="myelasticsearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="myqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="onexmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="openapp.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="oracle-tencent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="oracle-tencent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="oracle-tencent.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="oracle-tencent.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="oracle-tencent.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="ovscdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="ovscdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="pn1waq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloud-edumall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloud.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudcdntest.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudclass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudcos.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudcos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudcos.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qclouder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudgme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudipv6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudsmartiot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudtcic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudtiw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudtrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudtt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qcloudwaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qdwebim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qeodns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qeodns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qqmra.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qqmra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="qyunapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="rumt-sg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="rumt-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="rumt-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="serverlesscloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="smtcdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="smtcdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="spcdntip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="spcdntipbak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="spcloudhw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="spcloudhw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="srmkp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="starlakelab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tamaegis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tapd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnhw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnkcbak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnlivebak1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnlivebak2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdntip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnvod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcdnvodbak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudbase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudbase.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudbaseapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudbi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tclouddrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudhw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudhw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudscdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tcloudscdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsstic1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv10.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv10.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv11.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv11.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv12.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv12.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv13.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv13.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv14.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv14.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv15.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv15.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv2.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv3.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv4.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv5.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv6.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv7.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv8.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv9.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsv9.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tdnsx1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="techo.chat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tefscloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tefscloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tenant-zone-dev.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencent-cloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencent-cloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentbyod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcdb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcdb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentclb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentclb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentclb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcloud-aiot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcloudclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcloudcr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcloudmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcloudns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcloudsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcloudses.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcos.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcos.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentdayu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentdevices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentdigitalassistant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentdms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencenteiam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentelasticsearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentidentity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentproxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentrio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencenttid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentwemeet.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentwepark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tencentyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tendbcluster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tendis.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="testjrzk.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="testmeet.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="testwaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tgovcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tidaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="timatrix.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="timmerse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tlivecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tlivemcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tlivepush.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tlivesource.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tourismshow.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tourismuser.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tsparkling.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="tx-exhibition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="txbyod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="txidc.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="txlivecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="txtyxg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="txyscdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="txyscdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="um.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="uncnn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="vcloudstc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="vcloudstc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="vcloudvod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="vodtcbk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="vxo7tu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="wework-studio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="xqymuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="ym.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="yufuid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="yufuid.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="yufuid.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
-/ip dns static add name="yunjitele.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud"
+:do { /ip dns static add name="acctdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="acctdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="aegis.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="aitransfy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="apaas-zone-test.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="apdcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="apdcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="apigwtencent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="bkapigw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="bkapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="bkclouds.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="bktencent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="build9s.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="byodonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdn-go.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdndoctor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdngot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdntip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdntips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdntips.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdnv1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdnv2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cdnv3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cloud-industry-delivery.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cloudbase.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cloudbase.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cloudidaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cloudsite.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="cncqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="computeinit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="comsenz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="coolsite.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dcloudlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dcloudlive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dcloudsp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dcloudsp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dcloudstc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dcloudstc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dcloudvod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dcloudvod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="discuz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="discuz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dns.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnsapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse0.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse0.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse2.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse3.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnse5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnspod.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnspod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnspod.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnspod.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnspod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnspod.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnsv1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnsv1.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnsv2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnsv3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnsv4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dnsv5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="doh.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dot.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="dothework.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="ectencent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="ectencent.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="edgeone.cool" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="edgeonedy1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="essurl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="exmailgz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="fsphere.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="gaapqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="gitdrone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="gmedev.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="govqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="gsadds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="gtm.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="hr-welink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="idcgcloudcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="iemiq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="igtm-meeting-tencent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="igtm.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="intltencentcos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="isd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="ispqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="itopsdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="jrzk.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="m1.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="m6.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="m9.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="ma.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="my-imcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="my-qcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="myelasticsearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="myqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="onexmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="openapp.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="oracle-tencent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="oracle-tencent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="oracle-tencent.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="oracle-tencent.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="oracle-tencent.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="ovscdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="ovscdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="pn1waq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloud-edumall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloud.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudcdntest.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudclass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudcos.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudcos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudcos.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qclouder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudgme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudipv6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudsmartiot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudtcic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudtiw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudtrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudtt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qcloudwaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qdwebim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qeodns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qeodns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qqmra.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qqmra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="qyunapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="rumt-sg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="rumt-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="rumt-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="serverlesscloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="smtcdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="smtcdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="spcdntip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="spcdntipbak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="spcloudhw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="spcloudhw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="srmkp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="starlakelab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tamaegis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tapd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnhw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnkcbak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnlivebak1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnlivebak2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdntip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnvod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcdnvodbak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudbase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudbase.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudbaseapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudbi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tclouddrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudhw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudhw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudscdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tcloudscdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsstic1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv10.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv10.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv11.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv11.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv12.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv12.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv13.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv13.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv14.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv14.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv15.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv15.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv2.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv3.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv4.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv5.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv6.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv7.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv8.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv9.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsv9.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tdnsx1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="techo.chat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tefscloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tefscloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tenant-zone-dev.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencent-cloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencent-cloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentbyod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcdb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcdb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentclb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentclb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentclb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloud-aiot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloudclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloudcr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloudmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloudns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloudsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloudses.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcos.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcos.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentdayu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentdevices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentdigitalassistant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentdms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencenteiam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentelasticsearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentidentity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentproxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentrio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencenttid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentwemeet.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentwepark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tendbcluster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tendis.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="testjrzk.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="testmeet.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="testwaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tgovcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tidaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="timatrix.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="timmerse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tlivecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tlivemcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tlivepush.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tlivesource.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tourismshow.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tourismuser.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tsparkling.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tx-exhibition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="txbyod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="txidc.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="txlivecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="txtyxg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="txyscdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="txyscdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="um.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="uncnn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="vcloudstc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="vcloudstc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="vcloudvod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="vodtcbk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="vxo7tu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="wework-studio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="xqymuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="ym.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="yufuid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="yufuid.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="yufuid.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="yunjitele.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}

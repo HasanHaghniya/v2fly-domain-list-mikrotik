@@ -1,40 +1,40 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:ucoz"]
-/ip dns static add name="at.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="narod.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="scripts-for-ucoz.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.com.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoz.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucozmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucozmedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucozmedia.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ucoztemplates.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="uguide.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="uguide.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ukit.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ukit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ukit.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ukit.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="ukoz.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="usocial.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
-/ip dns static add name="uweb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz"
+:do { /ip dns static add name="at.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="narod.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="scripts-for-ucoz.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.com.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoz.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucozmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucozmedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucozmedia.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ucoztemplates.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="uguide.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="uguide.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ukit.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ukit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ukit.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ukit.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="ukoz.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="usocial.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}
+:do { /ip dns static add name="uweb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucoz" } on-error={}

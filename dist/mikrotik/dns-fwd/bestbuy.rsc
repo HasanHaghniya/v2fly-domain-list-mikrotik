@@ -1,85 +1,85 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:bestbuy"]
-/ip dns static add name="bby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bbycastatic.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bbycloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bbycontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bbycontent.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bbyintl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bbystatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bbyurl.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbhy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy-audio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy-communityrelations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy-giftcard.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy-int.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy-jobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuy24x7solutions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuybusiness.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuybusinessadvantageaccount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuycanada.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuycanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuycanadaltd.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuycharityclassic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuycoffeemakers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuyethics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuyforbusiness.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuygsm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuyideax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuyphotoworkshoptours.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuyrewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuyrewardzone.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuysgeeksquad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuysolutions.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuystores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuytradein.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bestbuyus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="besztbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bextbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="bienvenuechezbestbuy.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="cowboom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="dealtree.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="futureshop.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geek-squad-support.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geek-squad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geek-squad.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geek-squads.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquad.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquad.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquad.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquadcares.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquadcentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquadforums.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquadonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquadprotectionplan.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquadservices.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="geeksquadwebroot.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="gscanada.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="gsccdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="gslink.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="initproducts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="magnoliaav.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="mybestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="mybestbuyclaims.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="myrewardzone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="myrz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="onlinegeeksquad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="pacifickitchenandhome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="rocketfishproducts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="techliquidators.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="tiendabestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="unbrandedproducts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="welcometobestbuy.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="wolfatbestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="wolfatbestbuy.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
-/ip dns static add name="www-bestbuystores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy"
+:do { /ip dns static add name="bby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bbycastatic.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bbycloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bbycontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bbycontent.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bbyintl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bbystatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bbyurl.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbhy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy-audio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy-communityrelations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy-giftcard.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy-int.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy-jobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuy24x7solutions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuybusiness.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuybusinessadvantageaccount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuycanada.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuycanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuycanadaltd.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuycharityclassic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuycoffeemakers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuyethics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuyforbusiness.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuygsm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuyideax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuyphotoworkshoptours.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuyrewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuyrewardzone.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuysgeeksquad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuysolutions.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuystores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuytradein.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bestbuyus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="besztbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bextbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="bienvenuechezbestbuy.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="cowboom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="dealtree.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="futureshop.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geek-squad-support.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geek-squad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geek-squad.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geek-squads.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquad.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquad.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquad.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquadcares.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquadcentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquadforums.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquadonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquadprotectionplan.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquadservices.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="geeksquadwebroot.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="gscanada.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="gsccdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="gslink.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="initproducts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="magnoliaav.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="mybestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="mybestbuyclaims.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="myrewardzone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="myrz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="onlinegeeksquad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="pacifickitchenandhome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="rocketfishproducts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="techliquidators.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="tiendabestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="unbrandedproducts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="welcometobestbuy.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="wolfatbestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="wolfatbestbuy.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}
+:do { /ip dns static add name="www-bestbuystores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bestbuy" } on-error={}

@@ -1,70 +1,70 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:mozilla"]
-/ip dns static add name="allizom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="allizom.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="bugzilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="detodosparatodos.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="discovershiretoko.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="ecmascript.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="extendfirefox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="extensionworkshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="firefox-portal-detection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="firefox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="firefox.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="firefoxtweetmachine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="firefoxusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="foxkeh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="foxkeh.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="getfirebug.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="getpersonas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="getpocket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="hackasaurus.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="interforest.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="itisatrap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="learningfreedomandtheweb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="lizardwrangler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mdn.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mdnplay.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mdnyalp.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mecha-mozilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozaws.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozgcp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla-europe.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla-hispano.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla-mexico.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.community" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.org.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillabd.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillademos.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillafactory.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillafoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillaignite.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillalabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillaquebec.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillazine.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozillians.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mzl.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="onemozilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="opentimetable.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="popcornjs.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="publicsuffix.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="seamonkey-project.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="tb.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="thunderbird.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="thundermail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="webmademovies.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla"
-/ip dns static add name="mozilla-ohttp.fastly-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:mozilla"
-/ip dns static add name="mozilla.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:mozilla"
+:do { /ip dns static add name="allizom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="allizom.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="bugzilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="detodosparatodos.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="discovershiretoko.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="ecmascript.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="extendfirefox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="extensionworkshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="firefox-portal-detection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="firefox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="firefox.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="firefoxtweetmachine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="firefoxusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="foxkeh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="foxkeh.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="getfirebug.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="getpersonas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="getpocket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="hackasaurus.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="interforest.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="itisatrap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="learningfreedomandtheweb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="lizardwrangler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mdn.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mdnplay.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mdnyalp.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mecha-mozilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozaws.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozgcp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla-europe.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla-hispano.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla-mexico.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.community" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.org.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillabd.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillademos.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillafactory.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillafoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillaignite.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillalabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillaquebec.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillazine.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozillians.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mzl.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="onemozilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="opentimetable.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="popcornjs.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="publicsuffix.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="seamonkey-project.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="tb.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="thunderbird.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="thundermail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="webmademovies.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla-ohttp.fastly-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:mozilla" } on-error={}
+:do { /ip dns static add name="mozilla.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:mozilla" } on-error={}

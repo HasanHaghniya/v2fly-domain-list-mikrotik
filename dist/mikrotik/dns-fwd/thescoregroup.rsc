@@ -1,114 +1,114 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:thescoregroup"]
-/ip dns static add name="18eighteen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="40somethingmag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="50plusmilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="60plusmilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="analqts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="ashleysageellison.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="asiancoochies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="autumn-jade.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="beascoremodel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigboobalexya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigboobbundle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigboobdaria.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigboobspov.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigboobvanessay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigtitangelawhite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigtithitomi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigtithooker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigtitkatiethornton.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigtitterrynova.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bigtitvenera.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="blackandstacked.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bonedathome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bootyliciousmag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustyangelique.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustyarianna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustydanniashe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustydustystash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustyinescudna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustykellykay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustykerrymarie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustylezzies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustylornamorgan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustymerilyn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustyoldsluts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="bustysammieblack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="cherrybrady.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="chicksonblackdicks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="chloesworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="christymarks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="cock4stepmom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="codivorexxx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="creampieforgranny.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="crystalgunnsworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="daylenerio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="desiraesworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="dianepoppos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="ebonythots.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="eboobstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="evanottyvideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="feedherfuckher.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="flatandfuckedmilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="getscorecash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="grannygetsafacial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="grannylovesbbc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="grannylovesyoungcock.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="hairycoochies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="homealonemilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="hornyasianmilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="ibonedyourmom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="ifuckedtheboss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="jessicaturner.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="jessicaturner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="joanabliss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="juliamiles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="karinahart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="karlajames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="latinacoochies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="latinmommas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="leannecrowvideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="legsex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="linseysworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="megatitsminka.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="mickybells.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="milfbundle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="milfthreesomes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="milftugs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="millymarks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="mommystoytime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="nataliefiore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="naughtyfootjobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="naughtymag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="naughtytugs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="nicolepeters.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="oldhornymilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="pickinguppussy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="pornloser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="pornmegaload.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="reneerossvideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="roxired.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="sarennasworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="scoreclassics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="scoregroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="scoreland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="scoreland2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="scorepass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="scoretv.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="scoreuniverse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="scorevideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="sharizelvideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="silversluts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="stacyvandenbergboobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="susiewildin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="tawny-peaks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="tiffany-towers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="titsandtugs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="tnatryouts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="valoryirene.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="xlgirls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="yourmomlovesanal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="yourmomsgotbigtits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
-/ip dns static add name="yourwifemymeat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup"
+:do { /ip dns static add name="18eighteen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="40somethingmag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="50plusmilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="60plusmilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="analqts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="ashleysageellison.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="asiancoochies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="autumn-jade.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="beascoremodel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigboobalexya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigboobbundle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigboobdaria.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigboobspov.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigboobvanessay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigtitangelawhite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigtithitomi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigtithooker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigtitkatiethornton.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigtitterrynova.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bigtitvenera.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="blackandstacked.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bonedathome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bootyliciousmag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustyangelique.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustyarianna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustydanniashe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustydustystash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustyinescudna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustykellykay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustykerrymarie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustylezzies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustylornamorgan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustymerilyn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustyoldsluts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="bustysammieblack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="cherrybrady.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="chicksonblackdicks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="chloesworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="christymarks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="cock4stepmom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="codivorexxx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="creampieforgranny.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="crystalgunnsworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="daylenerio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="desiraesworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="dianepoppos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="ebonythots.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="eboobstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="evanottyvideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="feedherfuckher.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="flatandfuckedmilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="getscorecash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="grannygetsafacial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="grannylovesbbc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="grannylovesyoungcock.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="hairycoochies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="homealonemilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="hornyasianmilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="ibonedyourmom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="ifuckedtheboss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="jessicaturner.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="jessicaturner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="joanabliss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="juliamiles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="karinahart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="karlajames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="latinacoochies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="latinmommas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="leannecrowvideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="legsex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="linseysworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="megatitsminka.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="mickybells.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="milfbundle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="milfthreesomes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="milftugs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="millymarks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="mommystoytime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="nataliefiore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="naughtyfootjobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="naughtymag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="naughtytugs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="nicolepeters.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="oldhornymilfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="pickinguppussy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="pornloser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="pornmegaload.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="reneerossvideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="roxired.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="sarennasworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="scoreclassics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="scoregroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="scoreland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="scoreland2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="scorepass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="scoretv.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="scoreuniverse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="scorevideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="sharizelvideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="silversluts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="stacyvandenbergboobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="susiewildin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="tawny-peaks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="tiffany-towers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="titsandtugs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="tnatryouts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="valoryirene.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="xlgirls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="yourmomlovesanal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="yourmomsgotbigtits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}
+:do { /ip dns static add name="yourwifemymeat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:thescoregroup" } on-error={}

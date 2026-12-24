@@ -1,63 +1,63 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:steam"]
-/ip dns static add name="client-update.queniuqe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="csgo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="csgo.wmsj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="dl.steam.clngaa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="dota2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="dota2.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="dota2.wmsj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="edge.steam-dns.top.comcast.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="gstore.val.manlaxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="playartifact.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="s.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="st.dl.bscstorage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="st.dl.eccdnx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="st.dl.pinyuncloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam-api.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam-chat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.apac.qtlglb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.cdn.on.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.cdn.orcon.net.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.cdn.slingshot.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.cdn.webra.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.eca.qtlglb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.naeu.qtlglb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.ru.qtlglb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steam.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamcommunity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamconnecttest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamcontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamdeck.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamos.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steampowered.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steampowered.com.8686c.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamserver.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamstatic.com.8686c.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="steamusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="underlords.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="valve.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="valvesoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="wmsjsteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam"
-/ip dns static add name="a4e8s8k3.map2.ssl.hwcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="f3b7q2p3.ssl.hwcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="lv.queniujq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steambroadcast.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamcdn-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamcloudsweden.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamcommunity-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamcommunity-a.akamaihd.net.edgesuite.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steammobile.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steampipe-kr.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steampipe-partner.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steampipe.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamstore-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamugcquincy.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamusercontent-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamuserimages-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="steamvideo-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
-/ip dns static add name="xz.pphimalayanrt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam"
+:do { /ip dns static add name="client-update.queniuqe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="csgo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="csgo.wmsj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="dl.steam.clngaa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="dota2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="dota2.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="dota2.wmsj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="edge.steam-dns.top.comcast.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="gstore.val.manlaxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="playartifact.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="s.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="st.dl.bscstorage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="st.dl.eccdnx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="st.dl.pinyuncloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam-api.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam-chat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.apac.qtlglb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.cdn.on.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.cdn.orcon.net.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.cdn.slingshot.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.cdn.webra.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.eca.qtlglb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.naeu.qtlglb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.ru.qtlglb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steam.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamcommunity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamconnecttest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamcontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamdeck.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamos.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steampowered.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steampowered.com.8686c.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamserver.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamstatic.com.8686c.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="underlords.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="valve.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="valvesoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="wmsjsteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="a4e8s8k3.map2.ssl.hwcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="f3b7q2p3.ssl.hwcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="lv.queniujq.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steambroadcast.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamcdn-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamcloudsweden.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamcommunity-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamcommunity-a.akamaihd.net.edgesuite.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steammobile.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steampipe-kr.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steampipe-partner.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steampipe.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamstore-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamugcquincy.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamusercontent-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamuserimages-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="steamvideo-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}
+:do { /ip dns static add name="xz.pphimalayanrt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:steam" } on-error={}

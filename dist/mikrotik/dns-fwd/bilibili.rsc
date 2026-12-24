@@ -1,56 +1,56 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:bilibili"]
-/ip dns static add name="acg.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="acgvideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="animetamashi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="animetamashi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="anitama.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="anitama.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="b23.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bigfun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bigfunapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bili22.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bili2233.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bili23.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bili33.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="biliapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="biliapi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibili.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibili.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibili.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibili.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibili.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibiligame.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibiligame.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibiligame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibilipay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilibilipay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilicdn1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilicdn2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilicdn3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilicdn4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilicdn5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilicomic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilicomics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="biligame.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="biligame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="biligame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="biligo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="biliimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="biliintl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilivideo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilivideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="bilivideo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="dreamcast.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="hdslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="hdslb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="huasheng.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="im9.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="maoer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="maoercdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="mincdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="missevan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="updream.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="yo9.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili"
-/ip dns static add name="upos-hz-mirrorakam.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:bilibili"
+:do { /ip dns static add name="acg.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="acgvideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="animetamashi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="animetamashi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="anitama.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="anitama.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="b23.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bigfun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bigfunapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bili22.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bili2233.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bili23.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bili33.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="biliapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="biliapi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibili.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibili.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibili.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibili.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibili.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibiligame.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibiligame.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibiligame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibilipay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilibilipay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilicdn1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilicdn2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilicdn3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilicdn4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilicdn5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilicomic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilicomics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="biligame.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="biligame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="biligame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="biligo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="biliimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="biliintl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilivideo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilivideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="bilivideo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="dreamcast.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="hdslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="hdslb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="huasheng.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="im9.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="maoer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="maoercdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="mincdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="missevan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="updream.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="yo9.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:bilibili" } on-error={}
+:do { /ip dns static add name="upos-hz-mirrorakam.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:bilibili" } on-error={}

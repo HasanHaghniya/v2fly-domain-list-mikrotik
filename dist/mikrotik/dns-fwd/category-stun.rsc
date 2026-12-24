@@ -1,362 +1,362 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-stun"]
-/ip dns static add name="metered.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-stun"
-/ip dns static add name="iphone-stun.strato-iphone.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="numb.viagenie.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="relay.webwormhole.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="s1.taraba.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="s1.voipstation.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="s2.taraba.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="s2.voipstation.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="staticauth.openrelay.metered.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.12connect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.12voip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.1cbit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.1und1.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.2talk.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.2talk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.3clogic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.3cx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.3deluxe.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.3wayint.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.a-mm.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.aa.net.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.acrobits.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.acronis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.actionvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.advfn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.aeta-audio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.aeta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.allflac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.alltel.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.alpirsbacher.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.altar.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.annatel.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.antisip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.arbuz.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.atagverwarming.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.avigora.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.avigora.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.awa-shima.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.awt.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.axialys.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.b2b2c.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.bahnhof.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.baltmannsweiler.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.barracuda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.bcs2005.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.bethesda.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.bitburger.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.bluesip.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.bmwgs.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.botonakis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.bridesbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.budgetphone.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.budgetsip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.business-isp.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.cablenet-as.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.callromania.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.callwithus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.cbsys.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.cellmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.chathelp.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.cheapvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ciktel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.cloopen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.colouredlines.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.comfi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.commpeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.comtube.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.comtube.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.cope.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.counterpath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.counterpath.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.cryptonit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.darioflaccovio.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.datamanagement.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.dcalling.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.decanet.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.demos.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.develz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.diallog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.dingaling.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.doublerobotics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.drogon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.duocom.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.dus.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.e-fon.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.easybell.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.easycall.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.easyvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.efficace-factory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.einsundeins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.einsundeins.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ekiga.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.engineeredarts.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.eol.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.epygi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.etoilediese.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.eyeball.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.f.haeder.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.faktortel.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.files.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.finsterwalder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.fitauto.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.flashdance.cx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.fmo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.framasoft.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.freecall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.freeswitch.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.freevoipdeal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.frozenmountain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.fuzemeeting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.fwdnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.galeriemagnet.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.geesthacht.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.genymotion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.gmx.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.gmx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.godatenow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.gradwell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.graftlab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.grazertrinkwasseringefahr.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.halonet.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.healthtap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.heeds.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.hellonanu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.hoiio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.hosteurope.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.hot-chilli.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ideasip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.imesh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.imp.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.infra.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.internetcalls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.intervoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ipcomms.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ipfire.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ippi.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ipshka.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.iptel.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.irian.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.it1.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ivao.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.jappix.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.jumblo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.justvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.kanet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.kanojo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.kaseya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.kiwilink.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.kundenserver.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.lebendigefluesse.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.linea7.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.linphone.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.linuxtrent.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.liveo.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.lleida.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.lovense.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.lowratevoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.lugosoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.lundimatin.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.m-online.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.magnet.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.manle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.meetwife.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.mgn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.mit.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.mitake.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.miwifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.mixvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.modulus.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.moonlight-stream.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.mozcom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.myspeciality.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.myvoiptraffic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.mywatson.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.nanocosmos.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.nas.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ncic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.neotel.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.netappel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.netappel.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.netgsm.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.nextcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.nfon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.noblogs.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.noc.ams-ix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.node4.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.nonoh.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.nottingham.ac.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.nova.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.nventure.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.on.net.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.oncloud7.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ooma.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ooonet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.oriontelekom.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.outland-net.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ozekiphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.patlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.peethultra.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.personal-voip.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.petcube.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.phone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.phoneserve.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.pjsip.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.poetamatusel.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.poivy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.powerpbx.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.powervoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ppdi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.prizee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.pure-ip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.qvod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.rackco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.radiojar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.rapidnet.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.rb-net.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.refint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.remote-learner.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ringostat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.rixtelecom.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.rockenstein.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.rolmail.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.romaaeterna.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.romancecompass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.root-1.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.rounds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ru-brides.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.rynga.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.schlund.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.schulinformatik.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.services.mozilla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sigmavoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.signalwire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sip.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sipdiscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.siplogin.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sipnet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sipnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sipnet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.siportal.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sippeer.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sipthor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.siptraffic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.siptrunk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.skydrone.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.skylink.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sma.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.smartvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.smsdiscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.snafu.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.softjoys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.solcon.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.solnet.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sonetel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sonetel.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sovtest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.speedy.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.spokn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.spreed.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.srce.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ssl7.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.stochastix.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.streamnow.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.stunprotocol.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.symform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.symplicity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.sysadminman.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.t-online.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.tagan.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.tatneft.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.teachercreated.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.technosens.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.tel.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.telbo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.telefacil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.telnyx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.telviva.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.thinkrosystem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.threema.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.tis-dialog.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.tng.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ttmath.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.tula.nu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.twt.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.u-blox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.uabrides.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ucallweconn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ucsb.edu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ucw.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.ukh.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.uls.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.unseen.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.usfamily.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.valorant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vavadating.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.veoh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.verbo.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vidyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vipgroup.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.virtual-call.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.viva.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vivox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vo.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vodafone.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voicetrading.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voip.aebc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voip.blackberry.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voip.eutelia.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voiparound.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipblast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipbuster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipbusterpro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipcheap.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipcheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipfibre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipgain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipgate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipinfocenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipplanet.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voippro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipraider.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipstunt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voiptia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipwise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voipzoom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vomessen.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vopium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voxgratia.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voxox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voys.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voztele.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.voztovoice.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.vyke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.webcalldirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.whoi.edu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.wifirst.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.wwdl.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.xs4all.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.xten.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.xtratelecom.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.yesdates.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.yesss.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.zadarma.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.zadv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.zentauron.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.zepter.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun.zoiper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun01.sipphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun1.faktortel.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun1.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun1.voiceeclipse.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun2.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun3.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stun4.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
-/ip dns static add name="stunserver.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun"
+:do { /ip dns static add name="metered.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="iphone-stun.strato-iphone.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="numb.viagenie.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="relay.webwormhole.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="s1.taraba.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="s1.voipstation.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="s2.taraba.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="s2.voipstation.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="staticauth.openrelay.metered.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.12connect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.12voip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.1cbit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.1und1.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.2talk.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.2talk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.3clogic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.3cx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.3deluxe.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.3wayint.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.a-mm.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.aa.net.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.acrobits.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.acronis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.actionvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.advfn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.aeta-audio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.aeta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.allflac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.alltel.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.alpirsbacher.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.altar.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.annatel.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.antisip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.arbuz.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.atagverwarming.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.avigora.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.avigora.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.awa-shima.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.awt.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.axialys.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.b2b2c.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.bahnhof.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.baltmannsweiler.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.barracuda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.bcs2005.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.bethesda.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.bitburger.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.bluesip.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.bmwgs.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.botonakis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.bridesbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.budgetphone.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.budgetsip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.business-isp.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.cablenet-as.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.callromania.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.callwithus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.cbsys.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.cellmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.chathelp.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.cheapvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ciktel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.cloopen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.colouredlines.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.comfi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.commpeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.comtube.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.comtube.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.cope.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.counterpath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.counterpath.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.cryptonit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.darioflaccovio.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.datamanagement.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.dcalling.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.decanet.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.demos.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.develz.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.diallog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.dingaling.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.doublerobotics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.drogon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.duocom.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.dus.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.e-fon.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.easybell.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.easycall.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.easyvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.efficace-factory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.einsundeins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.einsundeins.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ekiga.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.engineeredarts.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.eol.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.epygi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.etoilediese.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.eyeball.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.f.haeder.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.faktortel.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.files.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.finsterwalder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.fitauto.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.flashdance.cx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.fmo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.framasoft.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.freecall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.freeswitch.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.freevoipdeal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.frozenmountain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.fuzemeeting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.fwdnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.galeriemagnet.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.geesthacht.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.genymotion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.gmx.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.gmx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.godatenow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.gradwell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.graftlab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.grazertrinkwasseringefahr.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.halonet.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.healthtap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.heeds.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.hellonanu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.hoiio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.hosteurope.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.hot-chilli.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ideasip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.imesh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.imp.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.infra.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.internetcalls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.intervoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ipcomms.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ipfire.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ippi.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ipshka.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.iptel.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.irian.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.it1.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ivao.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.jappix.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.jumblo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.justvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.kanet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.kanojo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.kaseya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.kiwilink.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.kundenserver.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.lebendigefluesse.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.linea7.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.linphone.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.linuxtrent.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.liveo.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.lleida.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.lovense.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.lowratevoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.lugosoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.lundimatin.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.m-online.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.magnet.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.manle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.meetwife.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.mgn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.mit.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.mitake.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.miwifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.mixvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.modulus.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.moonlight-stream.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.mozcom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.myspeciality.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.myvoiptraffic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.mywatson.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.nanocosmos.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.nas.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ncic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.neotel.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.netappel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.netappel.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.netgsm.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.nextcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.nfon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.noblogs.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.noc.ams-ix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.node4.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.nonoh.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.nottingham.ac.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.nova.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.nventure.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.on.net.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.oncloud7.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ooma.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ooonet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.oriontelekom.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.outland-net.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ozekiphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.patlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.peethultra.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.personal-voip.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.petcube.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.phone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.phoneserve.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.pjsip.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.poetamatusel.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.poivy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.powerpbx.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.powervoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ppdi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.prizee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.pure-ip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.qvod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.rackco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.radiojar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.rapidnet.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.rb-net.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.refint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.remote-learner.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ringostat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.rixtelecom.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.rockenstein.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.rolmail.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.romaaeterna.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.romancecompass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.root-1.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.rounds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ru-brides.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.rynga.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.schlund.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.schulinformatik.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.services.mozilla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sigmavoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.signalwire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sip.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sipdiscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.siplogin.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sipnet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sipnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sipnet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.siportal.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sippeer.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sipthor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.siptraffic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.siptrunk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.skydrone.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.skylink.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sma.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.smartvoip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.smsdiscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.snafu.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.softjoys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.solcon.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.solnet.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sonetel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sonetel.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sovtest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.speedy.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.spokn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.spreed.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.srce.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ssl7.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.stochastix.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.streamnow.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.stunprotocol.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.symform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.symplicity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.sysadminman.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.t-online.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.tagan.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.tatneft.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.teachercreated.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.technosens.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.tel.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.telbo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.telefacil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.telnyx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.telviva.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.thinkrosystem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.threema.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.tis-dialog.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.tng.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ttmath.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.tula.nu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.twt.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.u-blox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.uabrides.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ucallweconn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ucsb.edu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ucw.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.ukh.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.uls.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.unseen.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.usfamily.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.valorant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vavadating.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.veoh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.verbo.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vidyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vipgroup.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.virtual-call.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.viva.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vivox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vo.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vodafone.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voicetrading.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voip.aebc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voip.blackberry.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voip.eutelia.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voiparound.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipblast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipbuster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipbusterpro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipcheap.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipcheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipfibre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipgain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipgate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipinfocenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipplanet.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voippro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipraider.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipstunt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voiptia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipwise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voipzoom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vomessen.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vopium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voxgratia.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voxox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voys.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voztele.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.voztovoice.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.vyke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.webcalldirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.whoi.edu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.wifirst.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.wwdl.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.xs4all.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.xten.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.xtratelecom.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.yesdates.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.yesss.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.zadarma.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.zadv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.zentauron.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.zepter.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun.zoiper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun01.sipphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun1.faktortel.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun1.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun1.voiceeclipse.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun2.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun3.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stun4.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}
+:do { /ip dns static add name="stunserver.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-stun" } on-error={}

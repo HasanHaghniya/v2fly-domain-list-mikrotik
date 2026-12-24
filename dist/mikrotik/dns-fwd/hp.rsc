@@ -1,161 +1,161 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:hp"]
-/ip dns static add name="123-hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="123hplaserjet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="8008206616.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="as-hp.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="baterias-hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="campushp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="colorprotechnology.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="compaq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="david-laserscanner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="demoprint.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="digitalpack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="eprintsw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="gaming-notebooks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="getprintersupports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp-imagine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp-infolab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp-invent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp-invent.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp-mns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp-printing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp-webplatform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp-ww.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp.company" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp3dmetals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp3dprinter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hp3dsamplepromo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpallinoneprinter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpapplicationscenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpbestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpbluecarpet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpbluecarpet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpbuiltforlearning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpbundle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcampus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcatridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpccp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpceo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcmw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcodewarsbcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcomputers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcomputerservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpconnected.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpconnected.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpconnected.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpconnected.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpconnectedstage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcontinuum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcpi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcustomersupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpcustomersupport.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpdaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpdesignjetl25500.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpdesktopcomputer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpdownloadstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpdreamcolor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpdriver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpdrivers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpdrivers.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpeclipse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpengage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpeprint.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpeprintcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpeurope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpeventcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpfaqs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpfeedback.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpgift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpgpas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpgraphicspartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpiie.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpinc.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpinc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpindigopress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpinkjet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpinstantink.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpinstantink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpkeyboard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hplaptop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hplaptopbattery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hplargeformatremote.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hplatexknowledgecenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hplfmedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hplip.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hplipopensource.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpmarketplace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpmemorychips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpmicrcartridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpmobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpofficejetprinter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hponlinehelp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hponlineprinting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hppage5000.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hppavillionlaptop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpphotoscanners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpprinterdrivers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpprinterinstalls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpprintersupplies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsalescentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpserver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpshooping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpshoping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpshopping.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsignage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsmart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsmarts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsmartstage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsmartupdate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpspeaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsprocket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpstore-china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpstore-emea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpstore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpstorethailand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpsuresupply.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hptechventures.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpto.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hptouch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hptouchpointmanager.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hptrainingcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpuae.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpuniversity.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpusertraining.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpveer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpvirtualthin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpwallart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpwellnesscentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpwsn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="i-123-hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="inkchoice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="instantink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="leavinghpinc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="life-global.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="myhpsupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="printeron.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="printersetupsupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="printspots.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="printspots.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="serviceshp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="thecompaqstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="touchsmartpc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="touchsmartpc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="touchsmartpc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="workstations.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="www8-hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="xn--6eup7j.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="xn--6eup7j.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp"
-/ip dns static add name="hpstore.corpmerchandise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:hp"
+:do { /ip dns static add name="123-hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="123hplaserjet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="8008206616.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="as-hp.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="baterias-hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="campushp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="colorprotechnology.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="compaq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="david-laserscanner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="demoprint.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="digitalpack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="eprintsw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="gaming-notebooks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="getprintersupports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp-imagine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp-infolab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp-invent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp-invent.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp-mns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp-printing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp-webplatform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp-ww.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp.company" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp3dmetals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp3dprinter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hp3dsamplepromo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpallinoneprinter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpapplicationscenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpbestbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpbluecarpet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpbluecarpet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpbuiltforlearning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpbundle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcampus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcatridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpccp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpceo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcmw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcodewarsbcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcomputers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcomputerservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpconnected.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpconnected.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpconnected.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpconnected.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpconnectedstage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcontinuum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcpi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcustomersupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpcustomersupport.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpdaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpdesignjetl25500.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpdesktopcomputer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpdownloadstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpdreamcolor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpdriver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpdrivers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpdrivers.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpeclipse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpengage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpeprint.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpeprintcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpeurope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpeventcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpfaqs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpfeedback.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpgift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpgpas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpgraphicspartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpiie.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpinc.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpinc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpindigopress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpinkjet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpinstantink.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpinstantink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpkeyboard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hplaptop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hplaptopbattery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hplargeformatremote.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hplatexknowledgecenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hplfmedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hplip.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hplipopensource.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpmarketplace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpmemorychips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpmicrcartridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpmobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpofficejetprinter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hponlinehelp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hponlineprinting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hppage5000.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hppavillionlaptop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpphotoscanners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpprinterdrivers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpprinterinstalls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpprintersupplies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsalescentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpserver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpshooping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpshoping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpshopping.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsignage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsmart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsmarts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsmartstage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsmartupdate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpspeaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsprocket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpstore-china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpstore-emea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpstore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpstorethailand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpsuresupply.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hptechventures.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpto.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hptouch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hptouchpointmanager.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hptrainingcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpuae.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpuniversity.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpusertraining.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpveer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpvirtualthin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpwallart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpwellnesscentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpwsn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="i-123-hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="inkchoice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="instantink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="leavinghpinc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="life-global.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="myhpsupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="printeron.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="printersetupsupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="printspots.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="printspots.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="serviceshp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="thecompaqstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="touchsmartpc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="touchsmartpc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="touchsmartpc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="workstations.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="www8-hp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="xn--6eup7j.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="xn--6eup7j.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hp" } on-error={}
+:do { /ip dns static add name="hpstore.corpmerchandise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:hp" } on-error={}

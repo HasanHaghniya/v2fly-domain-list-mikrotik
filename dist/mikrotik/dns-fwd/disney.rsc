@@ -1,225 +1,225 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:disney"]
-/ip dns static add name="112263.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="20thcenturystudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="20thcenturystudios.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="20thcenturystudios.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="20thcenturystudios.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="abc-studios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="abc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="abcnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="adventuresbydisney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="babble.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="babyzone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="bamgrid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="bamtech.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="beautyandthebeastmusical.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="callhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="detpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="dilcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney-asia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney-discount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney-plus.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney-portal.my.onetrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney-studio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney-studio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyaccount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyadsales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyanimation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyarena.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyaulani.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneybaby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneycareers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneychannelonstage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneychannelroadtrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneycruisebrasil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyenconcert.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyiejobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyinflight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyinternational.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyinternationalhd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyjunior.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyjuniortreataday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneylandparis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneylatino.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.gen.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmoments.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymagicmomentsme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymeetingsandevents.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymovieinsiders.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneymusicpromotion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneynewseries.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneynow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneypeoplesurveys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyplus.bn5x.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyprivacycenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyredirects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneysrivieraresort.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneystore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneystreaming.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneysubscription.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneytermsofuse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneytickets.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyturkiye.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneytvajobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disneyworld-go.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="dmed.technology" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="dssott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="dtci.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="dtci.technology" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="edgedatg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="espn.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="espn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="espn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="espncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="espnqa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="findyourlimits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="freeform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="freehulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="fxnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="fxnetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="go-disneyworldgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="go.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hongkongdisneyland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hooloo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hoolu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hoolu.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hotstar-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hotstar-labs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hotstar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hotstarext.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hsprepack.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hu1u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huloo.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huloo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulu.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulu.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulu.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluaction.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluasks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulucall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulufree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulugans.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulugermany.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulugo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluinstantmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluitaly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulunet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulunetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulupremium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulupurchase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluqa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulurussia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluspain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulusports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulustream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="hulutv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="huluusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="joinmaidez.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="lucasfilm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marvel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marvel10thanniversary.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marveldimensionofheroes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marvelparty.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marvelpinball.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marvelsdoubleagent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marvelspotlightplays.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marvelsuperheroseptember.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="marvelsuperwar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="mickey.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="moviesanywhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="mushymush.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="myhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="natgeomaps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="nationalgeographic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="nationalgeographicpartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="ngeo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="nomadlandmovie.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="originalhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="payhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="pixar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="playmation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="registerhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="searchlightpictures.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="shanghaidisneyresort.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="shopdisney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="shops-disney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="sorcerersarena.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="spaindisney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="star-brasil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="star-latam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="starott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="starplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="starwars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="starwarsgalacticstarcruiser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="starwarskids.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="streamingdisney.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="thehulubraintrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="themarvelexperiencetour.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="thestationbymaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="thewaltdisneycompany.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="thisispolaris.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="tokyodisneyresort.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="waltdisneystudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="watchdisneyfe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="watchespn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="wwwhuluplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney"
-/ip dns static add name="disney.my.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:disney"
-/ip dns static add name="disneyplus.com.ssl.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:disney"
-/ip dns static add name="espn.hb.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:disney"
-/ip dns static add name="espndotcom.tt.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:disney"
+:do { /ip dns static add name="112263.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="20thcenturystudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="20thcenturystudios.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="20thcenturystudios.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="20thcenturystudios.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="abc-studios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="abc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="abcnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="adventuresbydisney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="babble.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="babyzone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="bamgrid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="bamtech.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="beautyandthebeastmusical.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="callhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="detpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="dilcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney-asia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney-discount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney-plus.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney-portal.my.onetrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney-studio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney-studio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyaccount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyadsales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyanimation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyarena.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyaulani.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneybaby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneycareers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneychannelonstage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneychannelroadtrip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneycruisebrasil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyenconcert.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyiejobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyinflight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyinternational.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyinternationalhd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyjunior.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyjuniortreataday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneylandparis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneylatino.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.gen.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmoments.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymagicmomentsme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymeetingsandevents.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymovieinsiders.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneymusicpromotion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneynewseries.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneynow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneypeoplesurveys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyplus.bn5x.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyprivacycenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyredirects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneysrivieraresort.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneystore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneystreaming.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneysubscription.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneytermsofuse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneytickets.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyturkiye.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneytvajobs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyworld-go.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="dmed.technology" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="dssott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="dtci.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="dtci.technology" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="edgedatg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="espn.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="espn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="espn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="espncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="espnqa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="findyourlimits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="freeform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="freehulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="fxnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="fxnetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="go-disneyworldgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="go.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hongkongdisneyland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hooloo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hoolu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hoolu.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hotstar-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hotstar-labs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hotstar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hotstarext.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hsprepack.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hu1u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huloo.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huloo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulu.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulu.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulu.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluaction.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluasks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulucall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulufree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulugans.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulugermany.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulugo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluinstantmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluitaly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulunet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulunetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulupremium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulupurchase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluqa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulurussia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluspain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulusports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulustream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="hulutv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="huluusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="joinmaidez.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="lucasfilm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marvel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marvel10thanniversary.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marveldimensionofheroes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marvelparty.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marvelpinball.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marvelsdoubleagent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marvelspotlightplays.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marvelsuperheroseptember.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="marvelsuperwar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="mickey.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="moviesanywhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="mushymush.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="myhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="natgeomaps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="nationalgeographic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="nationalgeographicpartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="ngeo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="nomadlandmovie.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="originalhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="payhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="pixar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="playmation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="registerhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="searchlightpictures.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="shanghaidisneyresort.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="shopdisney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="shops-disney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="sorcerersarena.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="spaindisney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="star-brasil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="star-latam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="starott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="starplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="starwars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="starwarsgalacticstarcruiser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="starwarskids.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="streamingdisney.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="thehulubraintrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="themarvelexperiencetour.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="thestationbymaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="thewaltdisneycompany.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="thisispolaris.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="tokyodisneyresort.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="waltdisneystudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="watchdisneyfe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="watchespn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="wwwhuluplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disney.my.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="disneyplus.com.ssl.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="espn.hb.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:disney" } on-error={}
+:do { /ip dns static add name="espndotcom.tt.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:disney" } on-error={}

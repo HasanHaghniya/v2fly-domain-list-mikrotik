@@ -1,163 +1,163 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-communication"]
-/ip dns static add name="adsgram.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="airhorn.solutions" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="airhornbot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="arewereadyyet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="bigbeans.solutions" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="botim.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="cdn-telegram.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="cinny.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="clubhouse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="clubhouseapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="comments.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="contest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="dis.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord-activities.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.gift" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.gifts" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.media" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.store" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord.tools" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordactivities.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordapp.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordmerch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordpartygames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordsays.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discordstatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="element.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fbmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluffychat.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxer.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxer.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxer.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxer.gift" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxer.media" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxer.tools" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxerapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxerstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxerstatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fluxerusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="fragment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="freenode.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="gcld-line.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="graph.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="intercom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="intercom.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="intercomassets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="intercomcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="joinclubhouse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="keybase.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="keybaseapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="lin.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line-apps-beta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line-apps-rc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line-apps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line-beta.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line-scdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="line.naver.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="linecorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="linefriends.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="linefriends.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="linegame.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="linemobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="linemyshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="lineshoppingseller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="linetv.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="m.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="mail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="matrix.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="matrix.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="messenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="modular.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="myteamspeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="nbabot.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="nhncorp.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="nicegram.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="nicegram.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="pm.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="proton.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="protonmail.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="protonmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="protonstatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="protontech.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="protonvpn.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="protonvpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="protonweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="quiz.directory" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="riot.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="s-bid.rmp.rakuten.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="signal.art" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="signal.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="signal.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="signal.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="signal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="signal.tube" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="signalusers.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slack-core.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slack-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slack-files.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slack-imgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slack-msgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slack-redir.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slackb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slackcertified.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slackdemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="slackhq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="t.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="tdesktop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="teamspeak-services.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="teamspeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="telega.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="telegra.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="telegram-cdn.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="telegram.dog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="telegram.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="telegram.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="telegram.space" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="telesco.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="temp-mail.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="tg.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="ton.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="toncenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="tx.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="ui-portal.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="uicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="uimserv.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="usercontent.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="vbcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="vbcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="vector.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="viber.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="viber.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="viber.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="wa.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="watchanimeattheoffice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp-plus.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp-plus.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp-plus.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsapp.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whatsappbrand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="whispersystems.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication"
-/ip dns static add name="discord-attachments-uploads-prd.storage.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-communication"
-/ip dns static add name="hammerandchisel.ssl.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-communication"
+:do { /ip dns static add name="adsgram.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="airhorn.solutions" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="airhornbot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="arewereadyyet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="bigbeans.solutions" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="botim.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="cdn-telegram.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="cinny.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="clubhouse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="clubhouseapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="comments.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="contest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="dis.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord-activities.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.gift" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.gifts" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.media" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.store" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord.tools" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordactivities.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordapp.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordmerch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordpartygames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordsays.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discordstatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="element.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fbmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluffychat.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxer.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxer.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxer.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxer.gift" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxer.media" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxer.tools" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxerapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxerstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxerstatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fluxerusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="fragment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="freenode.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="gcld-line.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="graph.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="intercom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="intercom.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="intercomassets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="intercomcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="joinclubhouse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="keybase.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="keybaseapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="lin.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line-apps-beta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line-apps-rc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line-apps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line-beta.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line-scdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="line.naver.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="linecorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="linefriends.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="linefriends.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="linegame.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="linemobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="linemyshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="lineshoppingseller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="linetv.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="m.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="mail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="matrix.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="matrix.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="messenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="modular.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="myteamspeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="nbabot.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="nhncorp.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="nicegram.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="nicegram.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="pm.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="proton.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="protonmail.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="protonmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="protonstatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="protontech.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="protonvpn.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="protonvpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="protonweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="quiz.directory" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="riot.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="s-bid.rmp.rakuten.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="signal.art" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="signal.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="signal.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="signal.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="signal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="signal.tube" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="signalusers.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slack-core.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slack-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slack-files.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slack-imgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slack-msgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slack-redir.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slackb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slackcertified.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slackdemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="slackhq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="t.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="tdesktop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="teamspeak-services.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="teamspeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="telega.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="telegra.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="telegram-cdn.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="telegram.dog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="telegram.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="telegram.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="telegram.space" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="telesco.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="temp-mail.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="tg.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="ton.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="toncenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="tx.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="ui-portal.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="uicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="uimserv.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="usercontent.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="vbcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="vbcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="vector.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="viber.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="viber.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="viber.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="wa.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="watchanimeattheoffice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp-plus.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp-plus.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp-plus.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsapp.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whatsappbrand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="whispersystems.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="discord-attachments-uploads-prd.storage.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="hammerandchisel.ssl.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-communication" } on-error={}

@@ -1,39 +1,39 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:kaspersky"]
-/ip dns static add name="kaspersky-labs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.dz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.ma" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
-/ip dns static add name="kaspersky.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky"
+:do { /ip dns static add name="kaspersky-labs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.dz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.ma" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}
+:do { /ip dns static add name="kaspersky.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:kaspersky" } on-error={}

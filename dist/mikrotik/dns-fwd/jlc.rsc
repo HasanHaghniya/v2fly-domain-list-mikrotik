@@ -1,46 +1,46 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:jlc"]
-/ip dns static add name="fa-part.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="forface3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-3dp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-3dp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-bbs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-cad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-cam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-cnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-dfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-drm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-ecad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-erp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-fpc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-gw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-jh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-layout.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-pcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-smt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlc3dp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlccad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlccam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlccnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlcdfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlcecad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlceda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlceda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlcerp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlcfa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlcgroup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlcops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlcsj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="jlcsmt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="lceda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="lckfb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="oshwhub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="sanweihou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="sz-jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="szjlc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="szlcsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="zs-jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
-/ip dns static add name="zxhgroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc"
+:do { /ip dns static add name="fa-part.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="forface3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-3dp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-3dp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-bbs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-cad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-cam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-cnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-dfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-drm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-ecad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-erp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-fpc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-gw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-jh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-layout.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-pcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-smt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlc3dp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlccad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlccam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlccnc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlcdfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlcecad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlceda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlceda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlcerp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlcfa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlcgroup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlcops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlcsj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="jlcsmt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="lceda.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="lckfb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="oshwhub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="sanweihou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="sz-jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="szjlc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="szlcsc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="zs-jlc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}
+:do { /ip dns static add name="zxhgroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:jlc" } on-error={}

@@ -1,55 +1,55 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:pinterest"]
-/ip dns static add name="pin.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinimg.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.co.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.engineering" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterest.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
-/ip dns static add name="pinterestmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest"
+:do { /ip dns static add name="pin.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinimg.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.co.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.engineering" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterest.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}
+:do { /ip dns static add name="pinterestmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:pinterest" } on-error={}

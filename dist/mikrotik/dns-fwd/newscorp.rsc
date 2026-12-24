@@ -1,155 +1,155 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:newscorp"]
-/ip dns static add name="1degree.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="adelaidenow.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="adhelpnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="api.news" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="barrons-advisor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="barrons-conferences.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="barrons.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="bestrecipes.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="bigcharts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="bodyandsoul.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="bookclubgirl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="bridge-studio.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="cairnspost.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="careerjournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="cnivogue.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="collegejournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="collins.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="collins.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="couriermail.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="dailytelegraph.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="delicious.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="djreprints.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="dowjones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="dowjones.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="dowjoneson.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="dreamteamfc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="driving.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="egmontbooks.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="epicreads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="escape.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="flatmates.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="fnlondon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="geelongadvertiser.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="getwsj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="goldcoastbulletin.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="hackday.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harperacademic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harperapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollins.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollins.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollins.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollins.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollinsadvantage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollinschildrensbooks.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollinschristian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="harpercollinsspeakersbureau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="hcpdts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="heraldsun.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="hometrack.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="housing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="housingcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="huanyuju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="intheknow.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="inventorship.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="ippstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="iproperty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="iproperty.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="iproperty.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="kidspot.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="librarylovefest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="makaan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="mansionglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="marketwatch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="move.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="moveaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="myfun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="mytimesplus.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="natgeokidsbooks.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="nativeincolour.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newcastlenewslocal.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="news.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="news.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="news.net.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newsadds.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newsamerica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newsapi.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newscareers.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newscdn.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newscommercial.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newsconcierge.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newscorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newscorpaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newslicensing.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newsprestigenetwork.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newsprinters.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newssyndication.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newsukadops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="newsxtend.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="nlm.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="ntnews.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="nypost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="nypost.help" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="nypostreprints.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="opinionjournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="page3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="placemyad.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="property.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="proptiger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="rea-asia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="rea-group.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="rea.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="rea.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="rea.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="rea.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="realcommercial.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="realestate.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="realestatejournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="realtor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="reastatic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="rumah123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="savvyshopper.net.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="shelfstuff.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="smartexpos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="smartline.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="spacely.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="sportswomanoftheyear.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="sportswomenoftheyear.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="squarefoot.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="startupjournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="storyful.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="sunbingo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="supercoach.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="talksport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="taste.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="the-tls.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="theaustralian.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="thechronicle.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="themercury.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="themessengeradelaide.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="thescottishsun.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="thesun.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="thesun.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="thesundaytimes.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="thetimes.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="thetimes.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="thinkofliving.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="timesmembership.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="townsvillebulletin.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="weeklytimesnow.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="whereilive.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="whimn.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wireless.radio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wirelessgroup.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wsj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wsj.jobs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wsj.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wsjbarrons.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wsjmediakit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wsjplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wsjshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
-/ip dns static add name="wsjwine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp"
+:do { /ip dns static add name="1degree.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="adelaidenow.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="adhelpnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="api.news" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="barrons-advisor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="barrons-conferences.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="barrons.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="bestrecipes.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="bigcharts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="bodyandsoul.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="bookclubgirl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="bridge-studio.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="cairnspost.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="careerjournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="cnivogue.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="collegejournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="collins.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="collins.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="couriermail.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="dailytelegraph.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="delicious.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="djreprints.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="dowjones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="dowjones.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="dowjoneson.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="dreamteamfc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="driving.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="egmontbooks.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="epicreads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="escape.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="flatmates.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="fnlondon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="geelongadvertiser.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="getwsj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="goldcoastbulletin.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="hackday.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harperacademic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harperapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollins.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollins.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollins.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollins.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollinsadvantage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollinschildrensbooks.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollinschristian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="harpercollinsspeakersbureau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="hcpdts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="heraldsun.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="hometrack.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="housing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="housingcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="huanyuju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="intheknow.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="inventorship.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="ippstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="iproperty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="iproperty.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="iproperty.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="kidspot.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="librarylovefest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="makaan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="mansionglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="marketwatch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="move.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="moveaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="myfun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="mytimesplus.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="natgeokidsbooks.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="nativeincolour.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newcastlenewslocal.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="news.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="news.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="news.net.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newsadds.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newsamerica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newsapi.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newscareers.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newscdn.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newscommercial.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newsconcierge.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newscorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newscorpaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newslicensing.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newsprestigenetwork.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newsprinters.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newssyndication.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newsukadops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="newsxtend.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="nlm.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="ntnews.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="nypost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="nypost.help" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="nypostreprints.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="opinionjournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="page3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="placemyad.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="property.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="proptiger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="rea-asia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="rea-group.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="rea.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="rea.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="rea.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="rea.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="realcommercial.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="realestate.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="realestatejournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="realtor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="reastatic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="rumah123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="savvyshopper.net.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="shelfstuff.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="smartexpos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="smartline.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="spacely.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="sportswomanoftheyear.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="sportswomenoftheyear.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="squarefoot.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="startupjournal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="storyful.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="sunbingo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="supercoach.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="talksport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="taste.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="the-tls.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="theaustralian.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="thechronicle.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="themercury.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="themessengeradelaide.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="thescottishsun.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="thesun.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="thesun.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="thesundaytimes.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="thetimes.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="thetimes.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="thinkofliving.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="timesmembership.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="townsvillebulletin.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="weeklytimesnow.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="whereilive.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="whimn.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wireless.radio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wirelessgroup.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wsj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wsj.jobs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wsj.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wsjbarrons.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wsjmediakit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wsjplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wsjshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}
+:do { /ip dns static add name="wsjwine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:newscorp" } on-error={}

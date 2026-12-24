@@ -1,238 +1,238 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:mailru-group"]
-/ip dns static add name="adsadvisor.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="algoritmika.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="aodahl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="apiok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="appsmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="apptracer.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="armgs.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="attachmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="attachmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="bargipsy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="bizmrg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="bk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="boom.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="boosty.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="cdn-vk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="cdn-vk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="cdnmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="ciciq.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="code-class.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="cups.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="cxhub.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="cybersport.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="dahl.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="dahlmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="datacloudmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="dev-my.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="dev-my.games" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="donationalerts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="dzen.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="dzeninfra.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="epicevents.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="esforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="esforce.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="gamescup.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="gb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="goicq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="hrtek.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq-download.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq-mobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq-phone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq-phone.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq2mobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icq5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqanywhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqbrasil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqbrazil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqchat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqflirting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqkids.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqmail.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqpassword.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqpeople.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqservers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqsupportteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqsystem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqsystems.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqtoday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqtutor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="icqvideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="imgsmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="inbox.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="insideok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="internet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="it-territory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="justveryok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="keyboardmen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="knightspeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="koddobra.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="lerna.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="list.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="lovina.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mailicq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="max.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mcs.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mediumquality.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="memealerts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mirabilis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mirandaicq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mlbootcamp.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mobile-icq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mobileicq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="movika.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mpgw-my.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mradx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mrgcdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mvk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="my.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="my.games" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="myadx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mycdn.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mytopf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="mytrk.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="o-uchi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odkl.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklasniki.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklasniki.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklassniki.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklassniki.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklassniki.co.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklassniki.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklassniki.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklassniki.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="odnoklassniki.tj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="ok.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="ok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="okcdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="okl.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="oktech.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="oneme.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="pixonic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="prod-my.games" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="rabbitcounter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="ruhub.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="russiandesigncup.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="rustore.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="rustore.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="rustore.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="sayeasy.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="sferum-dev.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="sferum.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="skbx.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="skillbox.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="skillbox.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="skillfactory.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="smailru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="sportmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="staticmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="summerstage.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="tamtam.chat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="tarantool.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="tarantoolplus.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="tech-mail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="telega.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="telega.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="tetrika-school.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="trace-flow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="tusco.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="uchi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="uchilk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="uma.media" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="umschool.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="userapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="userapi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="viqeo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="viqeotv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk-analytics.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk-apps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk-apps.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk-cdn.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk-portal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk-records.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk-stadium.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.company" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vk.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkcache.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkcdnservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkclips.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkcloud-static.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkcloud-static.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkcloud.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkcs.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkfest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkgo.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vklive.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkmessenger.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkontakte.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkontakte.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkpay.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkpay.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkpay.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkplay-arena.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkplay.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkplay.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vktech-static.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuser.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuseraudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuseraudio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuseraudio.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkusercdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuserlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuserlive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuserphoto.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuservideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuservideo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkuservideo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkvideo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vkworkspace.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="vmailru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn-----6kc7adj0c9esa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn----7sbaba0dc6cdn7cxcj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn----7sbabae2a0bnvtsfr4loc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn----7sbbab6bregnh7b8if5b.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn----7sbbamm1bv2bh7i.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn----8sbaroledu6bi7j.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn----8sbeoy5bze.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn----otbzjdu.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn--80aqcf7a6do.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn--80asgb.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="xn--e1aigb.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="yaklass.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="yclients.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="yclients.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="youla.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
-/ip dns static add name="youla.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group"
+:do { /ip dns static add name="adsadvisor.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="algoritmika.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="aodahl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="apiok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="appsmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="apptracer.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="armgs.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="attachmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="attachmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="bargipsy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="bizmrg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="bk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="boom.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="boosty.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="cdn-vk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="cdn-vk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="cdnmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="ciciq.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="code-class.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="cups.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="cxhub.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="cybersport.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="dahl.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="dahlmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="datacloudmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="dev-my.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="dev-my.games" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="donationalerts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="dzen.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="dzeninfra.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="epicevents.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="esforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="esforce.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="gamescup.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="gb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="goicq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="hrtek.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq-download.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq-mobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq-phone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq-phone.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq2mobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icq5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqanywhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqbrasil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqbrazil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqchat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqflirting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqkids.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqmail.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqpassword.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqpeople.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqservers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqsupportteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqsystem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqsystems.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqtoday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqtutor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="icqvideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="imgsmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="inbox.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="insideok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="internet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="it-territory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="justveryok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="keyboardmen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="knightspeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="koddobra.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="lerna.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="list.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="lovina.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mailicq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="max.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mcs.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mediumquality.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="memealerts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mirabilis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mirandaicq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mlbootcamp.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mobile-icq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mobileicq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="movika.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mpgw-my.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mradx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mrgcdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mvk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="my.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="my.games" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="myadx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mycdn.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mytopf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="mytrk.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="o-uchi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odkl.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklasniki.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklasniki.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklassniki.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklassniki.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklassniki.co.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklassniki.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklassniki.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklassniki.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="odnoklassniki.tj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="ok.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="ok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="okcdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="okl.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="oktech.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="oneme.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="pixonic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="prod-my.games" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="rabbitcounter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="ruhub.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="russiandesigncup.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="rustore.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="rustore.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="rustore.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="sayeasy.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="sferum-dev.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="sferum.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="skbx.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="skillbox.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="skillbox.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="skillfactory.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="smailru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="sportmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="staticmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="summerstage.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="tamtam.chat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="tarantool.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="tarantoolplus.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="tech-mail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="telega.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="telega.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="tetrika-school.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="trace-flow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="tusco.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="uchi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="uchilk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="uma.media" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="umschool.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="userapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="userapi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="viqeo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="viqeotv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk-analytics.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk-apps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk-apps.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk-cdn.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk-portal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk-records.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk-stadium.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.company" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.design" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vk.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkcache.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkcdnservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkclips.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkcloud-static.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkcloud-static.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkcloud.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkcs.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkfest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkgo.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vklive.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkmessenger.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkontakte.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkontakte.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkpay.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkpay.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkpay.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkplay-arena.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkplay.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkplay.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vktech-static.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuser.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuseraudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuseraudio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuseraudio.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkusercdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuserlive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuserlive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuserphoto.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuservideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuservideo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkuservideo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkvideo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vkworkspace.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="vmailru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn-----6kc7adj0c9esa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn----7sbaba0dc6cdn7cxcj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn----7sbabae2a0bnvtsfr4loc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn----7sbbab6bregnh7b8if5b.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn----7sbbamm1bv2bh7i.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn----8sbaroledu6bi7j.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn----8sbeoy5bze.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn----otbzjdu.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn--80aqcf7a6do.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn--80asgb.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="xn--e1aigb.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="yaklass.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="yclients.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="yclients.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="youla.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}
+:do { /ip dns static add name="youla.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mailru-group" } on-error={}

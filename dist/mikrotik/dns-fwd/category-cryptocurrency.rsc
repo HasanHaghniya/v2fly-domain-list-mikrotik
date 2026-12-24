@@ -1,251 +1,251 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-cryptocurrency"]
-/ip dns static add name="1inch.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="aave.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="asproex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="asproexapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="base.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bestchange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bestchange.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bestchange.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.charity" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binance.vision" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binanceapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancecnt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancefuture.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binanceru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.ink" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.kim" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="binancezh.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bingx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bisq.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bisq.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitbank.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitcoin.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitcoincore.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitfinex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitflyer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitflyer.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitget.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitlayer.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitmex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitquick.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitsquare.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bitstamp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bittrex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="blast.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="blockchain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="blockchair.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="blockchair.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="blockfrost.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bmwweb.solutions" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bnappweb.black" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bnbchain.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bnbstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bntrace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bsappapi.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bsappapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bscdnweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="btcbox.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="byabcde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="byapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="byapps.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybdc6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit-global.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybitglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bycbe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bycsi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="byd3c3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bymj.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bytick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="cex.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="chainid.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="clearpool.finance" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coinalyze.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coinbase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coindesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coingate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coingecko.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coinglass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coinmap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coinmarketcap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coinone.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coinonecore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coinonecorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="coredao.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="crypto.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="cryptocompare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="cryptoid.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="cryptomus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="curve.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="cyberx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="debank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="debot.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="delets.cash" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="delets.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="deribit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="devcon.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="dogecoin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="drpc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="dydx.exchange" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="ethereum.foundation" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="ethereum.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="etherscan.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="fantom.foundation" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="fantom.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="ffbbbdc6d3c353211fe2ba39c9f744cd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="ffe390afd658c19dcbf707e0597b846d.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="fiat24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="flare.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="fundingrates.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gate.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gate.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gateapi.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gatedata.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gateimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gateio.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gateio.services" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gemini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="gmgn.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="guardarian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="hashflow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="hbabit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="hbfile.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="htx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="huobi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="huobi.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="huobi.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="huobi.sc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="huobiasia.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="huobigroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="huobitoken.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="hyperliquid.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="infura.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="invity.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="isafepal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="kraken.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="kraken.onl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="kucoin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="kucoin.plus" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="kurs.expert" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="lighter.exchange" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="lighter.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="litecoin.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="localbitcoins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="localbitcoinschain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="maple.finance" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="megaeth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="merkl.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="metalpha.finance" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="metamask.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="mexc.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="mexc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="mexcsensors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="mytokenapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="nexo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="nexo.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="nftstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="nodereal.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="oasis.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="okex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="oklink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="okx-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="okx-dns1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="okx-dns2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="okx.ac" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="okx.cab" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="okx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="okx.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="onekey-asset.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="onekey.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="onekeycn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="onemoment.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="onfinality.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="opensea.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="osl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="paxful.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="payget.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="platov.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="pod-15-sunco-ws.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="polymarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="ramon.cash" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="ramon.money" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="redotpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="redotpay.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="ripple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="rp-static-apne1.s3.ap-northeast-1.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="rsk.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="saasexch.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="saasexch.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="saasexch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="saasexch.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="saasexch.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="safepal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="satoshilabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="solidifi.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="stealthex.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="straitsx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="taiko.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="theblock.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="thirdweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="trezor.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="truefi.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="trustwallet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="unisat.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="uniswap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="walletconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="walletconnect.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="web3modal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="wintermute.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="wisecoin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="wiseid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="wisekey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="wisekey.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="wsot2022.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="wynd.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="wyndlabs.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="xhpjc6-cdn-settings.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="xlayer.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="zapper.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="zb.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="zb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="zb.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="zb.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="zklighter.elliot.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit-exchange.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency"
-/ip dns static add name="bybit.ada.support" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency"
-/ip dns static add name="d3r7nsslvs6aaf.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency"
-/ip dns static add name="deribit.cdn.prismic.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency"
-/ip dns static add name="onekey.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency"
-/ip dns static add name="straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency"
-/ip dns static add name="zftksc.cdn-settings.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency"
-/ip dns static add name="zftksc.launches.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency"
+:do { /ip dns static add name="1inch.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="aave.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="asproex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="asproexapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="base.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bestchange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bestchange.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bestchange.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.charity" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binance.vision" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binanceapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancecnt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancefuture.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binanceru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.ink" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.kim" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="binancezh.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bingx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bisq.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bisq.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitbank.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitcoin.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitcoincore.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitfinex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitflyer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitflyer.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitget.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitlayer.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitmex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitquick.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitsquare.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bitstamp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bittrex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="blast.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="blockchain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="blockchair.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="blockchair.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="blockfrost.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bmwweb.solutions" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bnappweb.black" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bnbchain.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bnbstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bntrace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bsappapi.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bsappapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bscdnweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="btcbox.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="byabcde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="byapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="byapps.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybdc6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit-global.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybitglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bycbe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bycsi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="byd3c3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bymj.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bytick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="cex.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="chainid.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="clearpool.finance" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coinalyze.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coinbase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coindesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coingate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coingecko.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coinglass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coinmap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coinmarketcap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coinone.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coinonecore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coinonecorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="coredao.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="crypto.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="cryptocompare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="cryptoid.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="cryptomus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="curve.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="cyberx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="debank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="debot.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="delets.cash" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="delets.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="deribit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="devcon.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="dogecoin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="drpc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="dydx.exchange" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="ethereum.foundation" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="ethereum.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="etherscan.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="fantom.foundation" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="fantom.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="ffbbbdc6d3c353211fe2ba39c9f744cd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="ffe390afd658c19dcbf707e0597b846d.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="fiat24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="flare.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="fundingrates.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gate.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gate.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gateapi.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gatedata.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gateimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gateio.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gateio.services" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gemini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="gmgn.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="guardarian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="hashflow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="hbabit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="hbfile.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="htx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="huobi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="huobi.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="huobi.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="huobi.sc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="huobiasia.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="huobigroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="huobitoken.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="hyperliquid.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="infura.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="invity.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="isafepal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="kraken.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="kraken.onl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="kucoin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="kucoin.plus" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="kurs.expert" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="lighter.exchange" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="lighter.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="litecoin.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="localbitcoins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="localbitcoinschain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="maple.finance" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="megaeth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="merkl.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="metalpha.finance" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="metamask.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="mexc.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="mexc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="mexcsensors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="mytokenapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="nexo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="nexo.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="nftstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="nodereal.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="oasis.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="okex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="oklink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="okx-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="okx-dns1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="okx-dns2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="okx.ac" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="okx.cab" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="okx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="okx.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="onekey-asset.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="onekey.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="onekeycn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="onemoment.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="onfinality.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="opensea.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="osl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="paxful.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="payget.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="platov.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="pod-15-sunco-ws.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="polymarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="ramon.cash" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="ramon.money" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="redotpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="redotpay.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="ripple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="rp-static-apne1.s3.ap-northeast-1.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="rsk.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="saasexch.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="saasexch.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="saasexch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="saasexch.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="saasexch.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="safepal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="satoshilabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="solidifi.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="stealthex.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="straitsx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="taiko.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="theblock.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="thirdweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="trezor.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="truefi.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="trustwallet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="unisat.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="uniswap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="walletconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="walletconnect.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="web3modal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="wintermute.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="wisecoin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="wiseid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="wisekey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="wisekey.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="wsot2022.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="wynd.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="wyndlabs.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="xhpjc6-cdn-settings.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="xlayer.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="zapper.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="zb.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="zb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="zb.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="zb.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="zklighter.elliot.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit-exchange.github.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="bybit.ada.support" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="d3r7nsslvs6aaf.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="deribit.cdn.prismic.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="onekey.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="zftksc.cdn-settings.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="zftksc.launches.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cryptocurrency" } on-error={}

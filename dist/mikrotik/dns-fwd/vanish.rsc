@@ -1,50 +1,50 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:vanish"]
-/ip dns static add name="o2action.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="powerofresolve.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="powerofresolve.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="spraynwash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanish.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanisharabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanishbancaseulook.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanishcentroamerica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanishinfo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanishstains.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
-/ip dns static add name="vanishstains.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish"
+:do { /ip dns static add name="o2action.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="powerofresolve.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="powerofresolve.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="spraynwash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanish.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanisharabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanishbancaseulook.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanishcentroamerica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanishinfo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanishstains.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}
+:do { /ip dns static add name="vanishstains.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:vanish" } on-error={}

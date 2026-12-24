@@ -1,44 +1,44 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:salesforce"]
-/ip dns static add name="appcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="appexchange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="attic.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="beyondcore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="buddymedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="chatter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="cloudcraze.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="cotweet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="data.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="demandware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="desk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="documentforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="dreamforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="einstein.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="exacttarget.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="force.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="govforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="gravitytank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="heywire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="krux.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="marketingcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="metamind.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="pardot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="quotable.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="radian6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="relateiq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="salesforce-setup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="salesforce-sites.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="salesforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="salesforce.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="salesforceiq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="salesforceliveagent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="salesforcemarketingcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="sequence.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="sfdcstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="sforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="site.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="social.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="steelbrick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="twinprime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
-/ip dns static add name="weinvoiceit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce"
+:do { /ip dns static add name="appcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="appexchange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="attic.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="beyondcore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="buddymedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="chatter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="cloudcraze.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="cotweet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="data.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="demandware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="desk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="documentforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="dreamforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="einstein.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="exacttarget.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="force.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="govforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="gravitytank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="heywire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="krux.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="marketingcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="metamind.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="pardot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="quotable.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="radian6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="relateiq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="salesforce-setup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="salesforce-sites.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="salesforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="salesforce.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="salesforceiq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="salesforceliveagent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="salesforcemarketingcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="sequence.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="sfdcstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="sforce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="site.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="social.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="steelbrick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="twinprime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}
+:do { /ip dns static add name="weinvoiceit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:salesforce" } on-error={}

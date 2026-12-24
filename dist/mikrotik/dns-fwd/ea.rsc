@@ -1,166 +1,166 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:ea"]
-/ip dns static add name="anthemgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="anthemthegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="apexlegends.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="awayoutgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefield.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefield1943.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefield3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefield4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefield5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefieldbadcompany2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefieldheroes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefieldv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefront2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlefrontii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="battlelog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="bejeweledstars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="bejewled-stars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="bioware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="biowarestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="blackboxgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="camelot-europe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="camelotherald.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="camelotherald.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="capitalgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="chillingo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="cncrivals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="commandandconquer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="conquerwithcharacter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="crysis.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="daoc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="darkageofcamelot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="darkness-risen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dawngate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dawngatechronicles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="deadspacegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dice.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dicela.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dicela.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dragonage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dragonagekeep.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dragonagemovie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dungeonkeeper.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dungeonkeeper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="dungeonkeeper.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="ea-anz-press.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="ea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eaaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eablackbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eacashcard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eacodigos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eafootballworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eakorea.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eamirrorsedge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eamobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eamythic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eamythic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eanordic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eaplay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="easports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="easports.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="easportsactive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="easportsactiveonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="easportsfootball.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="easportsfootballclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="easportsmma.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="easportsworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="eastore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="electronicarts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="electronicarts.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="fifastreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="fifastreet3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="frostbite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="futpromos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="futunited.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="ghostgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="heroesofdragonage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="hutpromos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="industrialtoys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="lordofultima.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="maddenchampionship.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="maddenrewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="maddenseason.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="maddenseason.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="maddenseason.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="masseffect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="masseffectarchives.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="maxis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mirrorsedge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mirrorsedge.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mirrorsedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mirrorsedge2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mirrorsedge2d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mysims.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mysimsracing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mythicentertainment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mythicentertainment.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="mythicgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeed.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedboost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeeddriftkings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedeliminator.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedlightning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedoverdrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedproven.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedredline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedshowdown.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedstreetkings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedtakedown.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedtherun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedtimeattack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="needforspeedundergroundeast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="nfsworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="origin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="origin.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="plantsvszombies2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="play4free.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="playapex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="pogo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="pogobeta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="popcap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="projectapex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="pvzgw2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="pvzheroes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="seaofsolitude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="simcity-buildit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="simcity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="skate2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="spearhead.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="speedhunters.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="spore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="ssx3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="starwarsbattlefront.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="starwarsbattlefront2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="starwarsfallenorder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="starwarsjedifallenorder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="starwarstheoldrepublic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="swjedifallenorder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="swjfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="swtor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="swtor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="teamneedforspeed.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="thedreadwolfrises.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="thesims.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="thesims3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="thesims4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="thesimssocial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="tiberiumalliances.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="tiburon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="titanfall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="tnt-ea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="ultimaforever.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="ultimaonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="unravel2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="unraveltwo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="uo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="uoherald.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="visceralgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="xdsummit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="yogify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea"
-/ip dns static add name="cloudsync-prod.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ea"
-/ip dns static add name="ea.tt.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ea"
-/ip dns static add name="eaassets-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ea"
-/ip dns static add name="origin-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ea"
+:do { /ip dns static add name="anthemgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="anthemthegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="apexlegends.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="awayoutgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefield.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefield1943.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefield3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefield4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefield5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefieldbadcompany2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefieldheroes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefieldv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefront2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlefrontii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="battlelog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="bejeweledstars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="bejewled-stars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="bioware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="biowarestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="blackboxgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="camelot-europe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="camelotherald.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="camelotherald.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="capitalgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="chillingo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="cncrivals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="commandandconquer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="conquerwithcharacter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="crysis.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="daoc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="darkageofcamelot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="darkness-risen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dawngate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dawngatechronicles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="deadspacegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dice.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dicela.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dicela.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dragonage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dragonagekeep.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dragonagemovie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dungeonkeeper.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dungeonkeeper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="dungeonkeeper.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="ea-anz-press.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="ea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eaaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eablackbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eacashcard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eacodigos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eafootballworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eakorea.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eamirrorsedge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eamobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eamythic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eamythic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eanordic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eaplay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="easports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="easports.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="easportsactive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="easportsactiveonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="easportsfootball.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="easportsfootballclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="easportsmma.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="easportsworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eastore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="electronicarts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="electronicarts.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="fifastreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="fifastreet3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="frostbite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="futpromos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="futunited.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="ghostgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="heroesofdragonage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="hutpromos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="industrialtoys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="lordofultima.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="maddenchampionship.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="maddenrewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="maddenseason.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="maddenseason.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="maddenseason.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="masseffect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="masseffectarchives.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="maxis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mirrorsedge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mirrorsedge.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mirrorsedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mirrorsedge2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mirrorsedge2d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mysims.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mysimsracing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mythicentertainment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mythicentertainment.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="mythicgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeed.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedboost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeeddriftkings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedeliminator.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedlightning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedoverdrive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedproven.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedredline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedshowdown.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedstreetkings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedtakedown.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedtherun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedtimeattack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="needforspeedundergroundeast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="nfsworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="origin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="origin.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="plantsvszombies2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="play4free.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="playapex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="pogo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="pogobeta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="popcap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="projectapex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="pvzgw2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="pvzheroes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="seaofsolitude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="simcity-buildit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="simcity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="skate2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="spearhead.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="speedhunters.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="spore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="ssx3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="starwarsbattlefront.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="starwarsbattlefront2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="starwarsfallenorder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="starwarsjedifallenorder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="starwarstheoldrepublic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="swjedifallenorder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="swjfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="swtor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="swtor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="teamneedforspeed.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="thedreadwolfrises.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="thesims.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="thesims3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="thesims4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="thesimssocial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="tiberiumalliances.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="tiburon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="titanfall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="tnt-ea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="ultimaforever.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="ultimaonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="unravel2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="unraveltwo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="uo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="uoherald.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="visceralgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="xdsummit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="yogify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="cloudsync-prod.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="ea.tt.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="eaassets-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ea" } on-error={}
+:do { /ip dns static add name="origin-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ea" } on-error={}

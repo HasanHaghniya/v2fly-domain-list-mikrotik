@@ -1,40 +1,40 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-entertainment-ru"]
-/ip dns static add name="24h.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="amediateka.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="beeline.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="cdnvideo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="cdnvideohub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="delta-dubbing.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="ivi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="ivi.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="ivicdn.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="kinescopecdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="kinopoisk-ru.clstorage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="kinopoisk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="kinorium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="kp.yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="more.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="okko.sport" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="okko.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="okkoapi.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="playfamily.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="premier.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="promodj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="restream-media.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="restream.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="rtbcdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="rutube.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="rutube.sport" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="rutubelist.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="smotreshka.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="start.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="trbcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="tvigle.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="viju.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="volna.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="wink.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="wink.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru"
-/ip dns static add name="kp-config-smart-tv.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment-ru"
-/ip dns static add name="kp-configs-smart-tv.s3.eu-central-1.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment-ru"
+:do { /ip dns static add name="24h.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="amediateka.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="beeline.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="cdnvideo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="cdnvideohub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="delta-dubbing.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="ivi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="ivi.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="ivicdn.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="kinescopecdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="kinopoisk-ru.clstorage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="kinopoisk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="kinorium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="kp.yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="more.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="okko.sport" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="okko.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="okkoapi.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="playfamily.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="premier.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="promodj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="restream-media.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="restream.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="rtbcdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="rutube.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="rutube.sport" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="rutubelist.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="smotreshka.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="start.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="trbcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="tvigle.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="viju.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="volna.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="wink.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="wink.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="kp-config-smart-tv.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment-ru" } on-error={}
+:do { /ip dns static add name="kp-configs-smart-tv.s3.eu-central-1.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment-ru" } on-error={}

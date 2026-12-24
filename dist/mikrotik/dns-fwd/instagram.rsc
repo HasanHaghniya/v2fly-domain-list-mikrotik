@@ -1,75 +1,75 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:instagram"]
-/ip dns static add name="achat-followers-instagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="acheter-followers-instagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="acheterdesfollowersinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="acheterfollowersinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="bookstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="carstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="cdninstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="chickstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="ig.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="igcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="igsonar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="igtv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="imstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="imtagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instaadder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instachecker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instafallow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instafollower.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagainer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagmania.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagram-brand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagram-engineering.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagram-help.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagram-press.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagram-press.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramci.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramdi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramhashtags.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramhilecim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramhilesi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramizlenme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramkusu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramlogin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagrampartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramphoto.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramsepeti.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramtakipcisatinal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramtakiphilesi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramtips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagramtr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagran.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagranm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagrem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagtram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instagy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instamgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instangram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instanttelegram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instaplayer.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instastyle.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="instgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="intagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="intagrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="intgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="kingstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="lnstagram-help.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="oninstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="online-instagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="onlineinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="theinstagramhack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="web-instagram.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
-/ip dns static add name="wwwinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram"
+:do { /ip dns static add name="achat-followers-instagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="acheter-followers-instagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="acheterdesfollowersinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="acheterfollowersinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="bookstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="carstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="cdninstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="chickstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="ig.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="igcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="igsonar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="igtv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="imstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="imtagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instaadder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instachecker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instafallow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instafollower.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagainer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagmania.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagram-brand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagram-engineering.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagram-help.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagram-press.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagram-press.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramci.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramdi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramhashtags.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramhilecim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramhilesi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramizlenme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramkusu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramlogin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagrampartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramphoto.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramsepeti.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramtakipcisatinal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramtakiphilesi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramtips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagramtr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagran.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagranm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagrem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagtram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instagy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instamgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instangram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instanttelegram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instaplayer.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instastyle.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="instgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="intagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="intagrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="intgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="kingstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="lnstagram-help.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="oninstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="online-instagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="onlineinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="theinstagramhack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="web-instagram.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}
+:do { /ip dns static add name="wwwinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:instagram" } on-error={}

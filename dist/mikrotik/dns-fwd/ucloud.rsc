@@ -1,57 +1,57 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:ucloud"]
-/ip dns static add name="apimkt.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="cdndo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="clk1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="clk1.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ecloud-gdu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="fshark.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="globalrdp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="globalssh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="iprdp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ipssh.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="me1.ltd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="slk1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="u-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucgslb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucgslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucgslb.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucgslb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucgslb.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloud-edm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloud.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloud365.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudadmin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudgda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudnaming.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudnaming.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudnaming.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudnaming.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudoss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudstack.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudstack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudstack.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudstor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucloudufile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucnaming.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucnaming.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucnaming.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ucnaming.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="uewaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ufileos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ugslb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ugslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ugslb.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ugslb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ugslb.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="ugslb2.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="uhasadmin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="unaming.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="unaming.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="unaming.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="urtc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="uslk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
-/ip dns static add name="uucl.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud"
+:do { /ip dns static add name="apimkt.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="cdndo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="clk1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="clk1.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ecloud-gdu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="fshark.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="globalrdp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="globalssh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="iprdp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ipssh.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="me1.ltd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="slk1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="u-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucgslb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucgslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucgslb.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucgslb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucgslb.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloud-edm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloud.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloud365.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudadmin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudgda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudnaming.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudnaming.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudnaming.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudnaming.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudoss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudstack.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudstack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudstack.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudstor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucloudufile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucnaming.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucnaming.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucnaming.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ucnaming.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="uewaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ufileos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ugslb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ugslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ugslb.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ugslb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ugslb.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="ugslb2.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="uhasadmin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="unaming.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="unaming.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="unaming.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="urtc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="uslk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}
+:do { /ip dns static add name="uucl.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ucloud" } on-error={}

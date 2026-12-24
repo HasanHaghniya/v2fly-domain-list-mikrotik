@@ -1,48 +1,48 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:dewu"]
-/ip dns static add name="dewu-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewu-inner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewu-inner.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewu.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewu.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewuapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewuhaowu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewuhd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewuhd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewuhui.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewuhui.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewumall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewuyouhui.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dewuyouhui.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="du8.ltd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dw2.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dw4.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dwhhd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="dwhhd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="giftatdw.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="giftatdw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="giftattoday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="growthsharebounce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="growthsharequestion.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="growthsharetubular.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="pandarzli.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="pengyoudewu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="pengyoudewu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="poizon-inner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="poizon-inner.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="poizon-support.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="poizon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="poizon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="shizhuang-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="shizhuang-inc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="theduapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="theduapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="theduapp.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="thepoizon.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="wodehaodewu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="womendedw.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
-/ip dns static add name="womendedw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu"
+:do { /ip dns static add name="dewu-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewu-inner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewu-inner.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewu.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewu.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewuapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewuhaowu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewuhd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewuhd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewuhui.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewuhui.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewumall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewuyouhui.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dewuyouhui.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="du8.ltd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dw2.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dw4.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dwhhd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="dwhhd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="giftatdw.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="giftatdw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="giftattoday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="growthsharebounce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="growthsharequestion.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="growthsharetubular.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="pandarzli.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="pengyoudewu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="pengyoudewu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="poizon-inner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="poizon-inner.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="poizon-support.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="poizon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="poizon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="shizhuang-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="shizhuang-inc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="theduapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="theduapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="theduapp.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="thepoizon.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="wodehaodewu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="womendedw.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}
+:do { /ip dns static add name="womendedw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:dewu" } on-error={}

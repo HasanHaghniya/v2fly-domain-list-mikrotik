@@ -1,126 +1,126 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:yandex"]
-/ip dns static add name="adfox.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="admetrica.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="ads.yandex" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="berizaryad.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="beru.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="bookmate.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="cabconnect.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="clck.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="clstorage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="delivery-club.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="driveawaytaxi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="edadeal.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="elama.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="foodfox.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="gogettaxi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="goup.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="hayya.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="kinopoisk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="market.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="meteum.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="my-manager-account.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="naydex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="realtyverif.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="rostaxi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="rutaxi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="shedevrum.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="shedevrum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="shedevrum.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="sourcecraft.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="static-storage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="support-uber.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="taxiaid.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="taxiguru.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="taxitax.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="thequestion.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="turbopages.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="vezet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="webvisor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="webvisor.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="xn--d1acpjx3f.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="ya.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="ya.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yadi.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yads.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex-ad.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex-bank.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex-metrica.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex-team.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex-team.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.com.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.jobs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.kg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.market" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.sx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.taxi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.tj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.tm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.travel" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandex.uz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexadexchange.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexcloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexcom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexdataschool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexdataschool.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexlyceum.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexmetrica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yandexwebcache.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango-ads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango-b2b.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango-team.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango-tech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.africa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.ao" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.taxi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yango.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yangofellowship.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yastat.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yastatic-net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yastatic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yb-payment.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yccdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="ydb.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="yndx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex"
-/ip dns static add name="kp-config-smart-tv.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:yandex"
-/ip dns static add name="kp-configs-smart-tv.s3.eu-central-1.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:yandex"
-/ip dns static add name="report.ap.yandex-net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:yandex"
+:do { /ip dns static add name="adfox.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="admetrica.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="ads.yandex" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="berizaryad.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="beru.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="bookmate.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="cabconnect.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="clck.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="clstorage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="delivery-club.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="driveawaytaxi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="edadeal.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="elama.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="foodfox.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="gogettaxi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="goup.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="hayya.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="kinopoisk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="market.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="meteum.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="my-manager-account.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="naydex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="realtyverif.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="rostaxi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="rutaxi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="shedevrum.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="shedevrum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="shedevrum.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="sourcecraft.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="static-storage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="support-uber.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="taxiaid.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="taxiguru.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="taxitax.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="thequestion.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="turbopages.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="vezet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="webvisor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="webvisor.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="xn--d1acpjx3f.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="ya.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="ya.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yadi.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yads.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex-ad.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex-bank.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex-metrica.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex-team.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex-team.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.com.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.jobs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.kg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.market" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.sx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.taxi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.tj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.tm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.travel" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandex.uz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexadexchange.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexcloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexcom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexdataschool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexdataschool.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexlyceum.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexmetrica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yandexwebcache.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango-ads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango-b2b.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango-team.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango-tech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.africa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.ao" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.taxi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yango.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yangofellowship.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yastat.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yastatic-net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yastatic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yb-payment.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yccdn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="ydb.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="yndx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="kp-config-smart-tv.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="kp-configs-smart-tv.s3.eu-central-1.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:yandex" } on-error={}
+:do { /ip dns static add name="report.ap.yandex-net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:yandex" } on-error={}

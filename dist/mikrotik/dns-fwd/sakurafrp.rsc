@@ -1,61 +1,61 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:sakurafrp"]
-/ip dns static add name="13a.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-act.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-air.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-all.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-any.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-arm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-bag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-bar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-bid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-box.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-boy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-bus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-dad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-dog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-egg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-end.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-era.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-fan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-fee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-fog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-fox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-fun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-gap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-gas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-gym.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-hat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-hen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-hip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-hub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-ice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-jar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-key.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-kit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-lab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-leg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-mad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-mix.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-mom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-net.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-now.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-nut.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-off.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-oil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-one.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-own.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-pen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-put.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-rib.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-rug.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-run.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-say.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-sea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-shy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-six.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-ski.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-sun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="frp-tag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
-/ip dns static add name="natfrp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp"
+:do { /ip dns static add name="13a.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-act.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-air.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-all.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-any.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-arm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-bag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-bar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-bid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-box.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-boy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-bus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-dad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-dog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-egg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-end.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-era.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-fan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-fee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-fog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-fox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-fun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-gap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-gas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-gym.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-hat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-hen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-hip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-hub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-ice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-jar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-key.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-kit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-lab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-leg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-mad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-mix.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-mom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-net.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-now.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-nut.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-off.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-oil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-one.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-own.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-pen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-put.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-rib.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-rug.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-run.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-say.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-sea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-shy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-six.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-ski.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-sun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="frp-tag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}
+:do { /ip dns static add name="natfrp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sakurafrp" } on-error={}

@@ -1,52 +1,52 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-httpdns-cn"]
-/ip dns static add name="apidns.kwd.inkuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="dns.iqiyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="dns.jd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="dns.qiyipic.iqiyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="dns.weibo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="dns.weixin.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="dns.weixin.qq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="doh.iqiyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="doh.ptqy.gitv.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="dotserver.douyucdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="hdns.ksyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns-api.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns-browser.platform.dbankcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns-sc.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns-sdk.n.netease.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.alicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.baidu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.baidubce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.bcelive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.bilivideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.browser.miui.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.c.cdnhwc2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.cctv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.danuoyi.tbcache.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.gslb.yy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.huaweicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.kg.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.kwd.inkuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.meituan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.music.163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.n.netease.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.n.shifen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.ocloud.heytapmobi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.ocloud.oppomobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.platform.dbankcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.platform.dbankcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.push.heytapmobi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.push.oppomobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.volcengineapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.yunxindns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.zhihu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns.zybang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdns1.cc.cdnhwc5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdnsmultiapivip.meituan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpdnsvip.meituan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="httpsdns.baidu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="lofter.httpdns.c.163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
-/ip dns static add name="music.httpdns.c.163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn"
+:do { /ip dns static add name="apidns.kwd.inkuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="dns.iqiyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="dns.jd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="dns.qiyipic.iqiyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="dns.weibo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="dns.weixin.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="dns.weixin.qq.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="doh.iqiyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="doh.ptqy.gitv.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="dotserver.douyucdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="hdns.ksyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns-api.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns-browser.platform.dbankcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns-sc.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns-sdk.n.netease.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.alicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.baidu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.baidubce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.bcelive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.bilivideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.browser.miui.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.c.cdnhwc2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.cctv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.danuoyi.tbcache.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.gslb.yy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.huaweicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.kg.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.kwd.inkuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.meituan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.music.163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.n.netease.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.n.shifen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.ocloud.heytapmobi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.ocloud.oppomobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.platform.dbankcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.platform.dbankcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.push.heytapmobi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.push.oppomobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.volcengineapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.yunxindns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.zhihu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns.zybang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdns1.cc.cdnhwc5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdnsmultiapivip.meituan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpdnsvip.meituan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="httpsdns.baidu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="lofter.httpdns.c.163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}
+:do { /ip dns static add name="music.httpdns.c.163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-httpdns-cn" } on-error={}

@@ -1,40 +1,40 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:apple-dev"]
-/ip dns static add name="apple-cloudkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="apple-mapkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="appleswift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="calendarserver.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="carekit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="cups.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="developer.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="developerservices2.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="devimages-cdn.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="devstreaming-cdn.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="foundationdb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="macosforge.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="macruby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="macruby.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="macruby.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="playgrounds-cdn.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="researchandcare.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="researchkit.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="researchkit.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="researchkit.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="researchkit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="researchkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="researchkit.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="servicetalk.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="swift.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="swiftui.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="swiftui.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="timestamp.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="webkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="webkitgtk.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="webobjects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="wpewebkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev"
-/ip dns static add name="appleworldwidedeveloper.hb-api.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev"
-/ip dns static add name="appleworldwidedeveloper.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev"
-/ip dns static add name="notary-submissions-prod.s3-accelerate.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev"
-/ip dns static add name="notary-submissions-prod.s3.us-west-2.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev"
-/ip dns static add name="p-events-delivery.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev"
+:do { /ip dns static add name="apple-cloudkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="apple-mapkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="appleswift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="calendarserver.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="carekit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="cups.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="developer.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="developerservices2.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="devimages-cdn.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="devstreaming-cdn.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="foundationdb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="macosforge.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="macruby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="macruby.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="macruby.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="playgrounds-cdn.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="researchandcare.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="researchkit.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="researchkit.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="researchkit.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="researchkit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="researchkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="researchkit.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="servicetalk.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="swift.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="swiftui.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="swiftui.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="timestamp.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="webkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="webkitgtk.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="webobjects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="wpewebkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="appleworldwidedeveloper.hb-api.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="appleworldwidedeveloper.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="notary-submissions-prod.s3-accelerate.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="notary-submissions-prod.s3.us-west-2.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev" } on-error={}
+:do { /ip dns static add name="p-events-delivery.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple-dev" } on-error={}

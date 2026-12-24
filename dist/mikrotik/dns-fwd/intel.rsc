@@ -1,290 +1,290 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:intel"]
-/ip dns static add name="01.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="acpica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="altera.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="altera.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="alteraforum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="barefootnetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="buyaltera.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="celeron.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="celeron.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="centrino.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="centrino.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="chips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="cilk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="cilk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="clearlinux.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="cloudinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="clusterconnection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="comm-verse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="coreduo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="coreextreme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="crosswalk-project.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="crosswalk-project.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="dml-lang.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="doceapower.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="easic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="enpirion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="exascale-tech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="exploreintel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="gordonmoore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="granulate.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="hackharassment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="hyperscan.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="insidefilms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="insight.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel-research.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel-university-collaboration.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ac" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.af" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ag" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.bi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.cg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.cu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.dz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ga" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.gl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.gm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.gs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ht" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.je" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.lc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ly" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ma" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.mg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.mn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.mp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.mu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.mw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.nu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.pn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.sy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.tf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.tj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.tl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.tm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.tn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.uz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.vg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.vu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.wf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intel.yt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelamericasstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelapacstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelatom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelcapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelcapital.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelcloudbuilders.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelcloudfinder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelemeastore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="inteleventexpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelforchange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelfreepress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelgo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelinsight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="inteliotmarketplace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intellearningseries.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intellinuxgraphics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intellinuxgraphics.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intellinuxwireless.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelnervana.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelplay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelquark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelrealsense.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelrealsense.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelrealsense.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelreimbursement.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelrxt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelsalestraining.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelsecurity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelserveredge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelsoftwarenetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="inteltechnologyprovider.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="intelvmwarecybersecurity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="itnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="latencytop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="lookinside.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="makebettercode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="makesenseofdata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="meccontroller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="movidius.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="movidius.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="movidius.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="nervanasys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="nevex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="nextgenerationcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="niosii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="niosii.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="omekinteractive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="omnitek.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="oneapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="oneapi.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="openamt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="opencas.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="opendroneid.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="openvino.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="openvinotoolkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="optanedifference.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="ospray.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="ospray.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="passwordday.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="pc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="pentium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="pentium.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="pintool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="pmem.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="pmem.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="poweredbyintel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="projectcircuitbreaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="reconinstruments.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="reconjet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="renderingtoolkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="researchintel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="saffrontech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="sensorynetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="sigopt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="silicon-mobility.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="siliconmobility.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="siport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="smart-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="smart-edge.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="smart-edge.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="smart-edge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="smart-edge.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="smart-edge.systems" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="smartedge.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="snap-telemetry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="storageclassmemory.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="storageclassmemory.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="theintelstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="threadingbuildingblocks.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="thunderbolttechnology.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="trustedanalytics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="trustedanalytics.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="universalscalablefirmware.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="vokevr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="vpro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="vpro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="xeon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="xn--ztsq84g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
-/ip dns static add name="xscale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel"
+:do { /ip dns static add name="01.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="acpica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="altera.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="altera.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="alteraforum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="barefootnetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="buyaltera.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="celeron.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="celeron.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="centrino.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="centrino.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="chips.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="cilk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="cilk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="clearlinux.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="cloudinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="clusterconnection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="comm-verse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="coreduo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="coreextreme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="crosswalk-project.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="crosswalk-project.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="dml-lang.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="doceapower.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="easic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="enpirion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="exascale-tech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="exploreintel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="gordonmoore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="granulate.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="hackharassment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="hyperscan.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="insidefilms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="insight.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel-research.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel-university-collaboration.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ac" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.af" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ag" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.bi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.cg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.cu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.dz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ga" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.gl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.gm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.gs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ht" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.je" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.lc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ly" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ma" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.mg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.mn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.mp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.mu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.mw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.nu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.pn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.sy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.tf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.tj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.tl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.tm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.tn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.uz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.vg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.vu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.wf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intel.yt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelamericasstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelapacstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelatom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelcapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelcapital.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelcloudbuilders.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelcloudfinder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelemeastore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="inteleventexpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelforchange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelfreepress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelgo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelinsight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="inteliotmarketplace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intellearningseries.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intellinuxgraphics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intellinuxgraphics.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intellinuxwireless.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelnervana.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelplay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelquark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelrealsense.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelrealsense.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelrealsense.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelreimbursement.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelrxt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelsalestraining.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelsecurity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelserveredge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelsoftwarenetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="inteltechnologyprovider.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="intelvmwarecybersecurity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="itnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="latencytop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="lookinside.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="makebettercode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="makesenseofdata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="meccontroller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="movidius.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="movidius.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="movidius.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="nervanasys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="nevex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="nextgenerationcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="niosii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="niosii.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="omekinteractive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="omnitek.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="oneapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="oneapi.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="openamt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="opencas.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="opendroneid.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="openvino.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="openvinotoolkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="optanedifference.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="ospray.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="ospray.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="passwordday.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="pc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="pentium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="pentium.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="pintool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="pmem.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="pmem.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="poweredbyintel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="projectcircuitbreaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="reconinstruments.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="reconjet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="renderingtoolkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="researchintel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="saffrontech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="sensorynetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="sigopt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="silicon-mobility.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="siliconmobility.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="siport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="smart-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="smart-edge.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="smart-edge.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="smart-edge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="smart-edge.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="smart-edge.systems" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="smartedge.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="snap-telemetry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="storageclassmemory.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="storageclassmemory.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="theintelstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="threadingbuildingblocks.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="thunderbolttechnology.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="trustedanalytics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="trustedanalytics.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="universalscalablefirmware.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="vokevr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="vpro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="vpro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="xeon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="xn--ztsq84g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}
+:do { /ip dns static add name="xscale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:intel" } on-error={}

@@ -1,329 +1,329 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-games-cn"]
-/ip dns static add name="123u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="17173.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="17173cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="17roco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="1y.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="1ycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3304399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3304399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="37.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="37.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="37wan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="37wanimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839apk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839app.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839app.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839img.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839pay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839pic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839vc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="3839video.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399api.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399biule.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399dmw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399er.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399hdhh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399hhh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399mail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399pk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399sj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399sj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399swf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399wanju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399youpai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399youxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="4399yyy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="5054399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="5054399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="5wyxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="66rpg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="71acg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="71acg.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="7k7k.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="7road.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="9game.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="9xgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="abdf002.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="aki-game.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="aki-game.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="aki-game2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="aki-game2.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="aligames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="anticheatexpert.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="appeeres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="arcaea.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="arknights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="arknights.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="astral-vector.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="battlecare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="bcfmglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="benghuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="bh3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="bhsr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="bilibiligame.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="bilibiligame.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="bilibiligame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="biligame.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="biligame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="biligame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="brawlstars.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="buke999.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="bx1k.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="cbjq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="cdncl.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="cgyouxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="changyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="chunithm.wahlap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="codm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="cowlevel.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="cy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="dobest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="duoyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="duoyigroup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="duoyiwangluo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="edu4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="feihuo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ffbuddy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="forevernine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="funnycore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="fxt365.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gameabc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gamebonfire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gameitop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gameloop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gamemei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gcloudcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gcloudcstest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gcloudcstestonly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gclouddolphin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gcloudsdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gcloudsvcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="goto-game.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="goto-game.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="goto-game.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="goto-game.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gotolink.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gouhuo.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gryphline.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gryphline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gryphline.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gryphline.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="gtgres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="guoping123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="haohaowan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="happyelements.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="happyhlddz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="haydaypop.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hdyxgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="heavenlywind.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hero.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="heroesports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="herogame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hg-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hgto.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hkgcloudcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="huanle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hycdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hypergryph.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hypergryph.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hypergryph.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="hypergryph.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="i3839.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ihappystudio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ihappystudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ihykb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="img4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="jiaoyimao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="jiaoyimao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="juequling.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="juwan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ku25.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="kurobbs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="kurogame-service.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="kurogame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="kurogame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="kurogame.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="kurogames-ads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="kurogames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="kurogames.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="labycore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="langrenclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="laohu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ledu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="levelinfinite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="leyuansu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="lezi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="lingxigames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="longtugame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="lovengame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ludosuperstar.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ludoworld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mahjongai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mahjongcup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mahjongcup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mahjongcup.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mail4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="maimai.wahlap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="maindown4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="me4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="metalrevolution.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mhystatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mhyurl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="midasbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mihayo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mihayou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mihoyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mihoyocg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mihoyogift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mihoyomall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="miyoushe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="morefreegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mszdld.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mszdld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mszdld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="my4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="mysiteres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="nagcloudcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="nalrer.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="nextstudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="nextworkshop.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="nikke-en.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="nikkigames.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="nikkigames.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="nzsiteres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="octavedge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="papegames.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="papegames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="phira.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="playcool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="proximabeta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="pubghelper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="pubgno1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="pubgtool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="qq163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="qq163.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="qqgameapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="realcybertron.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="rmwxgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="roblox.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="roblox.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="robloxdev.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="roco.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ruyi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="sanguosha.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="sanguosha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="sccreator.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="sccreators.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="scescdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="scid.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="scsentry.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="sdo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="seasungames.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="seasungames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="seasunwbl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="shengqugames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="shyxhy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="skland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="skland.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="skport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="skydweller.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="sl916.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="supercellcommunity.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="supercellsupport.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="syxlgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tanwan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tapapks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tapimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tapimg.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="taptap.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="taptap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="taptap.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="taptapdada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tcfmglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tencent-gcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tencentgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tencentstart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="testplus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="texasholdemcup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="texasholdemcup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="texasholdemcup.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tgk-wcaime.wahlap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tgpro.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tgprocs.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="themisweeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tiancity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tiancitycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="timibase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tuer123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="tuyoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="twyx.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="twyxh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="videoxiaoyouxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="vrzwk.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="vrzwk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="vrzwk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="vrzwk.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wahlap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wanmei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wanwan4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wcbygame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="we4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="webgame163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wegame.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wegameplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="werepository.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="winegame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wmsj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wmupd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wo1wan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="wutheringwaves.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xdcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xhlsgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xindong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xinwuji.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xishanju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xn--owtw8cc49ajfl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xoyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="xoyocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ycgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yeyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yeyoucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ygduoyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yingxiong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yjwujian.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yokagames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yokaverse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="youba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yuanshen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yxdmgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yxhapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yxhhdl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yxhimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yximg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yxwsgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yysls.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="yzyxgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="zcjbgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="zhuoyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="zhuoyuegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="zjshulong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="zt-g.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="ztgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="zx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn"
-/ip dns static add name="end-api.shallow.ink" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-games-cn"
-/ip dns static add name="end.shallow.ink" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-games-cn"
+:do { /ip dns static add name="123u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="17173.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="17173cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="17roco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="1y.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="1ycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3304399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3304399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="37.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="37.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="37wan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="37wanimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839apk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839app.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839app.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839img.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839pay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839pic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839vc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="3839video.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399api.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399biule.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399dmw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399er.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399hdhh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399hhh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399mail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399pk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399sj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399sj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399swf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399wanju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399youpai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399youxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="4399yyy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="5054399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="5054399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="5wyxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="66rpg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="71acg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="71acg.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="7k7k.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="7road.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="9game.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="9xgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="abdf002.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="aki-game.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="aki-game.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="aki-game2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="aki-game2.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="aligames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="anticheatexpert.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="appeeres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="arcaea.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="arknights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="arknights.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="astral-vector.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="battlecare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="bcfmglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="benghuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="bh3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="bhsr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="bilibiligame.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="bilibiligame.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="bilibiligame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="biligame.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="biligame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="biligame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="brawlstars.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="buke999.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="bx1k.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="cbjq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="cdncl.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="cgyouxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="changyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="chunithm.wahlap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="codm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="cowlevel.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="cy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="dobest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="duoyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="duoyigroup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="duoyiwangluo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="edu4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="feihuo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ffbuddy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="forevernine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="funnycore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="fxt365.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gameabc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gamebonfire.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gameitop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gameloop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gamemei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gcloudcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gcloudcstest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gcloudcstestonly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gclouddolphin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gcloudsdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gcloudsvcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="goto-game.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="goto-game.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="goto-game.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="goto-game.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gotolink.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gouhuo.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gryphline.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gryphline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gryphline.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gryphline.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="gtgres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="guoping123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="haohaowan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="happyelements.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="happyhlddz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="haydaypop.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hdyxgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="heavenlywind.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hero.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="heroesports.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="herogame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hg-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hgto.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hkgcloudcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="huanle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hycdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hypergryph.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hypergryph.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hypergryph.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hypergryph.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="i3839.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ihappystudio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ihappystudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ihykb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="img4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="jiaoyimao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="jiaoyimao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="juequling.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="juwan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ku25.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="kurobbs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="kurogame-service.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="kurogame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="kurogame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="kurogame.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="kurogames-ads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="kurogames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="kurogames.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="labycore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="langrenclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="laohu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ledu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="levelinfinite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="leyuansu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="lezi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="lingxigames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="longtugame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="lovengame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ludosuperstar.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ludoworld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mahjongai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mahjongcup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mahjongcup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mahjongcup.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mail4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="maimai.wahlap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="maindown4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="me4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="metalrevolution.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mhystatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mhyurl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="midasbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mihayo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mihayou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mihoyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mihoyocg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mihoyogift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mihoyomall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="miyoushe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="morefreegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mszdld.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mszdld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mszdld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="my4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="mysiteres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="nagcloudcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="nalrer.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="nextstudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="nextworkshop.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="nikke-en.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="nikkigames.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="nikkigames.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="nzsiteres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="octavedge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="papegames.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="papegames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="phira.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="playcool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="proximabeta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="pubghelper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="pubgno1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="pubgtool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="qq163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="qq163.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="qqgameapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="realcybertron.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="rmwxgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="roblox.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="roblox.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="robloxdev.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="roco.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ruyi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="sanguosha.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="sanguosha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="sccreator.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="sccreators.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="scescdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="scid.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="scsentry.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="sdo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="seasungames.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="seasungames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="seasunwbl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="shengqugames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="shyxhy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="skland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="skland.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="skport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="skydweller.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="sl916.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="supercellcommunity.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="supercellsupport.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="syxlgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tanwan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tapapks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tapimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tapimg.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="taptap.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="taptap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="taptap.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="taptapdada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tcfmglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tencent-gcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tencentgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tencentstart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="testplus.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="texasholdemcup.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="texasholdemcup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="texasholdemcup.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tgk-wcaime.wahlap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tgpro.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tgprocs.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="themisweeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tiancity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tiancitycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="timibase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tuer123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="tuyoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="twyx.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="twyxh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="videoxiaoyouxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="vrzwk.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="vrzwk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="vrzwk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="vrzwk.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wahlap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wanmei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wanwan4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wcbygame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="we4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="webgame163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wegame.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wegameplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="werepository.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="winegame.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wmsj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wmupd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wo1wan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="wutheringwaves.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xdcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xhlsgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xindong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xinwuji.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xishanju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xn--owtw8cc49ajfl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xoyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="xoyocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ycgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yeyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yeyoucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ygduoyi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yingxiong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yjwujian.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yokagames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yokaverse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="youba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yuanshen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yxdmgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yxhapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yxhhdl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yxhimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yximg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yxwsgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yysls.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="yzyxgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="zcjbgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="zhuoyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="zhuoyuegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="zjshulong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="zt-g.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="ztgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="zx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="end-api.shallow.ink" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="end.shallow.ink" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-games-cn" } on-error={}

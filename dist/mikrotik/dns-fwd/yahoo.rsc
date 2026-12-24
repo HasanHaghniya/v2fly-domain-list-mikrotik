@@ -1,176 +1,176 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:yahoo"]
-/ip dns static add name="aolcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="flic.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="flickr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="flickr.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="maktoob.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="myguide.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="ouryahoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="staticflickr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="techcrunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo-news.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.as" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.bi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.bt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.cat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.cd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.cg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.ao" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.bw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.ck" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.mz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.tz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.uz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.vi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.af" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.ag" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.bd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.fj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.gi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.kw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.ly" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.na" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.nf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.tj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.vc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.dj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.dm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.gl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.gm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.gp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.je" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.mw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.nu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.pn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ps" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.sm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.sn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.sr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.tg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.tk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.tl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.tm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.tn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.vg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoo.ws" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahooapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoodns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoofinance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoohealth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahooinc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoomusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoosandbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yahoosportsbook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yho.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yimg.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="ymail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="yusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo"
-/ip dns static add name="cdn.js7k.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:yahoo"
+:do { /ip dns static add name="aolcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="flic.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="flickr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="flickr.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="maktoob.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="myguide.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="ouryahoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="staticflickr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="techcrunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo-news.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.as" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.bi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.bt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.cat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.cd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.cg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.ao" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.bw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.ck" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.mz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.tz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.uz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.vi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.af" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.ag" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.bd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.fj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.gi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.kw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.ly" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.na" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.nf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.tj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.vc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.dj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.dm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.gg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.gl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.gm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.gp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.je" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.mw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.nu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.pn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ps" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.rw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.sm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.sn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.sr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.tg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.tk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.tl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.tm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.tn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.vg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoo.ws" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahooapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoodns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoofinance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoohealth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahooinc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoomusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoosandbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yahoosportsbook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yho.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yimg.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="ymail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="yusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:yahoo" } on-error={}
+:do { /ip dns static add name="cdn.js7k.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:yahoo" } on-error={}

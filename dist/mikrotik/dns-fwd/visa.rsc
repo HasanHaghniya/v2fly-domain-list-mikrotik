@@ -1,163 +1,163 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:visa"]
-/ip dns static add name="connaissancesfinancierespratiques.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="dnsvisa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="eubluecardvisa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="financialsoccer.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="financialsoccer.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="finlitsummit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="lightbridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="mhshosting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="miamifintechfestival.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="myvisaluxuryhotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="practicalbusinessskills.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="practicalmoneyskills.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="practicalmoneyskills.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="practicalmoneyskills.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="practicalmoneyskills.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="soccerfinancier.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="torcidadeouro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="vaultify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="vaultify.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="vaultify.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa-atm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa-news.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.ao" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ag" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.dm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.kh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.kn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.lc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.vc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.vi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.gp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.ky" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.mn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.mq" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.sx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visa.tc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visabank.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visabg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visabusinessinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visacarddesignlab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visacards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visacheckout.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visacheckout.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaconciergelac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visadigital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visadigitalconcierge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visadpsonline.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaeurope.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaeurope.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaeurope.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaeurope.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaeverywhereshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visafintechfasttrack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visafulfillment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visagiftcard.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaglobalfinance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaicsdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visainfinite.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visainfinite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visainfiniteluxuryhotels.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaitalia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visakorea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaluxuryhotelcollection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaluxuryhotelcollection.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaluxuryhotelcollection.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaluxuryhotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaluxuryhotels.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visamiddleeast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visanet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visapay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visapcsdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaplatinum.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaplatinum.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visaplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visasavingsedge.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visasignature.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visasignaturehotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visasoutheasteurope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
-/ip dns static add name="visb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa"
+:do { /ip dns static add name="connaissancesfinancierespratiques.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="dnsvisa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="eubluecardvisa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="financialsoccer.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="financialsoccer.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="finlitsummit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="lightbridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="mhshosting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="miamifintechfestival.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="myvisaluxuryhotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="practicalbusinessskills.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="practicalmoneyskills.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="practicalmoneyskills.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="practicalmoneyskills.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="practicalmoneyskills.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="soccerfinancier.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="torcidadeouro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="vaultify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="vaultify.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="vaultify.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa-atm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa-news.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.ao" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ag" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.dm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.kh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.kn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.lc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.vc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.vi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.gp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.ky" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.mn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.mq" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.sx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visa.tc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visabank.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visabg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visabusinessinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visacarddesignlab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visacards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visacheckout.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visacheckout.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaconciergelac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visadigital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visadigitalconcierge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visadpsonline.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaeurope.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaeurope.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaeurope.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaeurope.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaeverywhereshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visafintechfasttrack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visafulfillment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visagiftcard.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaglobalfinance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaicsdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visainfinite.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visainfinite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visainfiniteluxuryhotels.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaitalia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visakorea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaluxuryhotelcollection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaluxuryhotelcollection.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaluxuryhotelcollection.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaluxuryhotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaluxuryhotels.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visamiddleeast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visanet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visapay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visapcsdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaplatinum.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaplatinum.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visaplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visasavingsedge.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visasignature.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visasignaturehotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visasoutheasteurope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}
+:do { /ip dns static add name="visb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:visa" } on-error={}

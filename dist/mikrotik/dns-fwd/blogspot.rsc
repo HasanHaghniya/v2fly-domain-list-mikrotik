@@ -1,79 +1,79 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:blogspot"]
-/ip dns static add name="blogblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogger.googleusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.al" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.bj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.cf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.co.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.cv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.sn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.td" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.ug" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
-/ip dns static add name="blogspot.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot"
+:do { /ip dns static add name="blogblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogger.googleusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.al" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.bj" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.cf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.co.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.cv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.mk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.sn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.td" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.ug" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}
+:do { /ip dns static add name="blogspot.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blogspot" } on-error={}

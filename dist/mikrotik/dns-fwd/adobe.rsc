@@ -1,131 +1,131 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:adobe"]
-/ip dns static add name="10xfotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="2o7.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="acrobat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adbecrsl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobe-aemassets-value.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobe-audience-finder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobe-video-partner-finder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobe.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobe.ly" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeaemcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeaemcloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeawards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobecc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobecce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeccstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobecontent.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobecreativityawards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobedc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobedc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobedemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobedtm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeexchange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeexperienceawards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobegov.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobehiddentreasures.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobejanus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobelanding.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobelogin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeoobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeplatinumclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeprojectm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobesc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobesign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobesigncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobespark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobestats.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobestock.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobetag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobetarget.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobetcstrialdvd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobetechcomm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobetechcommcallback.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobetechcommdemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobexdplatform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="assetsadobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="authorxml.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="behance.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="bluefootcms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="businesscatalyst.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="ccnsite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="ccpsx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="compresspdf.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="cotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="creativecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="creativesdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="demdex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="developria.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="dollarfotoclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="dollarphotoclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="dollarphotosclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="douwriteright.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="echocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="echosign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="edgefonts.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="enablementadobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="ffotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fiotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="foftolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fonolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fotiolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fotoiia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fotolia-noticias.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fotolia.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fotolia.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fotolja.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="fptolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="ftcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="gfotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="gostorego.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="imagineecommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="macromedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="mageconf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="mageconf.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="magento.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="magento.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="magentocommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="magentoliveconference.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="magentomobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="marketing-cloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="marketing-nirvana.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="marketo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="marketo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="marketo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="marketo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="marketodesigner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="marketolive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="mktdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="mkto-c0100.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="mktorest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="mktroute.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="mobilemarketo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="motolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="omniture.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="pdf.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="photolia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="photoshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="placesdocs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="revenue-performance-management.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="s2stagehance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="scene7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="sign.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="sundanceignite2016.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="tenbyfotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="toutapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="tubemogul.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="typekit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="typekit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="votolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="worldsecureemail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="worldsecuresystems.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe"
-/ip dns static add name="adobeereg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:adobe"
-/ip dns static add name="crl.versign.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:adobe"
-/ip dns static add name="ood.opsource.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:adobe"
+:do { /ip dns static add name="10xfotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="2o7.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="acrobat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adbecrsl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobe-aemassets-value.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobe-audience-finder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobe-video-partner-finder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobe.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobe.ly" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeaemcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeaemcloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeawards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobecc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobecce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeccstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobecontent.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobecreativityawards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobedc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobedc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobedemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobedtm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeexchange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeexperienceawards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobegov.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobehiddentreasures.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobejanus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobelanding.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobelogin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeoobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeplatinumclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeprojectm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobesc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobesign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobesigncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobespark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobestats.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobestock.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobetag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobetarget.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobetcstrialdvd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobetechcomm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobetechcommcallback.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobetechcommdemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobexdplatform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="assetsadobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="authorxml.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="behance.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="bluefootcms.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="businesscatalyst.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="ccnsite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="ccpsx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="compresspdf.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="cotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="creativecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="creativesdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="demdex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="developria.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="dollarfotoclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="dollarphotoclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="dollarphotosclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="douwriteright.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="echocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="echosign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="edgefonts.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="enablementadobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="ffotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fiotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="foftolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fonolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fotiolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fotoiia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fotolia-noticias.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fotolia.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fotolia.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fotolja.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="fptolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="ftcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="gfotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="gostorego.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="imagineecommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="macromedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="mageconf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="mageconf.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="magento.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="magento.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="magentocommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="magentoliveconference.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="magentomobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="marketing-cloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="marketing-nirvana.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="marketo.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="marketo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="marketo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="marketo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="marketodesigner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="marketolive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="mktdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="mkto-c0100.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="mktorest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="mktroute.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="mobilemarketo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="motolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="omniture.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="pdf.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="photolia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="photoshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="placesdocs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="revenue-performance-management.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="s2stagehance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="scene7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="sign.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="sundanceignite2016.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="tenbyfotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="toutapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="tubemogul.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="typekit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="typekit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="votolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="worldsecureemail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="worldsecuresystems.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="adobeereg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="crl.versign.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:adobe" } on-error={}
+:do { /ip dns static add name="ood.opsource.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:adobe" } on-error={}

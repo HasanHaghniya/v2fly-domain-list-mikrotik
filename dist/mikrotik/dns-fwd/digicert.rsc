@@ -1,77 +1,77 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:digicert"]
-/ip dns static add name="adobe-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="certipath-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="certipath-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="csc3-2004-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="csc3-2004-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="csc3-2009-2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="csc3-2009-2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="csc3-2009-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="csc3-2009-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="csc3-2010-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="csc3-2010-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="cybertrust.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="cybertrust.ne.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="dcocsp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="digicert-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="digicert-validation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="digicert.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="digicert.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="digicert.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="digicert.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="digitalcertvalidation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="eca-client-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="eca-client-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evintl-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evintl-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evintl-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evintl-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evsecure-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evsecure-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evsecure-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evsecure-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="evsecure-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="freessl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="geotrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="omniroot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="onsitecrl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="orgc3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="pki-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="pki.symantec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="public-trust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="quovadisglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="rapidssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="ssp-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="ssp-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="ssp-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svr-wimax-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrintl-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrintl-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrintl-g3-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrintl-g3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrintl-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrintl-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-g2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-g2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-g3-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-g3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-oracle-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-oracle-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-oracle-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrsecure-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrtrial-g2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="svrtrial-g2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="symauth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="symcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="symcd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="thawte.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="thawte.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="thawte.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
-/ip dns static add name="ws.symantec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert"
+:do { /ip dns static add name="adobe-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="certipath-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="certipath-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="csc3-2004-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="csc3-2004-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="csc3-2009-2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="csc3-2009-2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="csc3-2009-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="csc3-2009-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="csc3-2010-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="csc3-2010-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="cybertrust.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="cybertrust.ne.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="dcocsp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="digicert-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="digicert-validation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="digicert.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="digicert.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="digicert.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="digicert.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="digitalcertvalidation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="eca-client-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="eca-client-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evintl-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evintl-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evintl-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evintl-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evsecure-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evsecure-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evsecure-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evsecure-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="evsecure-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="freessl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="geotrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="omniroot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="onsitecrl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="orgc3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="pki-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="pki.symantec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="public-trust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="quovadisglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="rapidssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="ssp-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="ssp-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="ssp-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svr-wimax-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrintl-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrintl-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrintl-g3-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrintl-g3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrintl-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrintl-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-g2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-g2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-g3-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-g3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-oracle-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-oracle-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-oracle-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrsecure-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrtrial-g2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="svrtrial-g2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="symauth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="symcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="symcd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="thawte.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="thawte.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="thawte.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}
+:do { /ip dns static add name="ws.symantec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:digicert" } on-error={}

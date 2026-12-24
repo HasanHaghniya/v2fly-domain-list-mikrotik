@@ -1,127 +1,127 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:private"]
-/ip dns static add name="1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="10.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="100.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="100.51.198.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="101.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="102.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="103.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="104.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="105.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="106.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="107.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="108.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="109.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="110.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="111.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="112.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="113.0.203.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="113.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="114.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="115.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="116.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="117.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="118.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="119.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="120.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="121.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="122.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="123.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="124.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="125.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="126.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="127.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="127.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="16.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="168.192.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="17.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="18.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="19.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="2.0.192.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="20.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="21.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="22.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="23.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="24.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="25.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="254.169.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="255.255.255.255.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="26.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="27.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="28.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="29.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="30.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="31.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="64.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="65.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="66.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="67.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="68.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="69.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="70.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="71.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="72.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="73.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="74.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="75.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="76.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="77.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="78.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="79.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="8.b.d.0.1.0.0.2.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="8.e.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="80.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="81.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="82.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="83.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="84.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="85.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="86.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="87.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="88.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="89.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="9.e.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="90.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="91.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="92.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="93.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="94.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="95.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="96.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="97.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="98.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="99.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="a.e.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="b.e.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="d.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="hiwifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="home.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="kis.v2.scr.kaspersky-labs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="leike.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="localhost.ptlogin2.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="localhost.sec.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="my.router" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="peiluyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="phicomm.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="plex.direct" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="router.ctc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="tendawifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="tplinkwifi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="ts.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="zte.home" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private"
-/ip dns static add name="asusrouter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="instant.arubanetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="local.adguard.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="localhost.weixin.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="localhost.work.weixin.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="miwifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="oasisauth.h3c.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="router.asus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="routerlogin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="setmeup.arubanetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="tplogin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="www.asusrouter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="www.miwifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
-/ip dns static add name="www.routerlogin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private"
+:do { /ip dns static add name="1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="10.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="100.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="100.51.198.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="101.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="102.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="103.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="104.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="105.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="106.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="107.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="108.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="109.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="110.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="111.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="112.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="113.0.203.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="113.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="114.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="115.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="116.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="117.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="118.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="119.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="120.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="121.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="122.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="123.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="124.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="125.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="126.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="127.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="127.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="16.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="168.192.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="17.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="18.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="19.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="2.0.192.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="20.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="21.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="22.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="23.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="24.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="25.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="254.169.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="255.255.255.255.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="26.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="27.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="28.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="29.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="30.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="31.172.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="64.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="65.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="66.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="67.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="68.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="69.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="70.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="71.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="72.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="73.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="74.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="75.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="76.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="77.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="78.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="79.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="8.b.d.0.1.0.0.2.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="8.e.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="80.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="81.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="82.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="83.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="84.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="85.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="86.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="87.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="88.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="89.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="9.e.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="90.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="91.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="92.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="93.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="94.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="95.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="96.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="97.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="98.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="99.100.in-addr.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="a.e.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="b.e.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="d.f.ip6.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="hiwifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="home.arpa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="kis.v2.scr.kaspersky-labs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="leike.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="localhost.ptlogin2.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="localhost.sec.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="my.router" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="peiluyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="phicomm.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="plex.direct" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="router.ctc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="tendawifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="tplinkwifi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="ts.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="zte.home" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="asusrouter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="instant.arubanetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="local.adguard.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="localhost.weixin.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="localhost.work.weixin.qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="miwifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="oasisauth.h3c.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="router.asus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="routerlogin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="setmeup.arubanetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="tplogin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="www.asusrouter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="www.miwifi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}
+:do { /ip dns static add name="www.routerlogin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:private" } on-error={}

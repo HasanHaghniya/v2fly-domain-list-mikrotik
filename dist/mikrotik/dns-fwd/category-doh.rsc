@@ -1,130 +1,130 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-doh"]
-/ip dns static add name="cloudflare-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-doh"
-/ip dns static add name="nextdns.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-doh"
-/ip dns static add name="opendns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-doh"
-/ip dns static add name="5u35p8m9i7.cloudflare-gateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="ada.openbld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="adblock.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="all.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="antivirus.bebasid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="au-syd.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="base.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="basic.rethinkdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="ca-yyz.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="child-noads.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="child.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="common.dot.dns.yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dandelionsprout.asuscomm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="de-ber.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="de-dus.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="de-fra.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns-doh.dnsforfamily.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.adguard-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.adguard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.alidns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.arapurayil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.astracat.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.bebasid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.caliph.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.cfiec.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.cloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.comss.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.de.futuredns.eu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.decloudus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.digitale-gesellschaft.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.dnswarden.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.geohide.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.jupitrdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.mafioznik.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.malw.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.marbledfennec.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.oszx.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.pumplex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.quad9.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.rabbitdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.seia.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.shaw.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.surfsharkdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.switch.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.twnic.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns.us.futuredns.eu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns10.quad9.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dns11.quad9.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dnsforge.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="dnsguard.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh-pure.onedns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.18bit.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.360.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.applied-privacy.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.cleanbrowsing.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.dns.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.dns.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.ffmuc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.la.ahadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.libredns.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.nl.ahadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.onedns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.qis.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.tiar.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.tiarap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="doh.xfinity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="ee-tll.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="extended.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="family.adguard-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="family.canadianshield.cira.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="family.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="family.dot.dns.yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="family.rabbitdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="frd4wvnobp.cloudflare-gateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="freedns.controld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="futuredns.eu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="hk-hkg.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="ibksturm.synology.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="in-blr.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="internetsehat.bebasid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="jp-kix.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="jp-nrt.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="jp.tiar.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="jp.tiarap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="kaitain.restena.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="kids.ns.nwps.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="kr-sel.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="nl-ams.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="noads.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="odvr.nic.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="one.one.one.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="ordns.he.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="private.canadianshield.cira.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="protected.canadianshield.cira.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="protective.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="public.dns.iij.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="public.ns.nwps.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="resolver-eu.lelux.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="resolver.dnsprivacy.org.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="ric.openbld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="router.comss.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="ru-mow.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="rx.techomespace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="safe.dot.dns.yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="secondary.dns.seia.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="security.rabbitdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="sg-sin.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="sm2.doh.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="uk-lon.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="unfiltered.adguard-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="unfiltered.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="us-chi.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="us-nyc.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="us-sjc.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="v.recipes" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="wikimedia-dns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="xbox-dns.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
-/ip dns static add name="zero.dns0.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh"
+:do { /ip dns static add name="cloudflare-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="nextdns.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="opendns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="5u35p8m9i7.cloudflare-gateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="ada.openbld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="adblock.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="all.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="antivirus.bebasid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="au-syd.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="base.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="basic.rethinkdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="ca-yyz.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="child-noads.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="child.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="common.dot.dns.yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dandelionsprout.asuscomm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="de-ber.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="de-dus.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="de-fra.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns-doh.dnsforfamily.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.adguard-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.adguard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.alidns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.arapurayil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.astracat.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.bebasid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.caliph.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.cfiec.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.cloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.comss.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.de.futuredns.eu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.decloudus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.digitale-gesellschaft.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.dnswarden.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.geohide.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.jupitrdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.mafioznik.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.malw.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.marbledfennec.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.oszx.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.pumplex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.quad9.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.rabbitdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.seia.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.shaw.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.surfsharkdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.switch.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.twnic.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns.us.futuredns.eu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns10.quad9.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dns11.quad9.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dnsforge.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="dnsguard.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh-pure.onedns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.18bit.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.360.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.applied-privacy.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.cleanbrowsing.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.dns.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.dns.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.ffmuc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.la.ahadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.libredns.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.nl.ahadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.onedns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.qis.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.tiar.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.tiarap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="doh.xfinity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="ee-tll.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="extended.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="family.adguard-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="family.canadianshield.cira.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="family.dns.mullvad.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="family.dot.dns.yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="family.rabbitdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="frd4wvnobp.cloudflare-gateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="freedns.controld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="futuredns.eu.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="hk-hkg.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="ibksturm.synology.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="in-blr.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="internetsehat.bebasid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="jp-kix.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="jp-nrt.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="jp.tiar.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="jp.tiarap.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="kaitain.restena.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="kids.ns.nwps.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="kr-sel.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="nl-ams.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="noads.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="odvr.nic.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="one.one.one.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="ordns.he.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="private.canadianshield.cira.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="protected.canadianshield.cira.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="protective.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="public.dns.iij.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="public.ns.nwps.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="resolver-eu.lelux.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="resolver.dnsprivacy.org.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="ric.openbld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="router.comss.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="ru-mow.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="rx.techomespace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="safe.dot.dns.yandex.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="secondary.dns.seia.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="security.rabbitdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="sg-sin.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="sm2.doh.pub" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="uk-lon.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="unfiltered.adguard-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="unfiltered.joindns4.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="us-chi.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="us-nyc.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="us-sjc.doh.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="v.recipes" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="wikimedia-dns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="xbox-dns.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}
+:do { /ip dns static add name="zero.dns0.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-doh" } on-error={}

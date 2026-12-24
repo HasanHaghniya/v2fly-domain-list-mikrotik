@@ -1,200 +1,200 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-cdn-!cn"]
-/ip dns static add name="accdn.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="ak1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="aka-ai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="aka-ai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akacrypto.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akadeem.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akadns6.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akadns88.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akadns99.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akaeai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akafms.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akagtm.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akahost.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akaint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akam.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamah.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-access.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-access.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-platform-internal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-platform-staging.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-platform.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-regression.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-staging.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-sucks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-thailand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-thailand.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai-trials.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaiedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaientrypoint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaietpcnctest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaietpcompromisedcnctest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaietpcompromisedmalwaretest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaietpmalwaretest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaietpphishingtest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaihd-staging.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaihd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaimagicmath.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamainewzealand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaiphillipines.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaiphillipines.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaisingapore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaistream.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaitech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaitech.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaitechnologies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaitechnologies.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaized-staging.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamaizercentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamci.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akami.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akami.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akamqi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akastream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akastream.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akatns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akcdn.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="akstat.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="aptdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="argotunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="b-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="browser.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="bunny.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="bunnycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cdn77.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cdn77.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cdnjs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cf-china.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cf-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cf-ns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cf-ns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cf-ns.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cf-ns.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cfargotunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cfdata.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cfl.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cftest5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cftest6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cftest7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cftest8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare-ech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare-esni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare-gateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare-quic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare-terms-of-service-abuse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare.pay" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflare.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareanycast.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarebolt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarebrowser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarechallenge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarechina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareclient.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarecn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarecp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareglobal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareinsights-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarepartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareperf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareportal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarepreview.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareprod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareregistrar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareresolve.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflaressl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarestaging.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarestatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarestorage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarestoragegw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarestream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflaresupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflaretest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflarewarp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="cloudflareworkers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="delvenetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="edgekey.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="edgekey88.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="edgesuite.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="encryptedsni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="esm.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="esm.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="every1dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastly-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastly-insights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastly-terrarium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastly.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastlydns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastlylabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="fastlylb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="foundationdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="foundationdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="foundationdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="gcdn.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="gcore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="gcore.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="iamakamai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="iamakamai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="imagedelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="imgix.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="imgix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="isbgpsafeyet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="janrain.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="janrainservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="jsdelivr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="jsdelivr.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="limelight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="lldns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="llnw-trials.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="llnw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="llnw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="llnwd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="llnwi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="one.one.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="pacloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="pagecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="pagecdn.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="pages.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="quantil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="r2.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="skycdn.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="soasta-dswb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="srtcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="stackpath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="stackpath.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="tl88.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="trycloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="videodelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="vrcdn.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="vrcdn.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="vrcdn.video" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="warp.plus" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
-/ip dns static add name="workers.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn"
+:do { /ip dns static add name="accdn.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="ak1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="aka-ai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="aka-ai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akacrypto.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akadeem.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akadns6.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akadns88.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akadns99.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akaeai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akafms.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akagtm.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akahost.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akaint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akam.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamah.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-access.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-access.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-platform-internal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-platform-staging.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-platform.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-regression.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-staging.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-sucks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-thailand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-thailand.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai-trials.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaiedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaientrypoint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaietpcnctest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaietpcompromisedcnctest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaietpcompromisedmalwaretest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaietpmalwaretest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaietpphishingtest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaihd-staging.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaihd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaimagicmath.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamainewzealand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaiphillipines.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaiphillipines.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaisingapore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaistream.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaitech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaitech.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaitechnologies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaitechnologies.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaized-staging.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamaizercentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamci.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akami.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akami.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akamqi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akastream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akastream.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akatns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akcdn.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="akstat.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="aptdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="argotunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="b-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="browser.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="bunny.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="bunnycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cdn77.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cdn77.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cdnjs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cf-china.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cf-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cf-ns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cf-ns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cf-ns.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cf-ns.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cfargotunnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cfdata.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cfl.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cftest5.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cftest6.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cftest7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cftest8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare-ech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare-esni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare-gateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare-ipfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare-quic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare-terms-of-service-abuse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare.pay" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflare.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareanycast.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarebolt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarebrowser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarechallenge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarechina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareclient.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarecn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarecp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareglobal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareinsights-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarepartners.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareperf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareportal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarepreview.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareprod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareregistrar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareresolve.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflaressl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarestaging.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarestatus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarestorage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarestoragegw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarestream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflaresupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflaretest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflarewarp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="cloudflareworkers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="delvenetworks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="edgekey.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="edgekey88.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="edgesuite.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="encryptedsni.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="esm.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="esm.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="every1dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastly-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastly-insights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastly-terrarium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastly.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastlydns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastlylabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="fastlylb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="foundationdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="foundationdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="foundationdns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="gcdn.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="gcore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="gcore.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="iamakamai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="iamakamai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="imagedelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="imgix.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="imgix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="isbgpsafeyet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="janrain.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="janrainservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="jsdelivr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="jsdelivr.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="limelight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="lldns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="llnw-trials.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="llnw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="llnw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="llnwd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="llnwi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="one.one.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="pacloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="pagecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="pagecdn.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="pages.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="quantil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="r2.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="skycdn.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="soasta-dswb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="srtcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="stackpath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="stackpath.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="tl88.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="trycloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="videodelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="vrcdn.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="vrcdn.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="vrcdn.video" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="warp.plus" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}
+:do { /ip dns static add name="workers.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cdn-!cn" } on-error={}

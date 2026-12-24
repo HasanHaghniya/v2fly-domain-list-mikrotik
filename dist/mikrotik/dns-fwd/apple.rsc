@@ -1,1429 +1,1429 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:apple"]
-/ip dns static add name="100beatscheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasdepresentesdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.com.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.com.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12diasderegalosdeitunes.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="12joursdecadeauxdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="1monsterbeatsbydreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="1to1computing.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="1to1conference.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2013beatsbydrdreonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2013beatsbydrdreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2013beatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2013beatshdcybermonday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2013cheapestbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2013newbeatsworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2013pascherbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2014cheapbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2beatsdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2buybeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="2drdrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="4beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="5beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="5lml.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="a0pple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="aaagradeheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="aapl.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="aaplimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="abcheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="abeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="airport.brussels" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="airport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="airport.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="airsupportapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="airtunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="airtunes.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="airtunes.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="albeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="alchemysynth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ap0le.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="aple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="aplestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="aplleipods.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apole.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="app-store.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="app0le.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appe-store.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appl-e.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appl4e.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-appstore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-cloudkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-darwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-darwin.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-darwin.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-dns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-dns.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-enews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-expo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-expo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-hk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-ibooks.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-icloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-imac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-inc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-itunes.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-livephotoskit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-mapkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-maps.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-pay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-pay.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-pay.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-store.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-store.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-store.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-studies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-support.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-usa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple-watch.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co.mz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.af" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.edgekey.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.mg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.comscoreresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.net.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.news" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.xn--czr694b" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.xn--fiqs8s" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apple.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleaccount.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleafrica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleantilles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleappstore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleappstore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleappstore.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleaustralia.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleaustralia.net.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applebk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecarbon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecard.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecare.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecare.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecare.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecare.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecare.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecentar.co.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecentar.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecenter.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecenter.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecentre.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecentre.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleclassicipod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleclub.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer-imac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputer.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputerimac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputerinc.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecomputers.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applecoronavirus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appledarwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appledarwin.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appledns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appledns.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleenews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleexpo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleexpo.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applefilmaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applefilmmaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applefinalcutproworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applefinalcutproworld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applefinalcutproworld.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applehongkong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applehongkong.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleicloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleid-applemx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleid-applemx.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleid-iclou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleid-uk.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleid.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleid.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleid.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleimac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleinclegal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleiphone.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleiphone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleiphonecell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleipodsettlement.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleiservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applelink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemagickeyboard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemalaysia.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemasters.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemusic.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemusic.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemusic.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemusic.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemusic.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemusicconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemusicfestival.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applemx-icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applenews.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applenews.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applenews.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applenewsformat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.audio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.blog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.chat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.community" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.film" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.guide" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.host" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.space" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleone.website" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleonline.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleoriginalproductions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleos.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.co.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepay.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaycash.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaycash.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaycash.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaycash.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaymerchantsupplies.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaysupplies.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaysupplies.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaysupplies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaysupplies.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaysupplies.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaysupplies.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepaysupplies.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepencil.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepodcasts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepremiumreseller.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applepremiumresellers.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applereach.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applereach.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apples-msk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleschoolcontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applescreensavers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applescript.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleshare.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleshop.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applesiri.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.co.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.co.ug" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.bn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.sn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.net.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestore.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestoreonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applestorepro.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applesurveys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleswift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appletaiwan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appletips.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appletv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appletv.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appletv.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appletv4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appletv4.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appletvapp.apple" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewallet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewallet.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewatch.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewatch.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewatch.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewatch.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewatchedition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewatchseries3.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applewatchsport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleweb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applexpo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applezh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applfe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="applw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appmediagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appsto.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appstore.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appstore.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appstore.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appstore.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appstoreapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appule.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apyle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="apzones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="asto.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="aucheapbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="audiobeatsau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="audiobeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="audiomonsterbeatsonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="auricularemonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="auricularesbeatsbaratosshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="auricularesbeatsmarkt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ausbeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="axm-usercontent-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatbd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatbydre2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatbydreheadphonesonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatbydrekopen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatbydremonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatbydreuk2014.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatdrdres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatfactoryoutlets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatmonstersaustralia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-by-dre-australia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydrdre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydre-mall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydrecheapsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydreoutletonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydreoutletsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydreoutletsale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydreoutletssale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-bydreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-deal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-dre-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-headphones-buy-cheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-headphones.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-seller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats-soaho.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats1.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats1.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats1.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats2.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats4.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats4outlets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beats4salecheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsallsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsaudifonos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsaudiobydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsaudiobydre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsaudios.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbeatsmonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbestdeals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsblackfridaydeals.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsblackfridayretails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsboxingdayuksale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdre-headphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdre-officials5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdre-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdre-onsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdre-store.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdre-store.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdre4sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdrebiz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdrecustom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdredanmark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdremall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdreoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdresale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrdreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-beatsheadphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-chen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-club.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-headphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-headphonesshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-mall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-outlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-outletsale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-outletstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-sell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-store.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-studio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre2081.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre411.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydre4usales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreauofficial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreausale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreaustralia-sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreaustraliaonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreaustraliaonlines.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreaustraliasales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrebeatsby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreblackfriday2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreblackfridaypro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreboxingdayca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrecasquesfr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrecheap-outletstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrecheaper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrecheaponlinesales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrecolors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrecustomwireless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrecybermondaydeals2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrecybermondaydeals2013.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydredanmarks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydredealsblackfriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydredealscybermonday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrediscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrediscountonline.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydredr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreexecutivesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreformall2013-nl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreforsalesonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreforshop2013-nl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreforstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreforyououtlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrefr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrefrcasquepascher.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrefriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydregot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrehd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrehd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreheadphones-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreheadphonesolo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrehut.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreinexpensive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreireland-sales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreirelandonlines.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreirelandsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreirelandsonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydremall2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydremonsteraustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrenls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrenorge1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreofficialdanmark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreoksale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreol.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreonlie2013-nl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreonlines-ireland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreonlines-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreonlinesale-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreoordopjes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreoslo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreoutletsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreoutletscheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrerealstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydres-shop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresale-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresalemall2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresaleonlines-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresales.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresalesonline-australia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresdanmark.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreshop-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreshops.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresingapores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresingaporesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresold.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresolohdonline-canada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresonline-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrespeakers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydressale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydressolo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydresstudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrestorevip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrestudio-australia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydretoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreuk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrevipde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbydrsmonsterinusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbymusic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbysdrbre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsbysdrdres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatscasque-france.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatscheap-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatscheap-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatscheapforsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatscollection2014.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatscustomblackfriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdanmark2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrdre-headphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrdre-it.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrdre-solo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrdre2014.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrdrecuffie.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrdrekaufenschweiz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrdreneon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdre-monster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdre4cheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrecheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdredreheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdreforsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdreinau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdremonster-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdrenewcolorful4usale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdreoutletsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdresale2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdresalestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdresolo2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsdreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsearbudsheadphoness.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatselectronic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatselectronics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsep.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsep.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsep.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsfacstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsfactoroutlets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsfactorycollection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsfactoryoutles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsforcheap-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsforme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsfranceofficiel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphones-discount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphones1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphones2u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphonesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphonesdealer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphonesforcheap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphonesonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphoness.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphonestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsheadphonesusamall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatshopuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsincanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsinsingapore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsireland.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsjoy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsmonstersales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsmusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsmusic.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsneon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsnzsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsodre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsofdre-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsonblackfriday2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsoutlet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsoutletanytime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsoutletonlines.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatspascher-bydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatspascher-fr.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatspascher.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatspaschers.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatspillnewcolor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatspills.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatspromonsterjp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatspromotions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatssales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatssaleus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatssaustraliabuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatssbyaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatssbydredanmark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsshop-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsshop-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsshopstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatssingapores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatssingaporeshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsstudiohodetelefoner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsstudiosite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatstoreusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatsua.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatswholesale.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatswirelesscheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beatswirelesscuffie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="beddit.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="bestbeats4u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="bestiphonestuff.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="bestshoesale2014.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="blackfridaydrebeatsnew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="blackfridaydrebeatsshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="braeburncapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="burstly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="burstlyrewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buyaapl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buyaapl.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buyaple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buybeatsbydre-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buybeatsheadphonesbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buycheapbeatsbus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buycheapbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buycheapbeatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buycheapbeatsdreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buydrdrebeatbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buyminibeatbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="buyonlineheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="bybeatsdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="bydrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="calendarserver.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="camelphat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="camelspaceeffect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="canada-beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="carbon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="carekit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casque-fr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatsbydrdresolohd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatsdocteurdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatsdre2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatsenligne.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatsfracheter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatsmer.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatsofficiel-fr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatspascher2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquebeatssolo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquedrdrebeatssfr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquemonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquemonsterbeatsbydre2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="casquesbeatsaudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="catalina.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cdn-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cdn-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheap-beats-by-dre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheap-beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbagshoes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeats.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeats365.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeats4sale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsaustraliasale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydrdrepro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydre-au.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydre99.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydrefau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydremall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydremonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydrenz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydreonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydreoutlet-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydreoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydreoutlets2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydresale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydrestudioedition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsbydrestudioutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsdrdresolo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsdrestudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsheadphone2014.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsheadphones.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatssale4u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapbeatsshopbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapcustombeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapdrdrebeats8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapdrdrebeatsca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapdrebeats8.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheaperbeatsbydresale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapestbeatsdrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapheadphonesland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapheadphonessale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapmonsterbeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapmonsterbeatsheadsets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapmonsterbeatssale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapmonsterbeatsusa.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapmonstersbeatsonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapnewbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapsalemonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cheapwirelessbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="chomp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cooliphonecasesstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="coolmonster.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="coreml.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="courier-push-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cozydrdrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cups.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="custom-iphonecase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="custombeatsbydrebuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="custombeatsdeals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="custombeatsforcheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="custombeatsny.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="custombeatssbydreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="customdrdrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="customizedbeatbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="customizedbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="customizedbeatsdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="cybermondaybeats4sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="danmarkbeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="darwinsource.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="darwinsource.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="darwinsourcecode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dashwood360.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dctbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dealsbeatsblackfriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="designeriphonescases.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="desktopmovie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="desktopmovie.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="desktopmovie.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="desktopmovies.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="desktopmovies.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="developer-advisor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="device-manager.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="digitalhub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="discountbeatsbydre-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="discountbeatsstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="discussionsapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dkbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dl-iphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dot-mac.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dotmac.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="downloadsforipod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drbeatsukmart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdre-beats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeats-chen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeats-headphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeats-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeatsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeatsbillig.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeatsdesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeatsdiscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeatsforu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeatsretail2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeatssale7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrebeatsuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdrefnac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdreheadphonebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdreheadphonekey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdreheadphonesusstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdremonster-beats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdremonsterdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drdreprobeatssale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-australia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-france.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-monster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-monsteraustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-monsterusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-singapore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-singapore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-singaporecheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-singaporecheap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-solo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeats-studio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsaustralia-cheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsaustralia-cheap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsbydreoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatscanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsdeutschland.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsforsaleus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsheadphones-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatshome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsoldes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsoutletstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatspill.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatssite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatssolocybermondaysale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatsstudio2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebeatstudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="drebyby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dremonsterbeatsoutlets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dreprobeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dreprofy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dvdstudiopro.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dvdstudiopro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dvdstudiopro.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dvdstudiopro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dvdstudiopro.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="dvdstudiopro.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="earpod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ebookforipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ecgapp.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ecgapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="edu-research.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="emac.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="emac.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="emagic.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="esbeatsbydrebuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="euroipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="eworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="faceid99.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="faceid99.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="faceidglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="faceshift.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="facetime.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="finalcutpro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="find-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="findmybeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="findmyipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="firewire.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="firewire.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="foundationdb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="fr-beatsbydrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="francecasquebeatssolde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="frcasquesbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="fundaiphone5s.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="gamebeforethegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="geoport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="getdrebeatssale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="gobeatsye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="gobuyonlinestore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="headphones-dre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="headphones-outlet-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="headphonesbeatsaudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="headphonesbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="headphoneses.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="headphonesretailer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="hebiphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="hellokittybeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="hf-iphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="highbolt.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="highdefinitionbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="homepod.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="hopstop.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="hotbeatsonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="hotmonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="i-book.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="i-book.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibeats-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibeatsbydre.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibook.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibook.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibook.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibookpartner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ibooksauthor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ichat.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud-apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud-content.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud-content.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud-isupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud-sandbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.com.edgekey.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloud.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudads.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudbox.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudbrowser.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudhome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudmail.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudmusic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudos.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudpay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudsecure.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="icloudsetup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ids-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="idvd.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ikids.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ilecture.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ilife.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ilife.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ilife.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac-applecomputer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imac.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imacapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imacapplecomputer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imacsources.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imessage.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imovie.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imoviegallery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="imoviestage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="indiaipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="insidear.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="insidemacintosh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ioffergift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ios-icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iosinthecar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipa-iphone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipad.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipad.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipad.host" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipad.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipad3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.com.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadair.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadmini.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadmini.com.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadmini.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipadpro.buzz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-8.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-cd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-sh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-vip1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-vip2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-vip3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-vip4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-vip5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-x.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-yh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.com.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.host" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.net.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone4.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone4s.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone5casescovers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphone5s5case.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoneacessorios.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonecase5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonecases100.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonecases5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoneclaro.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonecollcase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonefc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonegermany.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonehangzhou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoneimessage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoneplus.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonerip.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonese.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoneunlockimei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphonexs.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoto.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoto.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoto.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iphoto.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.com.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipod.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodcentre.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodcleaner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipoditouch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodnano.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodnano.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodprices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodrip.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodrocks.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipods.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodshop.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodtouch.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipodtouch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ipple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ischool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="italiabeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itools.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itun.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunbes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ituneas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes-apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes-radio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.rio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunes12days.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesessentials.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesfestivals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesiradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ituneslatino.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ituneslogin.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesmatch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesparty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesradio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesradio.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesradio.rio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesradio.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesradio.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesstore.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="itunesu.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iutunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iwork.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="iwork.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="jetfuelapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="jetfuelapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="jkbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="kobbeatssbydredk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="latticedata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="launchpad.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="livephotos.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="livephotos.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="livephotos.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="lojaiphone.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="lovebeatsdr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="lovemarca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ls-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mac-mini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mac.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mac.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mac.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mac.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macappsto.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbook.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbook.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbook.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbook.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.com.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookair.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookpro.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookpro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookpro.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookpro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookpro.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbookpros.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macbooksale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macboxset.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mach-os.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mach-os.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="machos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macintosh.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macintoshsoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macos.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macosforge.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macossierra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macosx.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macosxlion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macpazar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macreach.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macreach.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macruby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macruby.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="macruby.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mairbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mbeats-tech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="me.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mmonsterheadphones.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mobileme.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monbeats2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monster-beats-by-dr-dre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monster-beats-headphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeats-cheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeats-headphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeats-onsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeats-solo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeats-solo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeats365buy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeats8beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsalestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydrdre-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydrdre-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydrdrecanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydrdrestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydre-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydre-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydre2015.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydreaustraliacheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydrebilligde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydrefactory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydrenew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatscasques.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatscommunity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsdrdrecheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsfactory.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsfinland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsforsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsheadphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsheadphones.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatshere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsitaly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsmall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsnegozi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsonlinestoreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsoutlet.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatspascher.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsru.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatssales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatssalg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsshops.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatsstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatssydneyaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatstang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatstienda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbeatstudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterbydrebeat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monstercasquebeatspascher.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monstercheapbeatss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterdrebeats-canada.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterdrebeats-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterdrebeats-usa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monsterheadphone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monstersbeatbydres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monstersdebea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="monstershopcheapbeats.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mr-apple.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ms4dre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="musickit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="myappleid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mybeatsbydrestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mybeatsbydreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mybeatscheapbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="myferrariheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="myicloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="myipod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mylcloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="mzstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="namemybeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="negozimonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="negoziomonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="newbeatsblackfriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="newdrediscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="newestbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="newmonst1erbeatsto1re.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="newmonsterbeatsheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="newton.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="next.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="officialbeatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="officialbeatsbydrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="officialdrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="officialheadphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="offrezdesipods.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="onbeatsbydresale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="onlineapplestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="onlinemonsterbeatsonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="onlyiphone5case.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="onsalekey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="origin-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="outletbeatsshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="overapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="pascherbeatsmonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="pillbeatsblackfridaysale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="powerbeats2wireless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="powerbeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="powerbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="powerbook.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="promonsterbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="prostudiobeatscybersale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="pullstring.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="push-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="quatrowireless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="quicktime.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="quicktime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="quicktime.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="quicktime.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="quicktime.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="quicktime.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="qwapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="researchandcare.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="researchkit.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="researchkit.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="researchkit.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="researchkit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="researchkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="researchkit.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="salebeatslasteststyle4you.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="saleblackfridaydrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="services-apple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="servicetalk.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="shazam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="shop-headphones.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="shopbeatsdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="shopbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="shopcustomizedbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="shopdrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="shopmonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="simplyipod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="siri.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="solostudioksale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="spektral.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="straightouttasomewhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="studiobeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="sustainthesound.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="sverigebeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="swift.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="swiftui.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="swiftui.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="szcheapmonsterheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="texture.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="the-monster-beats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="thebeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="thebeatsbydre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="thebeatsheadphonesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="thinkdifferent.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="topbeatsbydrdreoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="topbeatsdealer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="topbeatsforsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="touchid.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="touchid.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="tracking-location.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="truedepth3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="tryrating.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="tvappstore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ubnw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="ukipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="usa-beatsbydreheadphonesonsale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="vip-beats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="vipbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="webkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="webkitgtk.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="webobjects.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="webobjects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="webobjects.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="webobjects.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="webobjects.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wpewebkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wuxiapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwapple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="www-sms-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwwapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwwapple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwwapplemusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwwicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwwipodlounge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwwitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwwlapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="wwwmacbookair.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--czrs0t4phtr3a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--fiqs8sxootzz.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--fiqs8sxootzz.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--gtvq61aiijy0b.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--gtvz22d.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--gtvz22d.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--hxtr4rozx.xn--czr694b" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--kput3imi374g.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--ohq11k7pl25iyo8a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="xn--ruq8a011kt6y.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="yourmonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple"
-/ip dns static add name="appleworldwidedeveloper.hb-api.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="appleworldwidedeveloper.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="beatselectronicsllc.tt.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="cl2.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="images.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="notary-submissions-prod.s3-accelerate.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="notary-submissions-prod.s3.us-west-2.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="p-events-delivery.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="store.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
-/ip dns static add name="www.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple"
+:do { /ip dns static add name="100beatscheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasdepresentesdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12diasderegalosdeitunes.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="12joursdecadeauxdeitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="1monsterbeatsbydreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="1to1computing.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="1to1conference.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2013beatsbydrdreonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2013beatsbydrdreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2013beatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2013beatshdcybermonday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2013cheapestbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2013newbeatsworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2013pascherbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2014cheapbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2beatsdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2buybeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="2drdrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="4beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="5beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="5lml.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="a0pple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="aaagradeheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="aapl.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="aaplimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="abcheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="abeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="airport.brussels" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="airport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="airport.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="airsupportapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="airtunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="airtunes.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="airtunes.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="albeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="alchemysynth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ap0le.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="aple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="aplestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="aplleipods.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apole.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="app-store.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="app0le.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appe-store.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appl-e.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appl4e.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-appstore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-cloudkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-darwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-darwin.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-darwin.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-dns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-dns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-dns.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-dns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-enews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-expo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-expo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-hk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-ibooks.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-icloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-imac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-inc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-itunes.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-livephotoskit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-mapkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-maps.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-pay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-pay.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-pay.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-store.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-store.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-store.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-studies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-support.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-usa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple-watch.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co.mz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.af" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.edgekey.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.mg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.comscoreresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.net.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.news" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.xn--czr694b" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.xn--fiqs8s" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apple.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleaccount.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleafrica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleantilles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleappstore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleappstore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleappstore.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleaustralia.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleaustralia.net.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applebk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecarbon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecard.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecare.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecare.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecare.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecare.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecare.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecentar.co.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecentar.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecenter.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecenter.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecentre.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecentre.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleclassicipod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleclub.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer-imac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputer.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputerimac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputerinc.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecomputers.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applecoronavirus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appledarwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appledarwin.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appledns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appledns.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleenews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleexpo.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleexpo.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applefilmaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applefilmmaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applefinalcutproworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applefinalcutproworld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applefinalcutproworld.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applehongkong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applehongkong.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleicloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleid-applemx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleid-applemx.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleid-iclou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleid-uk.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleid.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleid.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleid.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleimac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleinclegal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleiphone.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleiphone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleiphonecell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleipodsettlement.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleiservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applelink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemagickeyboard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemalaysia.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemasters.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemusic.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemusic.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemusic.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemusic.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemusic.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemusicconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemusicfestival.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applemx-icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applenews.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applenews.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applenews.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applenewsformat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.audio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.blog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.chat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.community" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.film" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.guide" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.host" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.space" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleone.website" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleonline.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleoriginalproductions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleos.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.co.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.hamburg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepay.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaycash.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaycash.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaycash.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaycash.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaymerchantsupplies.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaysupplies.berlin" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaysupplies.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaysupplies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaysupplies.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaysupplies.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaysupplies.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepaysupplies.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepencil.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepodcasts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepremiumreseller.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applepremiumresellers.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applereach.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applereach.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apples-msk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleschoolcontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applescreensavers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applescript.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleshare.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleshop.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applesiri.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.co.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.co.ug" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.bn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.sn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.net.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestore.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestoreonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applestorepro.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applesurveys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleswift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appletaiwan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appletips.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appletv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appletv.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appletv.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appletv4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appletv4.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appletvapp.apple" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewallet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewallet.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewatch.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewatch.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewatch.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewatch.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewatchedition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewatchseries3.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applewatchsport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleweb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applexpo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applezh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applfe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="applw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appmediagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appsto.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appstore.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appstore.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appstore.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appstore.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appstoreapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appule.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apyle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="apzones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="asto.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="aucheapbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="audiobeatsau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="audiobeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="audiomonsterbeatsonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="auricularemonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="auricularesbeatsbaratosshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="auricularesbeatsmarkt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ausbeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="axm-usercontent-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatbd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatbydre2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatbydreheadphonesonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatbydrekopen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatbydremonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatbydreuk2014.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatdrdres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatfactoryoutlets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatmonstersaustralia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-by-dre-australia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydrdre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydre-mall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydrecheapsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydreoutletonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydreoutletsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydreoutletsale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydreoutletssale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-bydreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-deal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-dre-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-headphones-buy-cheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-headphones.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-seller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats-soaho.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats1.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats1.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats1.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats1.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats2.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats4.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats4.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats4outlets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beats4salecheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsallsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsaudifonos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsaudiobydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsaudiobydre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsaudios.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbeatsmonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbestdeals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsblackfridaydeals.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsblackfridayretails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsboxingdayuksale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdre-headphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdre-officials5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdre-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdre-onsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdre-store.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdre-store.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdre4sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdrebiz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdrecustom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdredanmark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdremall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdreoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdresale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrdreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-beatsheadphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-chen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-club.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-headphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-headphonesshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-mall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-outlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-outletsale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-outletstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-sell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-store.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-studio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre2081.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre411.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydre4usales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreauofficial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreausale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreaustralia-sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreaustraliaonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreaustraliaonlines.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreaustraliasales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrebeatsby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreblackfriday2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreblackfridaypro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreboxingdayca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrecasquesfr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrecheap-outletstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrecheaper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrecheaponlinesales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrecolors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrecustomwireless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrecybermondaydeals2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrecybermondaydeals2013.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydredanmarks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydredealsblackfriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydredealscybermonday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrediscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrediscountonline.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydredr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreexecutivesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreformall2013-nl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreforsalesonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreforshop2013-nl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreforstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreforyououtlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrefr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrefrcasquepascher.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrefriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydregot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrehd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrehd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreheadphones-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreheadphonesolo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrehut.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreinexpensive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreireland-sales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreirelandonlines.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreirelandsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreirelandsonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydremall2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydremonsteraustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrenls.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrenorge1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreofficialdanmark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreoksale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreol.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreonlie2013-nl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreonlines-ireland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreonlines-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreonlinesale-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreoordopjes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreoslo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreoutletsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreoutletscheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrerealstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydres-shop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresale-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresalemall2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresaleonlines-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresales.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresalesonline-australia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresdanmark.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreshop-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreshops.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresingapores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresingaporesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresold.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresolohdonline-canada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresonline-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrespeakers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydressale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydressolo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydresstudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrestorevip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrestudio-australia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydretoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreuk.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrevipde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbydrsmonsterinusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbymusic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbysdrbre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsbysdrdres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatscasque-france.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatscheap-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatscheap-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatscheapforsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatscollection2014.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatscustomblackfriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdanmark2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrdre-headphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrdre-it.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrdre-solo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrdre2014.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrdrecuffie.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrdrekaufenschweiz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrdreneon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdre-monster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdre4cheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrecheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdredreheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdreforsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdreinau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdremonster-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdrenewcolorful4usale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdreoutletsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdresale2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdresalestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdresolo2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsdreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsearbudsheadphoness.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatselectronic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatselectronics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsep.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsep.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsep.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsfacstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsfactoroutlets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsfactorycollection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsfactoryoutles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsforcheap-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsforme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsfranceofficiel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphones-discount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphones1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphones2u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphonesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphonesdealer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphonesforcheap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphonesonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphoness.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphonestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsheadphonesusamall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatshopuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsincanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsinsingapore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsireland.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsjoy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsmonstersales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsmusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsmusic.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsneon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsnzsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsodre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsofdre-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsonblackfriday2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsoutlet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsoutletanytime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsoutletonlines.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatspascher-bydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatspascher-fr.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatspascher.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatspaschers.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatspillnewcolor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatspills.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatspromonsterjp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatspromotions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatssales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatssaleus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatssaustraliabuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatssbyaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatssbydredanmark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsshop-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsshop-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsshopstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatssingapores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatssingaporeshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsstudiohodetelefoner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsstudiosite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatstoreusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatsua.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatswholesale.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatswirelesscheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatswirelesscuffie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beddit.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="bestbeats4u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="bestiphonestuff.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="bestshoesale2014.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="blackfridaydrebeatsnew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="blackfridaydrebeatsshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="braeburncapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="burstly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="burstlyrewards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buyaapl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buyaapl.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buyaple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buybeatsbydre-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buybeatsheadphonesbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buycheapbeatsbus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buycheapbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buycheapbeatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buycheapbeatsdreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buydrdrebeatbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buyminibeatbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="buyonlineheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="bybeatsdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="bydrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="calendarserver.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="camelphat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="camelspaceeffect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="canada-beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="carbon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="carekit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casque-fr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatsbydrdresolohd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatsdocteurdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatsdre2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatsenligne.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatsfracheter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatsmer.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatsofficiel-fr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatspascher2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquebeatssolo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquedrdrebeatssfr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquemonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquemonsterbeatsbydre2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="casquesbeatsaudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="catalina.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cdn-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cdn-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheap-beats-by-dre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheap-beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbagshoes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeats.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeats365.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeats4sale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsaustraliasale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydrdrepro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydre-au.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydre99.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydrefau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydremall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydremonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydrenz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydreonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydreoutlet-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydreoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydreoutlets2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydresale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydrestudioedition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsbydrestudioutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsdrdresolo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsdrestudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsheadphone2014.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsheadphones.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsla.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatssale4u.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapbeatsshopbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapcustombeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapdrdrebeats8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapdrdrebeatsca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapdrebeats8.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheaperbeatsbydresale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapestbeatsdrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapheadphonesland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapheadphonessale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapmonsterbeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapmonsterbeatsheadsets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapmonsterbeatssale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapmonsterbeatsusa.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapmonstersbeatsonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapnewbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapsalemonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cheapwirelessbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="chomp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cooliphonecasesstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="coolmonster.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="coreml.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="courier-push-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cozydrdrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cups.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="custom-iphonecase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="custombeatsbydrebuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="custombeatsdeals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="custombeatsforcheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="custombeatsny.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="custombeatssbydreus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="customdrdrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="customizedbeatbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="customizedbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="customizedbeatsdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cybermondaybeats4sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="danmarkbeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="darwinsource.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="darwinsource.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="darwinsourcecode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dashwood360.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dctbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dealsbeatsblackfriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="designeriphonescases.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="desktopmovie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="desktopmovie.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="desktopmovie.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="desktopmovies.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="desktopmovies.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="developer-advisor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="device-manager.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="digitalhub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="discountbeatsbydre-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="discountbeatsstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="discussionsapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dkbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dl-iphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dot-mac.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dotmac.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="downloadsforipod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drbeatsukmart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdre-beats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeats-chen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeats-headphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeats-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeatsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeatsbillig.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeatsdesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeatsdiscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeatsforu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeatsretail2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeatssale7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrebeatsuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdrefnac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdreheadphonebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdreheadphonekey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdreheadphonesusstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdremonster-beats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdremonsterdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drdreprobeatssale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-australia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-france.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-monster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-monsteraustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-monsterusa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-singapore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-singapore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-singaporecheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-singaporecheap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-solo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeats-studio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsaustralia-cheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsaustralia-cheap.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsbuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsbydreoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatscanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsdeutschland.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsforsaleus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsheadphones-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatshome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsoldes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsoutletstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatspill.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatssite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatssolocybermondaysale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatsstudio2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebeatstudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="drebyby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dremonsterbeatsoutlets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dreprobeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dreprofy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dvdstudiopro.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dvdstudiopro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dvdstudiopro.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dvdstudiopro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dvdstudiopro.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="dvdstudiopro.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="earpod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ebookforipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ecgapp.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ecgapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="edu-research.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="emac.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="emac.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="emagic.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="esbeatsbydrebuy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="euroipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="eworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="faceid99.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="faceid99.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="faceidglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="faceshift.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="facetime.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="finalcutpro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="find-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="findmybeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="findmyipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="firewire.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="firewire.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="foundationdb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="fr-beatsbydrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="francecasquebeatssolde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="frcasquesbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="fundaiphone5s.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="gamebeforethegame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="geoport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="getdrebeatssale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="gobeatsye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="gobuyonlinestore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="headphones-dre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="headphones-outlet-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="headphonesbeatsaudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="headphonesbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="headphoneses.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="headphonesretailer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="hebiphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="hellokittybeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="hf-iphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="highbolt.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="highdefinitionbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="homepod.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="hopstop.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="hotbeatsonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="hotmonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="i-book.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="i-book.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibeats-uk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibeatsbydre.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibook.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibook.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibook.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibookpartner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ibooksauthor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ichat.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud-apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud-content.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud-content.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud-isupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud-sandbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.com.edgekey.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloud.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudads.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudbox.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudbrowser.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudhome.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudmail.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudmusic.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudo.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudos.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudpay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudsecure.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="icloudsetup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ids-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="idvd.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ikids.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ilecture.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ilife.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ilife.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ilife.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac-applecomputer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imac.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imacapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imacapplecomputer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imacsources.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imessage.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imovie.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imoviegallery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="imoviestage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="indiaipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="insidear.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="insidemacintosh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ioffergift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ios-icloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iosinthecar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipa-iphone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipad.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipad.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipad.host" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipad.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipad3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.com.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadair.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadmini.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadmini.com.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadmini.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipadpro.buzz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-8.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-cd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-sh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-vip1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-vip2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-vip3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-vip4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-vip5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-x.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-yh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.com.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.host" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.net.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone4.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone4s.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone5casescovers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphone5s5case.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoneacessorios.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonecase5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonecases100.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonecases5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoneclaro.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonecollcase.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonefc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonegermany.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonehangzhou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoneimessage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoneplus.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonerip.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonese.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoneunlockimei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphonexs.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoto.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoto.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoto.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iphoto.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.cm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.com.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipod.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodcentre.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodcleaner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipoditouch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodnano.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodnano.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodprices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodrip.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodrocks.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipods.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodshop.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodtouch.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipodtouch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ipple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ischool.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="italiabeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itools.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itun.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunbes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ituneas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes-apple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes-radio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.rio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunes12days.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesapple.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesessentials.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesfestivals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesiradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ituneslatino.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ituneslogin.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesmatch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesparty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesradio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesradio.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesradio.rio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesradio.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesradio.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesstore.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="itunesu.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iutunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iwork.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="iwork.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="jetfuelapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="jetfuelapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="jkbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="kobbeatssbydredk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="latticedata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="launchpad.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="livephotos.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="livephotos.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="livephotos.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="lojaiphone.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="lovebeatsdr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="lovemarca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ls-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mac-mini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mac.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mac.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mac.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mac.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macappsto.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbook.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbook.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbook.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbook.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.com.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookair.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookpro.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookpro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookpro.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookpro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookpro.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbookpros.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macbooksale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macboxset.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mach-os.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mach-os.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="machos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macintosh.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macintoshsoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macmini.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macos.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macosforge.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macossierra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macosx.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macosxlion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macpazar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macreach.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macreach.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macruby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macruby.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="macruby.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mairbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mbeats-tech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="me.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mmonsterheadphones.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mobileme.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monbeats2013.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monster-beats-by-dr-dre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monster-beats-headphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeats-cheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeats-headphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeats-onsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeats-solo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeats-solo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeats365buy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeats8beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsalestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydrdre-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydrdre-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydrdrecanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydrdrestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydre-nz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydre-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydre2015.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydreaustraliacheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydrebilligde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydrefactory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydrenew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatscasques.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatscommunity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsdrdrecheap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsfactory.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsfinland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsforsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsheadphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsheadphones.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatshere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsitaly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsmall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsnegozi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsonlinestoreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsoutlet.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatspascher.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsru.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatssales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatssalg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsshops.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatsstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatssydneyaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatstang.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatstienda.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbeatstudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterbydrebeat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monstercasquebeatspascher.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monstercheapbeatss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterdrebeats-canada.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterdrebeats-usa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterdrebeats-usa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monsterheadphone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monstersbeatbydres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monstersdebea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="monstershopcheapbeats.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mr-apple.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ms4dre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="musickit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="myappleid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mybeatsbydrestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mybeatsbydreuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mybeatscheapbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="myferrariheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="myicloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="myipod.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mylcloud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="mzstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="namemybeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="negozimonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="negoziomonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="newbeatsblackfriday.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="newdrediscount.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="newestbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="newmonst1erbeatsto1re.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="newmonsterbeatsheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="newton.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="next.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="officialbeatsbydreshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="officialbeatsbydrestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="officialdrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="officialheadphone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="offrezdesipods.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="onbeatsbydresale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="onlineapplestore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="onlinemonsterbeatsonsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="onlyiphone5case.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="onsalekey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="origin-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="outletbeatsshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="overapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="pascherbeatsmonster.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="pillbeatsblackfridaysale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="powerbeats2wireless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="powerbeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="powerbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="powerbook.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="promonsterbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="prostudiobeatscybersale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="pullstring.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="push-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="quatrowireless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="quicktime.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="quicktime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="quicktime.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="quicktime.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="quicktime.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="quicktime.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="qwapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="researchandcare.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="researchkit.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="researchkit.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="researchkit.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="researchkit.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="researchkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="researchkit.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="salebeatslasteststyle4you.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="saleblackfridaydrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="services-apple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="servicetalk.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="shazam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="shop-headphones.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="shopbeatsdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="shopbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="shopcustomizedbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="shopdrebeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="shopmonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="simplyipod.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="siri.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="solostudioksale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="spektral.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="straightouttasomewhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="studiobeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="sustainthesound.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="sverigebeatsbydrdre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="swift.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="swiftui.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="swiftui.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="szcheapmonsterheadphones.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="texture.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="the-monster-beats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="thebeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="thebeatsbydre.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="thebeatsheadphonesale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="thinkdifferent.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="topbeatsbydrdreoutlet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="topbeatsdealer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="topbeatsforsale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="touchid.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="touchid.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="tracking-location.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="truedepth3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="tryrating.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="tvappstore.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ubnw.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="ukipad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="usa-beatsbydreheadphonesonsale.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="vip-beats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="vipbeatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="webkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="webkitgtk.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="webobjects.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="webobjects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="webobjects.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="webobjects.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="webobjects.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wpewebkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wuxiapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwapple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="www-sms-apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwwapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwwapple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwwapplemusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwwicloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwwipodlounge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwwitunes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwwlapple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="wwwmacbookair.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--czrs0t4phtr3a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--fiqs8sxootzz.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--fiqs8sxootzz.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--gtvq61aiijy0b.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--gtvz22d.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--gtvz22d.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--hxtr4rozx.xn--czr694b" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--kput3imi374g.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--ohq11k7pl25iyo8a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="xn--ruq8a011kt6y.xn--hxt814e" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="yourmonsterbeats.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleworldwidedeveloper.hb-api.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="appleworldwidedeveloper.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="beatselectronicsllc.tt.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="cl2.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="images.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="notary-submissions-prod.s3-accelerate.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="notary-submissions-prod.s3.us-west-2.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="p-events-delivery.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="store.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}
+:do { /ip dns static add name="www.apple.com.edgekey.net.globalredir.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:apple" } on-error={}

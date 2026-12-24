@@ -1,86 +1,86 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-emby"]
-/ip dns static add name="123456.al" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="404.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="4545.cf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="blueseacdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="cn-music.mefun.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="emby.ml" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="emby1.69yun69.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="embyplus.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="feverss.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="gfwemby.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="hongxingyunmovie.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="ju.dog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="loseremby.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="media-1.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="misakaf.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="mius.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="nebula-emby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="nvidia.rip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="plex.direct" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="poloemby.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="pololine.ml" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="server2.cn2gias.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="sfcj.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="sgtv.ii00.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="singularity.deja-vu.beauty" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="sptv.ii00.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="stream.ntrrr.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="stream.synn.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="texon.fans" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="uhdnow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="yunti.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby"
-/ip dns static add name="agahk.odysseyplus.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="agahk1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="agajp1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="agasg.odysseyplus.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="agasg1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="aws.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="az-hk.embyclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="azsgp.embyclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="cc.ccemby.tk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="cf.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="cf.odysseyplus.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="cf1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby-cf.plusmedia.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby-sg.plusmedia.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.aiyowei.ml" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.cjpc.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.flowercloud.yt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.immtel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.maying.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.mdss.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.nexitally.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.nyancat.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.otakudrive.life" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.p-p.men" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.plusmedia.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.prprcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.xeton.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby.ytoo.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="emby2.otakudrive.life" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="embyclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="embyserver.ga" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="hinet.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="hk.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="jellyfin.xeton.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="line.emby.men" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="movie.xeton.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="ntt1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="play.charontv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="plex.llon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="pornemby.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="pub1.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="pub1back.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="pub2.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="pub2back.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="pub3.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="pub3back.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="ru.odysseyplus.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="servers.xeton.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
-/ip dns static add name="sg.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby"
+:do { /ip dns static add name="123456.al" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="404.sb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="4545.cf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="blueseacdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="cn-music.mefun.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.ml" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby1.69yun69.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="embyplus.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="feverss.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="gfwemby.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="hongxingyunmovie.vip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="ju.dog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="loseremby.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="media-1.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="misakaf.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="mius.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="nebula-emby.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="nvidia.rip" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="plex.direct" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="poloemby.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="pololine.ml" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="server2.cn2gias.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="sfcj.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="sgtv.ii00.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="singularity.deja-vu.beauty" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="sptv.ii00.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="stream.ntrrr.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="stream.synn.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="texon.fans" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="uhdnow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="yunti.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="agahk.odysseyplus.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="agahk1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="agajp1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="agasg.odysseyplus.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="agasg1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="aws.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="az-hk.embyclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="azsgp.embyclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="cc.ccemby.tk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="cf.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="cf.odysseyplus.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="cf1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby-cf.plusmedia.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby-sg.plusmedia.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.aiyowei.ml" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.cjpc.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.flowercloud.yt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.immtel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.maying.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.mdss.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.nexitally.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.nyancat.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.otakudrive.life" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.p-p.men" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.plusmedia.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.prprcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.xeton.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby.ytoo.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="emby2.otakudrive.life" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="embyclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="embyserver.ga" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="hinet.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="hk.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="jellyfin.xeton.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="line.emby.men" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="movie.xeton.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="ntt1.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="play.charontv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="plex.llon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="pornemby.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="pub1.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="pub1back.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="pub2.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="pub2back.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="pub3.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="pub3back.emby.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="ru.odysseyplus.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="servers.xeton.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}
+:do { /ip dns static add name="sg.jmsooo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-emby" } on-error={}

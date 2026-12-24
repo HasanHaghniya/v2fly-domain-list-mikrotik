@@ -1,66 +1,66 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:4399"]
-/ip dns static add name="3304399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3304399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839apk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839app.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839app.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839img.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839pay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839pic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839vc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="3839video.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399api.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399biule.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399dmw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399er.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399hdhh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399hhh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399mail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399pk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399sj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399sj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399swf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399wanju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399youpai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399youxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="4399yyy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="5054399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="5054399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="5wyxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="71acg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="71acg.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="abdf002.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="appeeres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="buke999.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="bx1k.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="edu4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="funnycore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="guoping123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="haohaowan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="i3839.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="ihykb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="img4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="mail4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="maindown4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="me4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="my4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="mysiteres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="nzsiteres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="qq163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="qq163.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="tuer123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="wanwan4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="we4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="webgame163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="youba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="yxhapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="yxhhdl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
-/ip dns static add name="yxhimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399"
+:do { /ip dns static add name="3304399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3304399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839apk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839app.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839app.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839img.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839pay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839pic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839vc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="3839video.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399api.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399biule.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399dmw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399er.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399hdhh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399hhh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399mail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399pk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399sj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399sj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399swf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399wanju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399youpai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399youxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="4399yyy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="5054399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="5054399.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="5wyxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="71acg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="71acg.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="abdf002.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="appeeres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="buke999.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="bx1k.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="edu4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="funnycore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="guoping123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="haohaowan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="i3839.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="ihykb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="img4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="mail4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="maindown4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="me4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="my4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="mysiteres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="nzsiteres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="qq163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="qq163.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="tuer123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="wanwan4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="we4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="webgame163.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="youba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="yxhapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="yxhhdl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}
+:do { /ip dns static add name="yxhimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:4399" } on-error={}

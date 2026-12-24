@@ -1,84 +1,84 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-flight-simulator"]
-/ip dns static add name="a2asimulations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="aerosoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="apocfly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="asobostudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="beyondatc.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="beyondatc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="carenado.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="css.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="digitalcombatsimulator.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="fenixsim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flight1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flightfactor.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flightsim.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flightsimlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flightsimulator.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flybywiresim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flyisfp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flytampa.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="fs2crew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="fsdreamteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="hifisimtech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="hifisimtech.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="hoppie.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="infiniteflight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="infiniteflight.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="inibuilds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="ivao.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="justflight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="navigraph.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="orbxdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="orbxsystems.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="parallel42.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="pilotedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="pmdg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="poscon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="precisionmanuals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="prepar3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="rexgamestudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="rexsimulations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="rosscarlson.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="sayintentions.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="simbrief.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="simmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="skylitefly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="synapticsim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="tfdidesign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="thresholdx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vat-apac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatca.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatcan.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatcar.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vateud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vathk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatil.org.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatjpn.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatkor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatmex.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatnz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatpac.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatprc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatroc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vats.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatsea.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatsim-radar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatsim.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatsim.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatsim.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatsim.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatsim.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatssa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatsur.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatusa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="vatwa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="virtualisoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="x-plane.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="x-plane.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="x-updater.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="xenviro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="xpilot-project.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator"
-/ip dns static add name="flightsimulator.azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-flight-simulator"
-/ip dns static add name="fsdt.virtuali.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-flight-simulator"
+:do { /ip dns static add name="a2asimulations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="aerosoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="apocfly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="asobostudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="beyondatc.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="beyondatc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="carenado.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="css.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="digitalcombatsimulator.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="fenixsim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flight1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flightfactor.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flightsim.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flightsimlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flightsimulator.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flybywiresim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flyisfp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flytampa.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="fs2crew.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="fsdreamteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="hifisimtech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="hifisimtech.zendesk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="hoppie.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="infiniteflight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="infiniteflight.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="inibuilds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="ivao.aero" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="justflight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="navigraph.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="orbxdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="orbxsystems.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="parallel42.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="pilotedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="pmdg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="poscon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="precisionmanuals.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="prepar3d.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="rexgamestudios.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="rexsimulations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="rosscarlson.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="sayintentions.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="simbrief.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="simmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="skylitefly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="synapticsim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="tfdidesign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="thresholdx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vat-apac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatca.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatcan.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatcar.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vateud.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vathk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatil.org.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatjpn.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatkor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatmex.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatnz.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatpac.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatprc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatroc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vats.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatsea.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatsim-radar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatsim.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatsim.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatsim.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatsim.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatsim.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatssa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatsur.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatusa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="vatwa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="virtualisoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="x-plane.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="x-plane.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="x-updater.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="xenviro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="xpilot-project.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="flightsimulator.azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-flight-simulator" } on-error={}
+:do { /ip dns static add name="fsdt.virtuali.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-flight-simulator" } on-error={}

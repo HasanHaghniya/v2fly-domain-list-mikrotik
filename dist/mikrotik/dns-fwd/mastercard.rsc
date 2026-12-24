@@ -1,187 +1,187 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:mastercard"]
-/ip dns static add name="53world.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="53worldsweeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="areyoucreditwise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="becomeindex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="bidvestbank.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="borderlessprepaid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="branchportal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="cashpassport.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="cashpassport.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="cashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="cashpassport.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="cashpassport.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="cashpassportglobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="corporatecashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="findacard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="gwktravelex.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="icashpassport.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="idservice.inc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="inclusivegrowthscore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="intercamcashpassport.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="lovethiscity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard-email.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.kw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.inc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercard.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardacademy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardadvisors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardbiz.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardbiz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardbusinessnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardcenter.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardcenterforinclusivegrowth.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardezsavings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardidtheftalerts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardmoments.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardrestaurant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mastercardworldwide.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="masterintelligence.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="masterpassteststore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mcpeaceofmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="multicurrencycashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="myaccountglobalcash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="mycardbenefits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="nab.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="nabtravellercard.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="onedinesfree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pahabicilemezsurprizler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="paypass.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pieceofplastic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="predictivetechnologies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="priceless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="priceless.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="priceless.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelessafrica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelessarabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelessaruba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelessbeijing.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelessbeijing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelessbeijing.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelesshongkong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelesshonolulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelessmarketingengine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelesspick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelesssantiago.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelesssurprises.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelesssydney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelesstoronto.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="pricelesstv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="sbitravelcard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="shinhangmc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="shoppercentre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="simplify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="simplifycommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="smartcommunitiescoalition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="smartcommunitiescoalition.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="startpath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="taptotokyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="tasteofpremium.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelcontroller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.com.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelex.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelexae.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelexch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="travelexmoneycard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="worldcurrencycard.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
-/ip dns static add name="wwwpaypass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard"
+:do { /ip dns static add name="53world.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="53worldsweeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="areyoucreditwise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="becomeindex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="bidvestbank.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="borderlessprepaid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="branchportal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="cashpassport.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="cashpassport.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="cashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="cashpassport.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="cashpassport.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="cashpassportglobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="corporatecashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="findacard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="gwktravelex.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="icashpassport.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="idservice.inc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="inclusivegrowthscore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="intercamcashpassport.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="lovethiscity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard-email.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.kw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.inc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercard.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardacademy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardadvisors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardbiz.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardbiz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardbusinessnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardcenter.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardcenterforinclusivegrowth.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardezsavings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardidtheftalerts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardmoments.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardrestaurant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mastercardworldwide.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="masterintelligence.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="masterpassteststore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mcpeaceofmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="multicurrencycashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="myaccountglobalcash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="mycardbenefits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="nab.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="nabtravellercard.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="onedinesfree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pahabicilemezsurprizler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="paypass.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pieceofplastic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="predictivetechnologies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="priceless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="priceless.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="priceless.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelessafrica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelessarabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelessaruba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelessbeijing.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelessbeijing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelessbeijing.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelesshongkong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelesshonolulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelessmarketingengine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelesspick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelesssantiago.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelesssurprises.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelesssydney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelesstoronto.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="pricelesstv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="sbitravelcard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="shinhangmc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="shoppercentre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="simplify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="simplifycommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="smartcommunitiescoalition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="smartcommunitiescoalition.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="startpath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="taptotokyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="tasteofpremium.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelcontroller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.com.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelex.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelexae.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelexch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="travelexmoneycard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="worldcurrencycard.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}
+:do { /ip dns static add name="wwwpaypass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mastercard" } on-error={}

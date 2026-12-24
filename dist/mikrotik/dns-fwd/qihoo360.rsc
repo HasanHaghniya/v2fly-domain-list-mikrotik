@@ -1,110 +1,110 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:qihoo360"]
-/ip dns static add name="360-api.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360-g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360-g.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360-game.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360-jr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360chou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360daikuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360dlcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360huzhubao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360jie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360jinrong.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360kan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360kuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360os.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360panyun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360pay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360qhcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360safe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360scdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360shouji.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360shuke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360sjyh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360so.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360sou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360sou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360sou.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360sou.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360taojin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360totalsecurity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360tpcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360tres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360webcache.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="360zqaq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="anquanke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="appjiagu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="baomitu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="beifangsl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="dhrest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="dhsvc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="fenxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="gamepack.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="haoso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="haosou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="haosou.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="haosou.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="i360mall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="ludashi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="mediav.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="mvad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="n.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="namiso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="nicaifu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="nzwgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qftexpay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qh-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhimgs0.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhimgs1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhimgs2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhimgs3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhimgs4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhimgs5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhimgs6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhmsg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhres2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qhupdate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qifu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qifu.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qihoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qihoo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qihuapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qihucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qikoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qiku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="qikucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="so.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="sou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="sou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="starworldgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="theworld.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="urlqh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="warsaga.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="wggames.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="worldofship.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="worldoftank.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="worldoftanks.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="worldoftanks.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="wotgame.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="wowsgame.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="woxihuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="wukongsafe.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="wztsy.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="wztsy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="xiaoluyouxuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="xiaoluzhidian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="xjietiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="yiwanzhushou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="youhua.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="yunpan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="zhaomi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
-/ip dns static add name="zhaomishijie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360"
+:do { /ip dns static add name="360-api.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360-g.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360-g.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360-game.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360-jr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360chou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360daikuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360dlcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360huzhubao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360jie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360jinrong.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360kan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360kuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360os.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360panyun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360pay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360qhcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360safe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360scdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360shouji.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360shuke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360sjyh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360so.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360sou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360sou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360sou.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360sou.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360taojin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360totalsecurity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360tpcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360tres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360webcache.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="360zqaq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="anquanke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="appjiagu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="baomitu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="beifangsl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="dhrest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="dhsvc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="fenxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="gamepack.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="haoso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="haosou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="haosou.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="haosou.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="i360mall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="ludashi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="mediav.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="mvad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="n.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="namiso.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="nicaifu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="nzwgs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qftexpay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qh-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhimgs0.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhimgs1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhimgs2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhimgs3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhimgs4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhimgs5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhimgs6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhmsg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhres2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qhupdate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qifu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qifu.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qihoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qihoo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qihuapi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qihucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qikoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qiku.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="qikucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="so.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="sou.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="sou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="starworldgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="theworld.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="urlqh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="warsaga.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="wggames.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="worldofship.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="worldoftank.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="worldoftanks.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="worldoftanks.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="wotgame.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="wowsgame.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="woxihuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="wukongsafe.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="wztsy.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="wztsy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="xiaoluyouxuan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="xiaoluzhidian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="xjietiao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="yiwanzhushou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="youhua.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="yunpan.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="zhaomi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}
+:do { /ip dns static add name="zhaomishijie.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qihoo360" } on-error={}

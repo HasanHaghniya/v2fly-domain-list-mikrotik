@@ -1,51 +1,51 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:z-library"]
-/ip dns static add name="1lib.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.domains" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.education" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.limited" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="1lib.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="2lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="3lib.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="art1lib.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="b-ok.africa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="b-ok.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="b-ok.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="b-ok.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="b-ok.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="book4you.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="bookfi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="booksc.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="booksc.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="booksc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="booksc.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="bookshome.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="bookshome.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="bookshome.world" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="de1lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="dln1.ncdn.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="hk1lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="libsolutions.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="libsolutions.domains" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="libsolutions.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="ma1lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="sg1lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="singlelogin.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="singlelogin.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="singlelogin.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="singlelogin.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="z-lib.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="z-lib.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="z-lib.gl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="z-lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="z-library.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="z-library.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="zlib.life" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="zlibcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
-/ip dns static add name="zlibcdn2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library"
+:do { /ip dns static add name="1lib.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.domains" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.education" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.limited" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="1lib.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="2lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="3lib.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="art1lib.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="b-ok.africa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="b-ok.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="b-ok.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="b-ok.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="b-ok.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="book4you.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="bookfi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="booksc.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="booksc.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="booksc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="booksc.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="bookshome.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="bookshome.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="bookshome.world" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="de1lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="dln1.ncdn.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="hk1lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="libsolutions.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="libsolutions.domains" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="libsolutions.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="ma1lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="sg1lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="singlelogin.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="singlelogin.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="singlelogin.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="singlelogin.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="z-lib.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="z-lib.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="z-lib.gl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="z-lib.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="z-library.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="z-library.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="zlib.life" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="zlibcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}
+:do { /ip dns static add name="zlibcdn2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:z-library" } on-error={}

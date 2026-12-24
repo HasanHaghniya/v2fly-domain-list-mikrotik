@@ -1,72 +1,72 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-vpnservices"]
-/ip dns static add name="928.plus" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="aaex.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="airport-gov-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="amytele.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="ark.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="baicaonetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="bighead.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="blinkload.zone" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="boslife.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="boslife.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="cloudn.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="cnix-gov-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="conair.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="cordcloud.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="ctyun.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="cylink.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="cylink0122.icu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="dfvpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="dlercloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="dlercloud.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="dlercloud.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="dleris.best" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="duyaoss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="duyaossr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="geph.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="gfw.press" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="hitun.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="hutao.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="justmysocks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="justmysocks1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="justmysocks2.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="justmysocks4.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="maying.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="mocloudplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="mray.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="mudfish.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="muncloud.dog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="n3ro.lol" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="n3ro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="n3ro.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="nexitally.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="nexitallysafe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="nexitcore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="nordcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="nordvpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="paofu.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="paofuyun.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="renzhe.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="shadowsocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="shadowsocks.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="squirrelgroup.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="squirrelvpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="ssplive.pw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="ssrpass.pw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="stc-server.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="surflite.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="surflite.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn1.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn2.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn3.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn4.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn5.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn6.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="vilavpn7.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="xn--90wwvt03e.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="xn--d4ty0ojsqzfd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
-/ip dns static add name="zind.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices"
+:do { /ip dns static add name="928.plus" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="aaex.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="airport-gov-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="amytele.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="ark.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="baicaonetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="bighead.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="blinkload.zone" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="boslife.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="boslife.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="cloudn.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="cnix-gov-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="conair.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="cordcloud.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="ctyun.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="cylink.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="cylink0122.icu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="dfvpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="dlercloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="dlercloud.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="dlercloud.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="dleris.best" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="duyaoss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="duyaossr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="geph.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="gfw.press" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="hitun.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="hutao.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="justmysocks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="justmysocks1.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="justmysocks2.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="justmysocks4.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="maying.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="mocloudplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="mray.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="mudfish.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="muncloud.dog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="n3ro.lol" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="n3ro.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="n3ro.wtf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="nexitally.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="nexitallysafe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="nexitcore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="nordcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="nordvpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="paofu.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="paofuyun.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="renzhe.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="shadowsocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="shadowsocks.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="squirrelgroup.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="squirrelvpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="ssplive.pw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="ssrpass.pw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="stc-server.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="surflite.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="surflite.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn1.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn2.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn3.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn4.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn5.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn6.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="vilavpn7.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="xn--90wwvt03e.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="xn--d4ty0ojsqzfd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}
+:do { /ip dns static add name="zind.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-vpnservices" } on-error={}

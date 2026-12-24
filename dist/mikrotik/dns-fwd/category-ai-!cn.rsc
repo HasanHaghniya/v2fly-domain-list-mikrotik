@@ -1,256 +1,256 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-ai-!cn"]
-/ip dns static add name="agentclientprotocol.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="ai.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="ai.google.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="ai.meta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="ai.studio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="aidemos.meta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="aistudio.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="ant.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="anthropic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="anthropic.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="antigravity-unleash.goog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="antigravity.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="antigravity.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="antspace.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="anythingllm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="arena.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="artificialanalysis.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="bard.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="bolt.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cerebras.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="chat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="chatbotclaude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="chatgpt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="chatgpt.livekit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="chatgpt.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="chutes.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cici.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="ciciai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="ciciaicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="clau.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claude.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claude.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claude.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claude.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claude.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claudeacademy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claudemcpclient.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claudemcpcontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claudepages.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claudestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="claudeusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="clawhub.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cline.bot" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="clipdrop.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="codeium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="codeiumdata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="coderabbit.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="coderabbit.gallery.vsassets.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cohere.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cohere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="comfy.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="comfyci.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="comfyregistry.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="commandcode.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="context7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilot-stg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilot.cloud.microsoft" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilot.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="coze.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="crewai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="crixet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cursor-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cursor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cursor.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cursorapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="cursorvm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="deepmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="deepmind.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="deepwiki.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="deepwiki.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="devin.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="diabrowser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="diabrowser.engineering" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="dify.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="dola.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="dreamgen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="duck.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="elevenlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="elevenlabs.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="elevenlabsusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="envato-static.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="envato.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="envatousercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="flow.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="flow.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="g.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="gateway.ai.cloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="gemini.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="gemini.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="gemini.gstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="gemma.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="generativeai.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="githubcopilot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="grazie.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="grazie.aws.intellij.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="grok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="grok.x.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="grokbot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="grokipedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="groq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="h2o.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="hf.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="hf.space" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="host.livekit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="huggingface.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="jasper.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="jetbrains.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="jules.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="jules.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="kimi.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="kiro.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="kling.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="labs.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="labs.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="langchain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="liveperson.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="llama.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="lmstudio.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="lovable.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="lovable.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="lovableproject.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="lovart.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="lpsnmedia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="magnific.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="makersuite.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="manus.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="manuscdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="marscode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="meta.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="metaaiusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="metaaivm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="midjourney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="minimax.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="mistral.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="moonshot.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="mozilla.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="muse.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="notebook.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="notebook.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="notebooklm.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="notebooklm.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="notegpt.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="nousresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="novelai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="oaistatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="oaistatsig.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="oaiusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="ollama.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="opal.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="opal.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openai.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openai.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openaifoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openaimerge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openart.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openclaw.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="opencode.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openrouter.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="openspec.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="oystermercury.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="perplexity.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="perplexity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="plannotator.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="poe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="poecdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="pplx.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="qoder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="qwen.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="qwen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="qwenlm.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="searchgpt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="sider.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="sora.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="spicywriter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="stitch.withgoogle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="suno.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="suno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="syntx.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="tabbit.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="talkai.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="tapnow.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="themeforest.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="trae.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="tripo3d.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="turn.livekit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="typesafe.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="undetectable.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="v0.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="v0.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="vibes.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="windsurf.build" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="windsurf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="x.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="youmind.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="youmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="youmind.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn"
-/ip dns static add name="aicode.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="aicode.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="aicode.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="aida.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="aisandbox-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="alkalicore-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="alkalicore-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="alkalimakersuite-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="alkalimakersuite-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="alkalimakersuiteapplets.pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="alkalimakersuiteapplets.pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="antigravity-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="antigravity.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="antigravity.static.usercontent.goog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="appsgenaiserver-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="appsgenaiserver-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="appsgenaiserver-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="browser-intake-datadoghq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="cloudaicompanion.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="cloudcode-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilot-proxy.githubusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilot-telemetry-service.githubusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilot-telemetry.githubusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilot-workspace.githubnext.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="copilotprodattachments.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="daily-cloudcode-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="geller-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="geminiweb-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="geminiweb-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="generativelanguage.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="http-intake.logs.us5.datadoghq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="labstailwind.pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="notebooklm-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="notebooklm.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="o1158394.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="o207216.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="o207216.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="o33249.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="o33249.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="openai.qualtrics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="openaiapi-site.azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="openaiassets.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="openaicom.imgix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="openaicomproductionae4b.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="ppl-ai-file-upload.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="pplx-res.cloudinary.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="proactivebackend-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="production-copilot-host-westus.webpubsub.azure.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="production-openaicom-storage.azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="robinfrontend-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="servd-anthropic-website.b-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="webchannel-alkalimakersuite-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
-/ip dns static add name="webchannel-alkalimakersuite-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn"
+:do { /ip dns static add name="agentclientprotocol.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ai.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ai.google.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ai.meta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ai.studio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="aidemos.meta.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="aistudio.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ant.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="anthropic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="anthropic.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="antigravity-unleash.goog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="antigravity.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="antigravity.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="antspace.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="anythingllm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="arena.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="artificialanalysis.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="bard.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="bolt.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cerebras.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="chat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="chatbotclaude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="chatgpt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="chatgpt.livekit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="chatgpt.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="chutes.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cici.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ciciai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ciciaicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="clau.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claude.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claude.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claude.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claude.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claude.new" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claude.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claudeacademy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claudemcpclient.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claudemcpcontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claudepages.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claudestudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="claudeusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="clawhub.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cline.bot" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="clipdrop.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="codeium.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="codeiumdata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="coderabbit.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="coderabbit.gallery.vsassets.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cohere.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cohere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="comfy.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="comfyci.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="comfyregistry.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="commandcode.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="context7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilot-stg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilot.cloud.microsoft" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilot.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="coze.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="crewai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="crixet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cursor-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cursor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cursor.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cursorapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cursorvm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="deepmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="deepmind.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="deepwiki.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="deepwiki.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="devin.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="diabrowser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="diabrowser.engineering" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="dify.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="dola.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="dreamgen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="duck.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="elevenlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="elevenlabs.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="elevenlabsusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="envato-static.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="envato.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="envatousercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="flow.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="flow.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="g.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="gateway.ai.cloudflare.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="gemini.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="gemini.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="gemini.gstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="gemma.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="generativeai.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="githubcopilot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="grazie.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="grazie.aws.intellij.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="grok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="grok.x.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="grokbot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="grokipedia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="groq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="h2o.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="hf.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="hf.space" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="host.livekit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="huggingface.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="jasper.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="jetbrains.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="jules.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="jules.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="kimi.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="kiro.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="kling.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="labs.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="labs.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="langchain.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="liveperson.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="llama.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="lmstudio.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="lovable.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="lovable.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="lovableproject.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="lovart.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="lpsnmedia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="magnific.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="makersuite.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="manus.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="manuscdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="marscode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="meta.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="metaaiusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="metaaivm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="midjourney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="minimax.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="mistral.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="moonshot.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="mozilla.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="muse.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="notebook.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="notebook.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="notebooklm.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="notebooklm.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="notegpt.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="nousresearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="novelai.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="oaistatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="oaistatsig.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="oaiusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ollama.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="opal.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="opal.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openai.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openai.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openaifoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openaimerge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openart.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openclaw.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="opencode.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openrouter.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openspec.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="oystermercury.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="perplexity.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="perplexity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="plannotator.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="poe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="poecdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="pplx.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="qoder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="qwen.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="qwen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="qwenlm.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="searchgpt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="sider.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="sora.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="spicywriter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="stitch.withgoogle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="suno.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="suno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="syntx.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="tabbit.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="talkai.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="tapnow.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="themeforest.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="trae.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="tripo3d.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="turn.livekit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="typesafe.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="undetectable.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="v0.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="v0.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="vibes.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="windsurf.build" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="windsurf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="x.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="youmind.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="youmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="youmind.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="aicode.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="aicode.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="aicode.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="aida.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="aisandbox-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="alkalicore-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="alkalicore-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="alkalimakersuite-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="alkalimakersuite-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="alkalimakersuiteapplets.pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="alkalimakersuiteapplets.pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="antigravity-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="antigravity.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="antigravity.static.usercontent.goog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="appsgenaiserver-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="appsgenaiserver-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="appsgenaiserver-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="browser-intake-datadoghq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cloudaicompanion.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="cloudcode-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilot-proxy.githubusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilot-telemetry-service.githubusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilot-telemetry.githubusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilot-workspace.githubnext.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="copilotprodattachments.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="daily-cloudcode-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="geller-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="geminiweb-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="geminiweb-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="generativelanguage.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="http-intake.logs.us5.datadoghq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="labstailwind.pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="notebooklm-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="notebooklm.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="o1158394.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="o207216.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="o207216.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="o33249.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="o33249.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openai.qualtrics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openaiapi-site.azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openaiassets.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openaicom.imgix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="openaicomproductionae4b.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="ppl-ai-file-upload.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="pplx-res.cloudinary.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="proactivebackend-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="production-copilot-host-westus.webpubsub.azure.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="production-openaicom-storage.azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="robinfrontend-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="servd-anthropic-website.b-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="webchannel-alkalimakersuite-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="webchannel-alkalimakersuite-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-!cn" } on-error={}

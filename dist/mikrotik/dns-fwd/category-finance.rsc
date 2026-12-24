@@ -1,1273 +1,1273 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-finance"]
-/ip dns static add name="114bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="2w.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="4c.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="4epenaxa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="53world.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="53worldsweeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="77bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="82bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="a-bank.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="abank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ablmm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="aboutschwab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="abr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="absolutbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="account-paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="account-paypal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="account-paypal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="accountpaypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="accountpaypal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="accountpaypal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="agdbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="agri-bank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="agroros.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ai-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="akbars.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="akcept.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="akibank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="akita-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="albank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="alefbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="alfa.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="alfabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="alfabank.sale" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="alfabank.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="alfadirect.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="anfutong.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="anfutong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="anfutong.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ankb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ansarbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="aozorabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="apkbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="app-pay.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="aresbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="areyoucreditwise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ashikagabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="asia-pay.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="atb.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="atomyze.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="atomyze.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="autofinancebank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="autokreditbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="avangard.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="aversbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="awabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ayabank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="babki.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bancaintesa.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bank-arzamas.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bank-credit-suisse-moscow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bank-hlynov.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bank-maskan.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bank.yandex.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bank131.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bank131.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bankermak.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bankline.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bankmellat.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bankofkazan.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bankperm.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="banksepah.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bankstavr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bankvl.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bbr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bcs-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bcs.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="becomeindex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="beibao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="beibao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="beibao.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="best2pay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bfa.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bidvestbank.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bill-safe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="billmelater.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="billmelater.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="billmelater.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bim.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bk.mufg.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="blanc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="blubank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bm-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bmi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bml.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bmwbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="boc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="boj.or.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="booking-tec.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="borderlessprepaid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bpi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bps-sberbank.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="braintreegateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="braintreegateway.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="braintreepayments.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="braintreepayments.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="braintreepayments.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="braintreepayments.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="braintreepaymentsolutions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="braintreeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="branchportal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="briantreepayments.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="briantreepayments.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="broker.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bsi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bspb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="buyfast-paysmart.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="bystrobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="capitalt.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="card.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cardsmobile.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cash2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cashify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cashify.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cashpassport.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cashpassport.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cashpassport.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cashpassport.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cashpassportglobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cbbank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cbi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cbm.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cdn-tinkoff.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="centraluniversity.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="centrinvest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="chelindbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="chelinvest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="chibabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="chibakogyo-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="chid.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="chikubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="chugokubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cibank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cifra-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="citibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cmrbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="coalmetbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="codeseason.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="commerzbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="connaissancesfinancierespratiques.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="corporatecashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cplsb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="credit-zenit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="crediteurope.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="creditural.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="cu.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="custody.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="daiichibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="data-tscbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="databank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="day24.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="dbmoscow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="dbo-dengi.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="dcapital.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="deltacredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="depository.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="derzhava.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="deutsche-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="deutschebank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="devtools-paypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="dnsvisa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="dolyame.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="domrfbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="dvbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="edbi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="efbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="electronicsignature.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="emb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="enbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="energobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="energotransbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="enterly.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="era-invest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="etna.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="eubluecardvisa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="evrofinance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="eximbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="experiencebillmelater.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="expobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fibank.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="filipino-music.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="finambank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="finance.ozon.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="financialsoccer.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="financialsoccer.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="findacard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="finlitsummit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="finstarbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="firstprivatebank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="firstrade.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="forabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="forshtadt.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fsmone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fsmone.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fsmone.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fukuibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fukuokabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fundpaypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fundsupermart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futu.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futu5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuesop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futufin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuhk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuhk1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuhk2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuhkapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuhn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuholdings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuniuniu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futunn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futuoa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futusg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="futustatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fututrade.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="fxcorporate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gainstech.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gazprombank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gazprombank.investments" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gazprombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gaztransbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gbank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gebank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="genbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="getbraintree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ghbi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gmoney.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gosdolgi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gpb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gunmabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="gwktravelex.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="halvacard.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hibank24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="higobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hiroshimabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hokkoku.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hokuetsubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hokutobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hokuyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="home.bank" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="homecredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc-alternatives.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc-transactionservices.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc-zertifikate.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.bm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.co.mu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.bd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.mo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbc.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbcamanah.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbcinnovationbanking.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbcinsurance.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbcnet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbcprivatebank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbcqh.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hsbctrinkaus.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hva.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="hyakugo.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="i-o-u.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibamoscow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkr.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibkrguides.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ibllc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="icashpassport.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="icbcmoscow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="idservice.inc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastcapital.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastcorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastfinancial.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastfinancial.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastgb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastgp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastgp.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifastps.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ifasttv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ikedashinsen.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="in-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="inclusivegrowthscore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ingobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="interactivebrokers.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="intercamcashpassport.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="investpay.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="isnbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="it-katok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="it-picnic.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="it-piknik.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="itb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="itiger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="itigergrowth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="itigergrowtha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="itigerup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="iwatebank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="iyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="izbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jfc.go.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jfn.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jibunbank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jira-tcsbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jivara.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="joyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jp-bank.japanpost.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jpmorgan.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="juhachibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jump.taxi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="jumpwork.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="juroku.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="k-bnk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kagobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kamkombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="karafarinbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="karmahelp.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="karta-banka-rf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kbb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kbzbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kbzpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kinki.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kitakyushubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kiyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="koronapay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="koshelek.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="koshelev-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="krakenjs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kremlinbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kubankredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kuzbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="kyotobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="lanta.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="laohu8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="lbctrl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="lbkrs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="lifestyle-tec.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="lightbridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="link.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="loanbuilder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="lockobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="login-paypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="login-paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longbridge.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longbridge.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longbridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longbridge.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longbridge.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longbridge.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longbridgeapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longbridgehk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="longportapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="lovethiscity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mabbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="malotogo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="maritimebank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard-email.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.kw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.inc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercard.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardacademy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardadvisors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardbiz.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardbiz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardbusinessnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardcenter.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardcenterforinclusivegrowth.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardezsavings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardidtheftalerts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardmoments.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardrestaurant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mastercardworldwide.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="masterintelligence.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="masterpassteststore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="max-tcs.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mcb.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mcbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mcpeaceofmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mdbankpublic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="meawallet.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="meb.gov.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mebank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="metallinvestbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="metib.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mfk-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mfk-t-finance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mhcb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mhcbr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mhshosting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="miamifintechfestival.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="micb.gov.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="michinokubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mie.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="miyazakibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mizuhobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mkb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mmbbank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mmftb.gov.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mminsurance.gov.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mmtourismbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mobmyanmar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="modulbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="moex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="moneta.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="moomoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="moomooequity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="moomootrustee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mql5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mresalat.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mspbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mtsbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mtsdengi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="multicurrencycashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="musashinobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mvs-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mwdbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="my-tbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="myaccountglobalcash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="myapelsin.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mycardbenefits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="myfin.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="myvisaluxuryhotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mywaytopay.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="mywaytopay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="n26.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nab.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nabtravellercard.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nantobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nationalclearingcentre.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nico-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nipbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nishinipponbank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nkcbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nochubank.or.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="noosferabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="norvikbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="novikom.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="novobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nptsibinbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ns-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nsd.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nskbl.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="nspk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="number26.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ogakikyoritsu.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="oitabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="okbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="okinawabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="onedinesfree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="orbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="otpbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pa9pal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paaypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pahabicilemezsurprizler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paily.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paily.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paipal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="parsian-bank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pavpal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paydiant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paylike.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="payment.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypa1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypa1.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypaal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-activate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-activate.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-activate.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-apac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-apps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-biz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-brandcentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-business.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-business.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-business.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-cardcash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-cash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-center.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-center.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-center.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-center.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-communication.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-communications.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-communications.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-community.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-community.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-comunidad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-corp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-database.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-database.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-donations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-dynamic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-engineering.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-europe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-excelinvoicing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-exchanges.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-forward.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-galactic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-gift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-gifts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-gpplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-here.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-hrsystem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-innovationlab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-integration.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-japan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-knowledge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-labs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-latam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-learning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-login.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-login.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-login.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-login.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-luxury.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-mainstreet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-marketing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-media.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-merchantloyalty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-mobilemoney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-network.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-notice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-notify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-online.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-online.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-online.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-optimizer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-pages.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-photocard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-plaza.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-portal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-prepagata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-prepagata.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-prepaid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-profile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-proserv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-qrshopping.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-recargacelular.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-redeem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-referral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-retail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-scoop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-search.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-secure.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-secure.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-security.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-security.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-service.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-signin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-signin.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-special.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-specialoffers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-sptam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-status.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-support.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-survey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-survey.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-team.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal-viewpoints.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypal.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalbeacon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalbenefits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalbrasil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalcommunity.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalcommunity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalcommunity.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalcommunity.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalcorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalcredit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalcreditcard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalgivingfund.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalhere.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalhere.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalhere.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalhere.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalhere.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalhere.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypali.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalinc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalindia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalinsuranceservices.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypallabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalnet.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalnetwork.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalnetwork.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalobjects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalonline.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalonline.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalprepagata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalprepagata.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalshopping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalshopping.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalsurvey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypalx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypaly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypass.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="paypay-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="payppal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="payypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="payzonaecom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pdncommunity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pervbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="phoenix-ca.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pieceofplastic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pikhtabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pochtabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="poidem.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="postbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pp-soc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ppaypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pppds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="practicalbusinessskills.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="practicalmoneyskills.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="practicalmoneyskills.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="practicalmoneyskills.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="practicalmoneyskills.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="predictivetechnologies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="priceless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="priceless.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="priceless.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelessafrica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelessarabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelessaruba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelessbeijing.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelessbeijing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelessbeijing.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelesshongkong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelesshonolulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelessmarketingengine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelesspick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelesssantiago.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelesssurprises.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelesssydney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelesstoronto.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pricelesstv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="primbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="priobye.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="priovtb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="private-banking.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="prodcontest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="prvbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="psb-ocenka.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="psb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="psbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pskb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pvubank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pypl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pypl.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pypl.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="pypl.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="qmb.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="raiffeisen.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rakuten-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rb24.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rbcollect.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rbcredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rbsgate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rbsuat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rdb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="refah-bank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rencapbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rencredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="resocreditbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="resonabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rf-sim-mobile.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rncb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rncoluminis.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rosbank-auto.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rosbank-capital.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rosbank-credit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rosbank-dom.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rosbank-leasing.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rosbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rosdorbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rqbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rsb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rshb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ru.ccb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rusfinance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="rusfinancebank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ryukyubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="s-xoom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="safeliner.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sagabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sage-observability.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="saitama-resona.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="saninbank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sb-mobile.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sb-telecom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sb24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sber-bank.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sber.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sberbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sberbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sberspasibo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sbibankllc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sbishinseibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sbitravelcard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sbpvtb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sbrf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="scb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="schwab.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="schwab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="schwab.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="schwab.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="schwabassetmanagement.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="schwabcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="schwabplan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sdm.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="seb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="secure-paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="securepaypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="selkombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sevenbank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sevnb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sgcheck.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shahr-bank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shaparak.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shigagin.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shikokubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shimizubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shinhangmc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shinwabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shizuokabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shokochukin.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shonai.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shoppercentre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="shwebank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sibsoc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="simility.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="simplify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="simplifycommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sinabank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sinara.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="skytigris.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="slavbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="slbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="smartcommunitiescoalition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="smartcommunitiescoalition.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="smbc.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="smbcr-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="smbctb.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="smbfin.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="smedevelopmentbank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="smtb.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="snbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sngb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="soccerfinancier.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="socium-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbank-ipo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbank-jp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbank-robotics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbank-telecom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbank-telecom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbank.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbank.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankbb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankbb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankci.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankhawksstore.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankmobile.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankrobotics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbanktelecom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankusa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankventuresasia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="softbankworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="solid.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="solidbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sonybank.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sovcombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="spasibo.digital" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="spasibo.market" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="spasibobonus.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="spasibosb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="spasibosberbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="spbexchange.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="spvb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ssb.msk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="sslpaypal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="standardchartered.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="startpath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="stripe-terminal-local-reader.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="stripe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="stripe.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="stripe.events" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="stripe.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="stripe.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="stripecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="surugabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="svoi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="swiftbank.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="swiftbank.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="swiftcapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="swiftfinancial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="swiftfinancial.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="swiftfinancial.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-access.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-bank-app.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-bank-app.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-bank.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-calls.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-capital-funds.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-cpa.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-dengi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-finance.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-finance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-human.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-investlab.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-j.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-ofp.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-pulse.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-static-wv.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-static.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-stekovka.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-tech.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-tech.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-tech.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-technologies.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t-tolk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="t.finance" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tagbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tajimabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="taptotokyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tasteofpremium.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tatsotsbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tb-esim.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tbank-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tconf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tcsbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tdev.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tech26.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tejaratbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="thbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="thepaypalshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="theshoppingexpresslane.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="thinkorswim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tigerbbs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tigerbbs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="time-messenger.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="timerbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoff-edu.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoff-group.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoff.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoff.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoffcapital.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoffinsurance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoffinsurancefuture.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoffjournal.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinkoffmobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinsurance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tinsurancefuture.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tkbbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tmiaf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tochigibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tochka-tech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tochka.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tohobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tohoku-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tomibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="torcidadeouro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tottoribank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="toyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="toyota-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tpension.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tradingview.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="transferwise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="transstroybank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travel-tec.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelcontroller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.com.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelex.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelexae.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelexch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="travelexmoneycard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tsbnk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tsukubabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="tuncommercialbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="uab.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ubrr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ubs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="umbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="unicredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="unicreditbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="unidraw.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="united.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="uralfd.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="uralprombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="uralsib.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vaultify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vaultify.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vaultify.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vbrr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="veb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="venets-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="venmo-touch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="venmo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="venmo.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="venmo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="venmo.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vfbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa-atm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa-news.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.ao" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ag" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.dm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.kh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.kn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.lc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.vc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.vi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.gp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.ky" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.mn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.mq" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.sx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visa.tc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visabank.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visabg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visabusinessinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visacarddesignlab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visacards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visacheckout.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visacheckout.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaconciergelac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visadigital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visadigitalconcierge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visadpsonline.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaeurope.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaeurope.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaeurope.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaeurope.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaeverywhereshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visafintechfasttrack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visafulfillment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visagiftcard.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaglobalfinance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaicsdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visainfinite.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visainfinite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visainfiniteluxuryhotels.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaitalia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visakorea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaluxuryhotelcollection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaluxuryhotelcollection.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaluxuryhotelcollection.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaluxuryhotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaluxuryhotels.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visamiddleeast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visanet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visapay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visapcsdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaplatinum.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaplatinum.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visaplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visasavingsedge.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visasignature.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visasignaturehotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visasoutheasteurope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="visb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vlb100.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vlbb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vtb-direct.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vtb-grants.fut.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vtb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vtb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vtbbo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vtbglobalperspectives.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="vv1865.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="waveomoney.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="wb-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="wbrks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="webmoneyinfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="westernunion.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="wiremoneytoirelandwithxoomeasierandcheaper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="wise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="worldcurrencycard.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="www-paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="www-paypal.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="wwwpaypass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="wwwxoom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xiaohu8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn----7sbhmncai5a0arm7c1e.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn----8sbkfzespdwig.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn----8sbwjbxyd.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn--90ab2c.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn--90aifd0az.shop" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn--90aifd0azb.xn--p1acf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn--b1aechhj6bof8g5a.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn--bnq297cix3a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn--d1abkf4ap.fun" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xn--h1ao.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xoom-experience.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xoom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xoom.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xoom.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xoom.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="xoomcom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yamagatabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yamaguchibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yamanashibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yandex-bank.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yb-payment.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yokohamabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yomabank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yoobusiness.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yookassa.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="yoomoney.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ysx-mm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="zenit-card.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="zenit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="ziraatbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance"
-/ip dns static add name="standchartbank.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-finance"
-/ip dns static add name="standchartbank.tt.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-finance"
-/ip dns static add name="venmo.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-finance"
+:do { /ip dns static add name="114bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="2w.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="4c.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="4epenaxa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="53world.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="53worldsweeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="77bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="82bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="a-bank.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="abank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ablmm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="aboutschwab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="abr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="absolutbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="account-paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="account-paypal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="account-paypal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="accountpaypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="accountpaypal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="accountpaypal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="agdbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="agri-bank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="agroros.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ai-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="akbars.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="akcept.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="akibank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="akita-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="albank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="alefbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="alfa.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="alfabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="alfabank.sale" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="alfabank.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="alfadirect.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="anfutong.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="anfutong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="anfutong.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ankb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ansarbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="aozorabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="apkbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="app-pay.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="aresbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="areyoucreditwise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ashikagabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="asia-pay.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="atb.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="atomyze.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="atomyze.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="autofinancebank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="autokreditbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="avangard.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="aversbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="awabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ayabank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="babki.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bancaintesa.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bank-arzamas.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bank-credit-suisse-moscow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bank-hlynov.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bank-maskan.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bank.yandex.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bank131.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bank131.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bankermak.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bankline.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bankmellat.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bankofkazan.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bankperm.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="banksepah.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bankstavr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bankvl.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bbr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bcs-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bcs.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="becomeindex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="beibao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="beibao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="beibao.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="best2pay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bfa.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bidvestbank.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bill-safe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="billmelater.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="billmelater.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="billmelater.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bim.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bk.mufg.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="blanc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="blubank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bm-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bmi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bml.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bmwbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="boc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="boj.or.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="booking-tec.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="borderlessprepaid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bpi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bps-sberbank.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="braintreegateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="braintreegateway.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="braintreepayments.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="braintreepayments.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="braintreepayments.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="braintreepayments.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="braintreepaymentsolutions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="braintreeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="branchportal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="briantreepayments.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="briantreepayments.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="broker.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bsi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bspb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="buyfast-paysmart.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="bystrobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="capitalt.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="card.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cardsmobile.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cash2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cashify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cashify.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cashpassport.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cashpassport.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cashpassport.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cashpassport.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cashpassportglobe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cbbank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cbi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cbm.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cdn-tinkoff.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="centraluniversity.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="centrinvest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="chelindbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="chelinvest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="chibabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="chibakogyo-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="chid.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="chikubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="chugokubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cibank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cifra-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="citibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cmrbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="coalmetbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="codeseason.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="commerzbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="connaissancesfinancierespratiques.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="corporatecashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cplsb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="credit-zenit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="crediteurope.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="creditural.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="cu.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="custody.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="daiichibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="data-tscbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="databank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="day24.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="dbmoscow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="dbo-dengi.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="dcapital.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="deltacredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="depository.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="derzhava.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="deutsche-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="deutschebank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="devtools-paypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="dnsvisa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="dolyame.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="domrfbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="dvbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="edbi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="efbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="electronicsignature.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="emb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="enbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="energobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="energotransbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="enterly.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="era-invest.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="etna.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="eubluecardvisa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="evrofinance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="eximbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="experiencebillmelater.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="expobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fibank.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="filipino-music.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="finambank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="finance.ozon.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="financialsoccer.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="financialsoccer.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="findacard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="finlitsummit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="finstarbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="firstprivatebank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="firstrade.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="forabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="forshtadt.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fsmone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fsmone.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fsmone.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fukuibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fukuokabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fundpaypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fundsupermart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futu.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futu5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuau.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuesop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futufin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuhk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuhk1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuhk2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuhkapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuhn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuholdings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuniuniu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futunn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futuoa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futusg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="futustatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fututrade.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="fxcorporate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gainstech.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gazprombank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gazprombank.investments" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gazprombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gaztransbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gbank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gebank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="genbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="getbraintree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ghbi.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gmoney.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gosdolgi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gpb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gunmabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="gwktravelex.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="halvacard.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hibank24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="higobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hiroshimabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hokkoku.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hokuetsubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hokutobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hokuyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="home.bank" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="homecredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc-alternatives.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc-transactionservices.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc-zertifikate.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.bm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.co.mu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.bd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.mo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbc.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbcamanah.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbcinnovationbanking.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbcinsurance.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbcnet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbcprivatebank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbcqh.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hsbctrinkaus.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hva.im" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="hyakugo.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="i-o-u.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibamoscow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkr.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibkrguides.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ibllc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="icashpassport.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="icbcmoscow.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="idservice.inc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastcapital.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastcorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastfinancial.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastfinancial.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastgb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastgp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastgp.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifastps.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ifasttv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ikedashinsen.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="in-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="inclusivegrowthscore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ingobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="interactivebrokers.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="intercamcashpassport.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="investpay.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="isnbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="it-katok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="it-picnic.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="it-piknik.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="itb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="itiger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="itigergrowth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="itigergrowtha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="itigerup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="iwatebank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="iyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="izbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jfc.go.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jfn.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jibunbank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jira-tcsbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jivara.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="joyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jp-bank.japanpost.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jpmorgan.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="juhachibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jump.taxi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="jumpwork.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="juroku.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="k-bnk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kagobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kamkombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="karafarinbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="karmahelp.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="karta-banka-rf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kbb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kbzbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kbzpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kinki.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kitakyushubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kiyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="koronapay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="koshelek.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="koshelev-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="krakenjs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kremlinbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kubankredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kuzbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="kyotobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="lanta.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="laohu8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="lbctrl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="lbkrs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="lifestyle-tec.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="lightbridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="link.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="loanbuilder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="lockobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="login-paypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="login-paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longbridge.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longbridge.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longbridge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longbridge.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longbridge.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longbridge.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longbridgeapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longbridgehk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="longportapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="lovethiscity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mabbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="malotogo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="maritimebank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard-email.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ba" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.kw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.inc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.md" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercard.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardacademy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardadvisors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardbiz.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardbiz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardbusinessnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardcenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardcenter.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardcenterforinclusivegrowth.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardconnect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardezsavings.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardidtheftalerts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardmoments.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardrestaurant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mastercardworldwide.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="masterintelligence.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="masterpassteststore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="max-tcs.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mcb.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mcbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mcpeaceofmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mdbankpublic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="meawallet.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="meb.gov.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mebank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="metallinvestbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="metib.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mfk-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mfk-t-finance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mhcb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mhcbr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mhshosting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="miamifintechfestival.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="micb.gov.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="michinokubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mie.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="miyazakibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mizuhobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mkb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mmbbank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mmftb.gov.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mminsurance.gov.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mmtourismbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mobmyanmar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="modulbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="moex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="moneta.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="moomoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="moomooequity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="moomootrustee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mql5.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mresalat.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mspbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mtsbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mtsdengi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="multicurrencycashpassport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="musashinobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mvs-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mwdbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="my-tbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="myaccountglobalcash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="myapelsin.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mycardbenefits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="myfin.bg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="myvisaluxuryhotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mywaytopay.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="mywaytopay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="n26.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nab.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nabtravellercard.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nantobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nationalclearingcentre.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nico-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nipbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nishinipponbank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nkcbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nochubank.or.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="noosferabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="norvikbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="novikom.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="novobank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nptsibinbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ns-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nsd.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nskbl.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="nspk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="number26.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ogakikyoritsu.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="oitabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="okbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="okinawabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="onedinesfree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="orbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="otpbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pa9pal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paaypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pahabicilemezsurprizler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paily.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paily.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paipal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="parsian-bank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pavpal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paydiant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paylike.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="payment.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypa1.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypa1.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypaal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-activate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-activate.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-activate.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-apac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-apps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-biz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-brandcentral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-business.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-business.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-business.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-cardcash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-cash.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-center.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-center.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-center.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-center.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-communication.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-communications.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-communications.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-community.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-community.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-comunidad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-corp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-database.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-database.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-donations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-dynamic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-engineering.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-europe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-excelinvoicing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-exchanges.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-forward.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-galactic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-gift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-gifts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-gpplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-here.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-hrsystem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-innovationlab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-integration.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-japan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-knowledge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-labs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-latam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-learning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-login.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-login.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-login.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-login.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-luxury.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-mainstreet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-marketing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-media.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-merchantloyalty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-mobilemoney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-network.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-notice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-notify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-online.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-online.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-online.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-optimizer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-pages.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-photocard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-plaza.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-portal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-prepagata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-prepagata.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-prepaid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-profile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-proserv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-qrshopping.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-recargacelular.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-redeem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-referral.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-retail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-scoop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-search.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-secure.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-secure.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-security.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-security.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-service.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-signin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-signin.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-special.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-specialoffers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-sptam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-status.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-support.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-survey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-survey.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-team.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal-viewpoints.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypal.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalbeacon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalbenefits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalbrasil.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalcommunity.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalcommunity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalcommunity.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalcommunity.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalcorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalcredit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalcreditcard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalgivingfund.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalhere.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalhere.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalhere.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalhere.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalhere.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalhere.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypali.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalinc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalindia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalinsuranceservices.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypallabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalnet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalnet.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalnetwork.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalnetwork.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalnetwork.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalobjects.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalonline.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalonline.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalprepagata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalprepagata.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalshopping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalshopping.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalsurvey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypalx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypaly.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypass.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="paypay-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="payppal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="payypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="payzonaecom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pdncommunity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pervbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="phoenix-ca.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pieceofplastic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pikhtabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pochtabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="poidem.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="postbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pp-soc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ppaypal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pppds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="practicalbusinessskills.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="practicalmoneyskills.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="practicalmoneyskills.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="practicalmoneyskills.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="practicalmoneyskills.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="predictivetechnologies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="priceless.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="priceless.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="priceless.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelessafrica.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelessarabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelessaruba.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelessbeijing.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelessbeijing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelessbeijing.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelesshongkong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelesshonolulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelessmarketingengine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelesspick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelesssantiago.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelesssurprises.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelesssydney.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelesstoronto.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pricelesstv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="primbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="priobye.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="priovtb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="private-banking.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="prodcontest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="prvbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="psb-ocenka.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="psb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="psbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pskb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pvubank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pypl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pypl.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pypl.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="pypl.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="qmb.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="raiffeisen.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rakuten-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rb24.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rbcollect.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rbcredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rbsgate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rbsuat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rdb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="refah-bank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rencapbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rencredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="resocreditbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="resonabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rf-sim-mobile.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rncb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rncoluminis.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rosbank-auto.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rosbank-capital.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rosbank-credit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rosbank-dom.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rosbank-leasing.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rosbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rosdorbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rqbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rsb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rshb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ru.ccb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rusfinance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="rusfinancebank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ryukyubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="s-xoom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="safeliner.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sagabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sage-observability.tech" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="saitama-resona.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="saninbank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sb-mobile.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sb-telecom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sb24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sber-bank.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sber.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sberbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sberbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sberspasibo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sbibankllc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sbishinseibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sbitravelcard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sbpvtb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sbrf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="scb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="schwab.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="schwab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="schwab.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="schwab.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="schwabassetmanagement.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="schwabcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="schwabplan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sdm.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="seb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="secure-paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="securepaypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="selkombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sevenbank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sevnb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sgcheck.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shahr-bank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shaparak.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shigagin.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shikokubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shimizubank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shinhangmc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shinwabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shizuokabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shokochukin.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shonai.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shoppercentre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="shwebank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sibsoc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="simility.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="simplify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="simplifycommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sinabank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sinara.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="skytigris.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="slavbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="slbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="smartcommunitiescoalition.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="smartcommunitiescoalition.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="smbc.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="smbcr-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="smbctb.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="smbfin.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="smedevelopmentbank.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="smtb.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="snbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sngb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="soccerfinancier.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="socium-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbank-ipo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbank-jp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbank-robotics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbank-telecom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbank-telecom.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbank.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbank.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankbb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankbb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankci.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankhawksstore.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankmobile.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankrobotics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbanktelecom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankusa.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankventuresasia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="softbankworld.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="solid.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="solidbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sonybank.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sovcombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="spasibo.digital" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="spasibo.market" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="spasibobonus.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="spasibosb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="spasibosberbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="spbexchange.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="spvb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ssb.msk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="sslpaypal.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="standardchartered.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="startpath.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="stripe-terminal-local-reader.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="stripe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="stripe.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="stripe.events" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="stripe.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="stripe.network" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="stripecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="surugabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="svoi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="swiftbank.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="swiftbank.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="swiftcapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="swiftfinancial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="swiftfinancial.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="swiftfinancial.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-access.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-bank-app.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-bank-app.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-bank.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-calls.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-capital-funds.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-cpa.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-dengi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-finance.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-finance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-human.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-investlab.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-j.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-ofp.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-pulse.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-static-wv.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-static.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-stekovka.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-tech.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-tech.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-tech.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-technologies.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t-tolk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="t.finance" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tagbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tajimabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="taptotokyo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tasteofpremium.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tatsotsbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tb-esim.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tbank-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tconf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tcsbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tdev.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tech26.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tejaratbank.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="thbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="thepaypalshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="theshoppingexpresslane.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="thinkorswim.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tigerbbs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tigerbbs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="time-messenger.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="timerbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoff-edu.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoff-group.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoff.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoff.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoffcapital.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoffinsurance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoffinsurancefuture.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoffjournal.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinkoffmobile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinsurance.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tinsurancefuture.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tkbbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tmiaf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tochigibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tochka-tech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tochka.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tohobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tohoku-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tomibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="torcidadeouro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tottoribank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="toyobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="toyota-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tpension.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tradingview.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="transferwise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="transstroybank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travel-tec.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelcontroller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.bh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.com.om" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelex.qa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelexae.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelexch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="travelexmoneycard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tsbnk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tsukubabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tuncommercialbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="uab.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ubrr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ubs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="umbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="unicredit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="unicreditbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="unidraw.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="united.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="uralfd.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="uralprombank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="uralsib.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vaultify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vaultify.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vaultify.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vbrr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="veb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="venets-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="venmo-touch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="venmo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="venmo.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="venmo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="venmo.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vfbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa-atm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa-news.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.ao" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.cr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ag" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.az" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.bo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.bs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.bz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.dm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ge" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.gy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.kh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.kn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.lc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.pa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.pe" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.pr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.py" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.sv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.tt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.ua" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.vc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.vi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.com.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.gd" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.gp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.is" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.ky" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.mn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.mq" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.so" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.sx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visa.tc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visabank.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visabg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visabusinessinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visacarddesignlab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visacards.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visacheckout.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visacheckout.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaconciergelac.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visadigital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visadigitalconcierge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visadpsonline.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaeurope.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaeurope.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaeurope.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaeurope.si" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaeverywhereshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visafintechfasttrack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visafulfillment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visagiftcard.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaglobalfinance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaicsdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visainfinite.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visainfinite.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visainfiniteluxuryhotels.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaitalia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visakorea.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaluxuryhotelcollection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaluxuryhotelcollection.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaluxuryhotelcollection.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaluxuryhotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaluxuryhotels.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visamiddleeast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visanet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visapay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visapcsdirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaplatinum.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaplatinum.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visaplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visasavingsedge.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visasignature.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visasignaturehotels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visasoutheasteurope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="visb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vlb100.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vlbb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vtb-direct.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vtb-grants.fut.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vtb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vtb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vtbbo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vtbglobalperspectives.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vv1865.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="waveomoney.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="wb-bank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="wbrks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="webmoneyinfo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="westernunion.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="wiremoneytoirelandwithxoomeasierandcheaper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="wise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="worldcurrencycard.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="www-paypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="www-paypal.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="wwwpaypass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="wwwxoom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xiaohu8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn----7sbhmncai5a0arm7c1e.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn----8sbkfzespdwig.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn----8sbwjbxyd.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn--90ab2c.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn--90aifd0az.shop" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn--90aifd0azb.xn--p1acf" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn--b1aechhj6bof8g5a.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn--bnq297cix3a.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn--d1abkf4ap.fun" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xn--h1ao.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xoom-experience.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xoom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xoom.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xoom.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xoom.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="xoomcom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yamagatabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yamaguchibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yamanashibank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yandex-bank.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yb-payment.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yokohamabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yomabank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yoobusiness.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yookassa.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="yoomoney.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ysx-mm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="zenit-card.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="zenit.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="ziraatbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="standchartbank.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="standchartbank.tt.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="venmo.s3.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-finance" } on-error={}

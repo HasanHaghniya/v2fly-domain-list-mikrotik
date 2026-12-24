@@ -1,58 +1,58 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-news-ir"]
-/ip dns static add name="7sobh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="abrarnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="aftabeyazd.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="aftabnews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="alef.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="asianews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="asriran.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="bornanews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="donya-e-eqtesad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="ebtekarnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="ecobourse.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="eghtesadnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="entekhab.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="ettelaat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="fararu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="farsnews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="financialtribune.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="hamshahrionline.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="hawzahnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="ibena.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="ibna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="ilna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="imna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="ipna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="iqna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="iran-newspaper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="iraneconomist.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="irdiplomacy.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="irib.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="irna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="isna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="jamejamonline.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="kayhan.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="khabaronline.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="khabarvarzeshi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="khorasannews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="mardomsalari.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="mashreghnews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="mehrnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="newspaper.fdn.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="pana.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="parsine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="qodsna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="resalat-news.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="saat24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="shabestan.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="shana.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="sharghdaily.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="snn.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="sobhanehonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="tabnak.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="tasnimnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="tehrantimes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="tejaratnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
-/ip dns static add name="yjc.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir"
+:do { /ip dns static add name="7sobh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="abrarnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="aftabeyazd.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="aftabnews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="alef.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="asianews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="asriran.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="bornanews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="donya-e-eqtesad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="ebtekarnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="ecobourse.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="eghtesadnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="entekhab.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="ettelaat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="fararu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="farsnews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="financialtribune.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="hamshahrionline.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="hawzahnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="ibena.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="ibna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="ilna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="imna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="ipna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="iqna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="iran-newspaper.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="iraneconomist.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="irdiplomacy.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="irib.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="irna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="isna.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="jamejamonline.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="kayhan.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="khabaronline.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="khabarvarzeshi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="khorasannews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="mardomsalari.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="mashreghnews.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="mehrnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="newspaper.fdn.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="pana.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="parsine.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="qodsna.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="resalat-news.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="saat24.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="shabestan.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="shana.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="sharghdaily.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="snn.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="sobhanehonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="tabnak.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="tasnimnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="tehrantimes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="tejaratnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}
+:do { /ip dns static add name="yjc.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-news-ir" } on-error={}

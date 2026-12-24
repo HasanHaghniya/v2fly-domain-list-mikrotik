@@ -1,81 +1,81 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:microsoft-dev"]
-/ip dns static add name="adaptivecards.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="api-extractor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="apisof.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="appcenter.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="blazor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="botframework.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="codethemicrobit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="devopsassessment.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="dot.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="gamesstack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="graphengine.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="insiderdevtour.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="jwt.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microbit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftadc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftgamestack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftiotinsiderlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftreactor.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftreactor.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftreactor.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftreactor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftreactor.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftsilverlight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftsilverlight.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftsilverlight.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="microsoftsqlserver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="mmdnn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="mono-project.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="msdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="msinnovationchallenge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="mspairlift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="msropendata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="nuget.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="nugettest.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="opentranslatorstothings.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="poshtestgallery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="pwabuilder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="reactorms.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="sankie.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="sqlserveronlinux.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="timelinestoryteller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="uwpcommunitytoolkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vfsforgit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vfsforgit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="visualstudio-staging.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="visualstudio.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="visualstudio.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="visualstudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="visualstudio.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="visualstudio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vsassets.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode-unpkg.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode-webview.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vscodeedu.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="vscodeedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="xamarin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev"
-/ip dns static add name="az764295.vo.msecnd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="bingsettingssearch.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="builds.dotnet.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="default.exp-tas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="developer.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="dotnetcli.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="download.visualstudio.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="dtlgalleryint.cloudapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="packages.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="poshtestgallery.cloudapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="psg-int-centralus.cloudapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="psg-int-eastus.cloudapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="rink.hockeyapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="sundry-star-net-geo.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode-sync-insiders.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode-sync.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode.download.prss.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="vscode.search.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
-/ip dns static add name="vsmarketplacebadge.apphb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev"
+:do { /ip dns static add name="adaptivecards.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="api-extractor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="apisof.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="appcenter.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="blazor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="botframework.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="codethemicrobit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="devopsassessment.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="dot.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="gamesstack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="graphengine.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="insiderdevtour.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="jwt.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microbit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftadc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftgamestack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftiotinsiderlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftreactor.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftreactor.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftreactor.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftreactor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftreactor.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftsilverlight.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftsilverlight.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftsilverlight.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="microsoftsqlserver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="mmdnn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="mono-project.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="msdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="msinnovationchallenge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="mspairlift.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="msropendata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="nuget.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="nugettest.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="opentranslatorstothings.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="poshtestgallery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="pwabuilder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="reactorms.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="sankie.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="sqlserveronlinux.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="timelinestoryteller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="uwpcommunitytoolkit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vfsforgit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vfsforgit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="visualstudio-staging.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="visualstudio.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="visualstudio.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="visualstudio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="visualstudio.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="visualstudio.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vsassets.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode-unpkg.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode-webview.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscodeedu.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscodeedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="xamarin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="az764295.vo.msecnd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="bingsettingssearch.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="builds.dotnet.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="default.exp-tas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="developer.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="dotnetcli.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="download.visualstudio.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="dtlgalleryint.cloudapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="packages.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="poshtestgallery.cloudapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="psg-int-centralus.cloudapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="psg-int-eastus.cloudapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="rink.hockeyapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="sundry-star-net-geo.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode-sync-insiders.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode-sync.trafficmanager.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode.blob.core.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode.download.prss.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vscode.search.windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}
+:do { /ip dns static add name="vsmarketplacebadge.apphb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:microsoft-dev" } on-error={}

@@ -1,54 +1,54 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:roblox"]
-/ip dns static add name="blox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="goblocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="goblox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="gooblox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="humancoexperience.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rblx.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rblx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rblx.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rbx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rbxcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rbxinfra.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rbxlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rbxtrk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="ro-blox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roadblocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox-api.arkoselabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="roblox.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="robloxlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rowblocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="rowblox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox"
-/ip dns static add name="d1unuk07s6td74.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox"
-/ip dns static add name="d348twzf7a8p5.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox"
-/ip dns static add name="devforum-uploads.s3.dualstack.us-east-2.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox"
-/ip dns static add name="doy2mn9upadnk.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox"
-/ip dns static add name="roblox-load-generator-configuration.s3.us-east-2.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox"
-/ip dns static add name="roblox-poc.global.ssl.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox"
-/ip dns static add name="robloxcorp.s.llnwi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox"
+:do { /ip dns static add name="blox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="goblocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="goblox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="gooblox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="humancoexperience.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rblx.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rblx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rblx.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rbx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rbxcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rbxinfra.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rbxlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rbxtrk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="ro-blox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roadblocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox-api.arkoselabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.pt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.sk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="robloxlabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rowblocks.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="rowblox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="d1unuk07s6td74.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="d348twzf7a8p5.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="devforum-uploads.s3.dualstack.us-east-2.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="doy2mn9upadnk.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox-load-generator-configuration.s3.us-east-2.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="roblox-poc.global.ssl.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox" } on-error={}
+:do { /ip dns static add name="robloxcorp.s.llnwi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:roblox" } on-error={}

@@ -1,46 +1,46 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:mcdonalds"]
-/ip dns static add name="4008-517-517.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="aboutmcdonalds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="happymeal.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="happymeal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="happymeal.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="happymealdigital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcd-holdings.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdchina.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdelivery.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdelivery.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdelivery.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdelivery.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdelivery.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdelivery.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdelivery.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdelivery.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdindia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdindonesia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonalds.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonaldsapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonaldsarabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
-/ip dns static add name="mcdonaldsparties.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds"
+:do { /ip dns static add name="4008-517-517.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="aboutmcdonalds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="happymeal.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="happymeal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="happymeal.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="happymealdigital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcd-holdings.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcd.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdchina.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdelivery.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdelivery.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdelivery.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdelivery.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdelivery.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdelivery.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdelivery.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdelivery.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdindia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdindonesia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonalds.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonaldsapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonaldsarabia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}
+:do { /ip dns static add name="mcdonaldsparties.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mcdonalds" } on-error={}

@@ -1,48 +1,48 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-tech-ir"]
-/ip dns static add name="abrha.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="afranet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="arvancloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="arvancloud.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="arzex.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="asiatech.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="cafebazaar.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="cafebazaar.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="datisnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="download.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="downloadly.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="farsroid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="hiweb.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="ipnumberia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="irancell.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="iranmobile.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="iranserver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="mci.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="mihanwebhost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="mobinnet.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="myket.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="neshanmap.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="p30download.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="p30download.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="parsonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="parspack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="pazhnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="picofile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="pishgaman.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="rightel.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="sarmayex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="sarzamindownload.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="shatel.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="skyroom.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="smshooshmand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="soft98.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="softgozar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="sotoon.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="taliya.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="tci.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="uplod.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="uupload.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="yasdl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="zhaket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
-/ip dns static add name="zoomit.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir"
+:do { /ip dns static add name="abrha.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="afranet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="arvancloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="arvancloud.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="arzex.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="asiatech.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="cafebazaar.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="cafebazaar.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="datisnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="download.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="downloadly.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="farsroid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="hiweb.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="ipnumberia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="irancell.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="iranmobile.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="iranserver.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="mci.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="mihanwebhost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="mobinnet.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="myket.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="neshanmap.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="p30download.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="p30download.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="parsonline.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="parspack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="pazhnetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="picofile.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="pishgaman.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="rightel.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="sarmayex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="sarzamindownload.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="shatel.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="skyroom.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="smshooshmand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="soft98.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="softgozar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="sotoon.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="taliya.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="tci.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="uplod.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="uupload.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="yasdl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="zhaket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}
+:do { /ip dns static add name="zoomit.ir" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-tech-ir" } on-error={}

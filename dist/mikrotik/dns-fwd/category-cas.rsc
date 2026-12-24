@@ -1,253 +1,253 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:category-cas"]
-/ip dns static add name="accv.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="actalis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="actalis.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="adobe-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="affirmtrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="alphassl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="amazontrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="aoc.cat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="atos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="awstrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="buypass-ssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="buypass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="buypass.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="buypass.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="camerfirma.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="catcert.cat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="certificat2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="certinomis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="certinomis.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="certipath-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="certipath-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="certsign.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="certum.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="comodoca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="comodoca2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="comodoca3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="comodoca4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="csc3-2004-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="csc3-2004-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="csc3-2009-2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="csc3-2009-2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="csc3-2009-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="csc3-2009-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="csc3-2010-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="csc3-2010-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="cybertrust.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="cybertrust.ne.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="d-trust.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="dcocsp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digicert-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digicert-validation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digicert.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digicert.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digicert.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digicert.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digital-id.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digitalcertvalidation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="digitalid.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="e-szigno.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="e-tugra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="easy-signing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="eca-client-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="eca-client-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="eca.hinet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ecert.gov.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="enterprisessl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="entrust.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="entrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="entrust.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="entrustdatacard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evintl-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evintl-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evintl-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evintl-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evsecure-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evsecure-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evsecure-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evsecure-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="evsecure-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="firmaprofesional.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="fnmt.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="freessl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="gandi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="geotrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign-media.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsign.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="globalsigncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="godaddy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="godaddy.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="gtlsca.nat.gov.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="hackerguardian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="harica.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="hongkongpost.gov.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="identrust.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="identrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="identrust.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="incommon-rsa.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="infocert.digital" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="infocert.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="instantssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="lencr.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="letsencrypt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="letsencrypt.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="managed-pki.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="managed-pki.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="managedpki.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="managedpki.ne.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="minid.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="msocsp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="myatos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="myvodafone.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="myvodafone.com.ws" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="netlock.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="netsolssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ocsp-certum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ocsp-responder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="oemssl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="oemssl.cn.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="omniroot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="onsitecrl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="optimumssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="orgc3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="pki-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="pki-post.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="pki-posta.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="pki-poste.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="pki.goog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="pki.hinet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="pki.symantec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="positivessl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="public-trust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="publicca.hinet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="quovadisglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="rapidssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="root-signing.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="rootsigning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="secom.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="secomtrust.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="sectigo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="sectigochina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="sectigochina.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ss2.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ssl-certificate.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="sslcom.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ssp-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ssp-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ssp-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="starfieldtech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svr-wimax-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrintl-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrintl-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrintl-g3-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrintl-g3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrintl-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrintl-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-g2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-g2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-g3-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-g3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-oracle-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-oracle-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-oracle-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrsecure-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrtrial-g2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="svrtrial-g2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swissid.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swissign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swissign.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssign-group.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssign-group.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssign-group.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssign.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssign.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssign.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssign.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssigner.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssigner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssigngroup.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisssigngroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swissstick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisstsa.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="swisstsa.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="symauth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="symcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="symcd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="telekom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="telekom.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="telesec.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="thawte.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="thawte.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="thawte.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="tls.hinet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trendmicro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trust-provider.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trust-provider.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trustcor.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trustcor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trustdoc.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trustisfps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trustsign.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="trustwave.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="twca.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="usertrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="vodafone.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="vodafone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="vodafone.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="vodafone.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="vodafone.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="vodafone.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="vodafone.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="vodafoneziggo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="wisecoin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="wiseid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="wisekey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="wisekey.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ws.symantec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="wsimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="x.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="zert.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="ziggo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas"
-/ip dns static add name="cdn.globalsigncdn.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="certs-lb.apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="certs.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="clients1.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="crl-lb.apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="crl.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="crl.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="mscrl.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="ocsp.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="ocsp.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="ocsp2.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="oneocsp.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="pki-goog.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="pki.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="preprod-publicca.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="publicca.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="valid.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="valid.origin-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
-/ip dns static add name="www.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas"
+:do { /ip dns static add name="accv.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="actalis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="actalis.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="adobe-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="affirmtrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="alphassl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="amazontrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="aoc.cat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="atos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="awstrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="buypass-ssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="buypass.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="buypass.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="buypass.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="camerfirma.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="catcert.cat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certificat2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certinomis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certinomis.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certipath-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certipath-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certsign.ro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certum.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="comodoca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="comodoca2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="comodoca3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="comodoca4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="csc3-2004-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="csc3-2004-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="csc3-2009-2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="csc3-2009-2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="csc3-2009-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="csc3-2009-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="csc3-2010-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="csc3-2010-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="cybertrust.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="cybertrust.ne.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="d-trust.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="dcocsp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digicert-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digicert-validation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digicert.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digicert.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digicert.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digicert.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digital-id.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digitalcertvalidation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="digitalid.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="e-szigno.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="e-tugra.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="easy-signing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="eca-client-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="eca-client-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="eca.hinet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ecert.gov.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="enterprisessl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="entrust.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="entrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="entrust.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="entrustdatacard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evintl-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evintl-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evintl-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evintl-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evsecure-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evsecure-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evsecure-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evsecure-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="evsecure-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="firmaprofesional.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="fnmt.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="freessl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="gandi.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="geotrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign-media.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsign.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="globalsigncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="godaddy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="godaddy.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="gtlsca.nat.gov.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="hackerguardian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="harica.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="hongkongpost.gov.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="identrust.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="identrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="identrust.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="incommon-rsa.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="infocert.digital" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="infocert.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="instantssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="lencr.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="letsencrypt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="letsencrypt.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="managed-pki.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="managed-pki.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="managedpki.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="managedpki.ne.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="minid.no" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="msocsp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="myatos.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="myvodafone.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="myvodafone.com.ws" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="netlock.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="netsolssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ocsp-certum.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ocsp-responder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="oemssl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="oemssl.cn.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="omniroot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="onsitecrl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="optimumssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="orgc3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki-post.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki-posta.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki-poste.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki.goog" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki.hinet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki.symantec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="positivessl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="public-trust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="publicca.hinet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="quovadisglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="rapidssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="root-signing.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="rootsigning.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="secom.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="secomtrust.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="sectigo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="sectigochina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="sectigochina.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ss2.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ssl-certificate.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ssl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="sslcom.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ssp-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ssp-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ssp-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="starfieldtech.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svr-wimax-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrintl-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrintl-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrintl-g3-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrintl-g3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrintl-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrintl-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-g2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-g2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-g3-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-g3-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-oracle-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-oracle-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-oracle-ocsp.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-t1-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrsecure-t1-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrtrial-g2-aia.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="svrtrial-g2-crl.verisign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swissid.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swissign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swissign.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssign-group.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssign-group.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssign-group.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssign.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssign.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssign.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssign.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssign.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssigner.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssigner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssigngroup.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisssigngroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swissstick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisstsa.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="swisstsa.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="symauth.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="symcb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="symcd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="telekom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="telekom.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="telesec.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="thawte.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="thawte.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="thawte.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="tls.hinet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trendmicro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trust-provider.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trust-provider.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trustcor.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trustcor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trustdoc.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trustisfps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trustsign.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="trustwave.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="twca.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="usertrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="vodafone.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="vodafone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="vodafone.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="vodafone.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="vodafone.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="vodafone.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="vodafone.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="vodafoneziggo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="wisecoin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="wiseid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="wisekey.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="wisekey.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ws.symantec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="wsimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="x.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="zert.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ziggo.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="cdn.globalsigncdn.com.cdn.cloudflare.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certs-lb.apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="certs.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="clients1.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="crl-lb.apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="crl.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="crl.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="mscrl.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ocsp.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ocsp.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="ocsp2.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="oneocsp.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki-goog.l.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="pki.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="preprod-publicca.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="publicca.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="valid.apple.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="valid.origin-apple.com.akadns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}
+:do { /ip dns static add name="www.microsoft.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-cas" } on-error={}

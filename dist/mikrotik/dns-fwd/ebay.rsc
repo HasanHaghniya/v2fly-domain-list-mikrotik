@@ -1,366 +1,366 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:ebay"]
-/ip dns static add name="21centuryaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="4ebaytraders.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="achievementanalytics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="adcommerce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="adcommerce.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="appforebay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="appsonebay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="asebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="automobile.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="baazee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="bidbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="bidorbuyindia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="billpoint.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="billpoint.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="billpoint.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="billpoint.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="billpointnewzealand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="blogebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="bookclubcorner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="builtfromebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="buyitnow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="buyitnow.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="buyitnow.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="buyitnow.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="buyitnowshop.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="cafr.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="carebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="cargigileads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="cdn-terapeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="cebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="collective99.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="commerceos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="connectcommerce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="connectcommerce.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="connectcommerce.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="connectcommerce.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="connectcommerce.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="connectedcommerce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="connectedcommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="connectedcommerce.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="crececonebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="creditcardsbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="cyber-bay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="cyber-bay.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="cyber-bay.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="cyber-bay.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="dba.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="dealbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="dealtime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="didce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="douya.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="dreamtoplay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="e-bay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="e-bay.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="e-bay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="eachpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="eachpay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebahy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-authenticate.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-confirm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-course.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-cz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-delivery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-discoveries.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-fashion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-inc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-inc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-sales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-stories.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-vacation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.mn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.yn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay.zj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay25.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay68.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayads.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayadvertising.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayadvertising.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayanunsios.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayauction.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayauthenticate.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaybags.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaybank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaybenefits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayboutique.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayca.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycafe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycareers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycbt.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaychina.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifieds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifieds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifieds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifieds.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifieds.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifieds.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifiedsgroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifiedsgroup.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifiedsgroup.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclassifies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycoins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycommercenetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaycourse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaydesc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaydesc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaydlassifieds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaydns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaydts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayeletro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayenterprise.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayenterprise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayenterprise.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayenterprise.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayenterprise.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayenterprise.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayetc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayexpress.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayfashion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayfashion.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayforcharity.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayforeclosure.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayfrance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayglobalshipping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaygroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayhabit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayheels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayhots.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayinc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayinc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayinc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayincconnectedcommerce.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayinkblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayinternetsalestax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayjewelry.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayjob.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaylisting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaylocal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaylocationsdevacances.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymainstreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymarketplace.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymotors.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymotors.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymotors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymotors.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymotors.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaymotorsblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaynow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaynyc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayoncampus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayopen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayopensource.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayopensource.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaypakistan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaypark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayparts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaypedia.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaypedia.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayprivacycenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayqq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayrtm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayseller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayshoesstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayshop111.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayshopping.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayshopping.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayshopping.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaysocial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaysocial.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaysoho.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaysohos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaystatic.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaystatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaystore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaystore77.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaystores.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaystyle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaysweden.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaytechblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaytopratedseller.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaytrading.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaytradingassistant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebaytv.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayuae.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayvakantiehuizen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayvalet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayvietnam.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayworlds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebayy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="edisebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="eebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="epinions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="eu-consumer-empowerment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="expertmaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="fairmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="fragrancebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="francemail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="gittigidiyor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="gittigidiyorsikayet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="gumtree.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="half.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="half.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="half.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="halfcanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="halfjapan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="handbagsoutletebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="iebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="irribay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="itsbetterwhenyouwinit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="jijiji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kiji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijii.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijij.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijiji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijijiauto.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijijiautos.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijijidns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijijidns.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijijiforbusiness.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijijii.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijijiraps.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="kijjiji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="liketwice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="listinganalytics.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="liveauction.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="marketexecutive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="milofetch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="mobile.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="mobileinternational.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="mobileinternational.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="musicbay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="myconstructionworld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="myebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="nebay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="nexcat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="nexpart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="nexpart.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="paisapay.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="paisapay.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="paisapay.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="premobay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="privatemarketplaces.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="privatemarketplaces.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="prostores.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="prostores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="prostores.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="q10.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="qoo10.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="renchead.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="rethink.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="shopibay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="shoping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="sourcingforebay.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="sourcingforebay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="sourcingforebay.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="speybay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="storesense.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="svpply.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="tearapeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="telebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="telesell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="terapeack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="terapeak.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="terapeak.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="terapeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="terapeak.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="terapeak.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="terapeak.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="teraperk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="terrapeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="texttobuy.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="thebayuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="theebayshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="theopportunityproject.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="towerauction.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="vendu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="watch-ebay.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="weareebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="whisolutions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="wrenchead.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="wwwdecide.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="wwwebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="wwwebay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="wwwwebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xindelu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--3et96bj49ahpq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--4vq475g.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--4vq477m.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--7hv594h.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--7hvy28f.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--hb4aw0g.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--q41am8x.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--qoq462m.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--tkry91n.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--ubt498knmf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--xsq421m.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--xsq605n.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--xsq959n.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xn--yf1at58a.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="xxbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="yibei.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay"
-/ip dns static add name="ebay-25-assets.s3-us-west-1.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ebay"
+:do { /ip dns static add name="21centuryaccess.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="4ebaytraders.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="achievementanalytics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="adcommerce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="adcommerce.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="appforebay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="appsonebay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="asebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="automobile.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="baazee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="bidbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="bidorbuyindia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="billpoint.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="billpoint.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="billpoint.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="billpoint.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="billpointnewzealand.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="blogebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="bookclubcorner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="builtfromebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="buyitnow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="buyitnow.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="buyitnow.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="buyitnow.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="buyitnowshop.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="cafr.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="carebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="cargigileads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="cdn-terapeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="cebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="collective99.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="commerceos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="connectcommerce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="connectcommerce.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="connectcommerce.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="connectcommerce.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="connectcommerce.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="connectedcommerce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="connectedcommerce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="connectedcommerce.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="crececonebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="creditcardsbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="cyber-bay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="cyber-bay.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="cyber-bay.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="cyber-bay.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="dba.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="dealbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="dealtime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="didce.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="douya.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="dreamtoplay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="e-bay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="e-bay.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="e-bay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="eachpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="eachpay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebahy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-authenticate.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-confirm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-course.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-cz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-delivery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-discoveries.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-fashion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-inc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-inc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-inc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-online.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-sales.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-stories.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-vacation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.at" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.ch" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.co.ve" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.ar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.mt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.my" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.com.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.mn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.ph" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.pk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.yn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay.zj.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay25.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay68.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayads.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayadvertising.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayadvertising.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayanunsios.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayauction.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayaustralia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayauthenticate.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaybags.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaybank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaybenefits.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayboutique.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayca.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayca.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycafe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycareers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycbt.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaychina.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifieds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifieds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifieds.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifieds.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifieds.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifieds.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifiedsgroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifiedsgroup.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifiedsgroup.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclassifies.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycoins.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycommercenetwork.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaycourse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayde.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaydesc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaydesc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaydlassifieds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaydns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaydts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayedu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayeletro.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayenterprise.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayenterprise.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayenterprise.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayenterprise.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayenterprise.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayenterprise.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayetc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayexpress.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayfashion.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayfashion.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayforcharity.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayforeclosure.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayfrance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayglobalshipping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaygroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayhabit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayheels.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayhots.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayinc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayinc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayinc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayincconnectedcommerce.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayinkblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayinternetsalestax.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayjewelry.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayjob.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaylisting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaylocal.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaylocationsdevacances.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymainstreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymarketplace.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymotors.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymotors.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymotors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymotors.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymotors.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaymotorsblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaynow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaynyc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayon.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayoncampus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayopen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayopensource.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayopensource.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaypakistan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaypark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayparts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaypedia.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaypedia.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayprivacycenter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayqq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayradio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayrtm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayseller.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayshoesstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayshop111.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayshopping.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayshopping.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayshopping.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaysocial.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaysocial.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaysoho.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaysohos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaystatic.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaystatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaystore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaystore77.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaystores.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaystyle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaysweden.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaytechblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaytopratedseller.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaytrading.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaytradingassistant.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebaytv.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayuae.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayvakantiehuizen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayvalet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayvietnam.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayworlds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebayy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="edisebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="eebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="epinions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="eu-consumer-empowerment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="expertmaker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="fairmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="fragrancebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="francemail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="gittigidiyor.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="gittigidiyorsikayet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="gumtree.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="half.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="half.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="half.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="halfcanada.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="halfjapan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="handbagsoutletebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="iebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="irribay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="itsbetterwhenyouwinit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="jijiji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kiji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijii.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijij.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijiji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijijiauto.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijijiautos.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijijidns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijijidns.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijijiforbusiness.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijijii.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijijiraps.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="kijjiji.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="liketwice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="listinganalytics.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="liveauction.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="marketexecutive.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="milofetch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="mobile.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="mobileinternational.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="mobileinternational.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="musicbay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="myconstructionworld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="myebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="nebay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="nexcat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="nexpart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="nexpart.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="paisapay.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="paisapay.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="paisapay.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="premobay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="privatemarketplaces.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="privatemarketplaces.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="prostores.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="prostores.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="prostores.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="q10.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="qoo10.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="renchead.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="rethink.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="shopibay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="shoping.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="sourcingforebay.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="sourcingforebay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="sourcingforebay.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="speybay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="storesense.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="svpply.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="tearapeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="telebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="telesell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="terapeack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="terapeak.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="terapeak.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="terapeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="terapeak.com.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="terapeak.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="terapeak.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="teraperk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="terrapeak.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="texttobuy.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="thebayuk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="theebayshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="theopportunityproject.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="towerauction.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="vendu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="watch-ebay.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="weareebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="whisolutions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="wrenchead.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="wwwdecide.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="wwwebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="wwwebay.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="wwwwebay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xindelu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--3et96bj49ahpq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--4vq475g.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--4vq477m.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--7hv594h.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--7hvy28f.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--hb4aw0g.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--q41am8x.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--qoq462m.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--tkry91n.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--ubt498knmf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--xsq421m.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--xsq605n.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--xsq959n.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xn--yf1at58a.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="xxbay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="yibei.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ebay" } on-error={}
+:do { /ip dns static add name="ebay-25-assets.s3-us-west-1.amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:ebay" } on-error={}

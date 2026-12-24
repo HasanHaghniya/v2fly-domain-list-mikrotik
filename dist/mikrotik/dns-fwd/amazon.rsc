@@ -1,230 +1,230 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:amazon"]
-/ip dns static add name="a2z.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="a2z.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aboutamazon.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="acmvalidations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="acmvalidationsaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aesworkshops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aiv-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="alexa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="alexafund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="alexafund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amaaozn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon-adsystem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon-fashions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon-jp-recruiting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon-lantern.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon-launchpad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.com.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.jobs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.red" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazon.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonalexavoxcon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonauthorinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws-china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonaws.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonbusiness.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonbusiness.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonbusiness.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonbusinessblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonchoice.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonchoice.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonchoices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonchoices.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazoncognito.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazondevicesupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonfctours.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonianblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonimages.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazoninspire.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazoninspire.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonlaunchpad.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonlaunchpad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonlaunchpad.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonlending.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonliterarypartnership.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonlumberyard.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonnow.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonnow.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonpay.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonprimevideo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonprimevideo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonprimevideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonsdi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonses.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonstudiosguilds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazontrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonvideo.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonvideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonvideodirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonwebservices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonwebservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonwebservices.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonworkdocs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonworkdocs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amazonworkdocs.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amplifyapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amplifyframework.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzn.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzn.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzndns-cn.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzndns-cn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzndns-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzndns-cn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzndns.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzndns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzndns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amzndns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="amznl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="asfiovnxocqpcry.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="assoc-amazon.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="associates-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="audible.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aws-border.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aws-icp-domain-manager.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aws-iot-hackathon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="aws.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsapprunner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsapps.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsapps.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsautopilot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsautoscaling.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsbraket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awscommandlineinterface.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsedstart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awseducate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awseducate.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awseducate.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsglobalaccelerator.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsloft-johannesburg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsloft-stockholm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awssecworkshops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsstatic.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awsthinkbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awstrack.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awstrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="awswaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="boxofficemojo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="cdkworkshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="cloudfront-cn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="cloudfront-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="cloudfront.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="cloudfront.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="containersonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="createspace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="elasticbeanstalk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="gameon-masters.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="gdansk-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="images-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="imdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="imdb.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindle.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleoasis.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleoasis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleoasis.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleoasis.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleoasis.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleoasis.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleoasis.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleoasisnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="kindleproject.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="media-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="media-imdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="nwcdcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="nwcdcloud.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="nwcddns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="nwcdinfosec.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="prime-video.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="primeday.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="primeday.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="primeday.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="primevideo.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="primevideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="primevideo.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="primevideo.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="primevideo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="pv-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="route53.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="sagemaker.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="seattlespheres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="serving-sys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="siege-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="ss2.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="ssl-images-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="thinkboxsoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="ueberamazon.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="wfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="wholecitiesfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="wholefoods.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="wholefoodsmarket.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="wholefoodsmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="wholekidsfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="wholeplanetfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="yamaxun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="yamaxun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
-/ip dns static add name="z.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon"
+:do { /ip dns static add name="a2z.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="a2z.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aboutamazon.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="acmvalidations.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="acmvalidationsaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aesworkshops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aiv-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="alexa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="alexafund.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="alexafund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amaaozn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon-adsystem.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon-fashions.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon-jp-recruiting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon-lantern.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon-launchpad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.cl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.co.za" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.com.au" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.com.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.com.mx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.com.ng" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.com.tr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.eg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.jobs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.red" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.sa" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazon.sg" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonalexavoxcon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonauthorinsights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws-china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonaws.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonbusiness.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonbusiness.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonbusiness.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonbusinessblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonchoice.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonchoice.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonchoices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonchoices.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazoncognito.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazondevicesupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonfctours.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonianblog.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonimages.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazoninspire.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazoninspire.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonlaunchpad.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonlaunchpad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonlaunchpad.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonlending.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonliterarypartnership.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonlumberyard.wang" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonnow.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonnow.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonpay.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonprimevideo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonprimevideo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonprimevideos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonsdi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonses.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonstudiosguilds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazontrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonvideo.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonvideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonvideodirect.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonwebservices.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonwebservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonwebservices.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonworkdocs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonworkdocs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amazonworkdocs.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amplifyapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amplifyframework.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzn.asia" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzn.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzndns-cn.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzndns-cn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzndns-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzndns-cn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzndns.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzndns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzndns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amzndns.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="amznl.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="asfiovnxocqpcry.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="assoc-amazon.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="associates-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="audible.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aws-border.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aws-icp-domain-manager.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aws-iot-hackathon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="aws.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsapprunner.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsapps.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsapps.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsautopilot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsautoscaling.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsbraket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awscommandlineinterface.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsedstart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awseducate.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awseducate.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awseducate.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsglobalaccelerator.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsloft-johannesburg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsloft-stockholm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awssecworkshops.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsstatic.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awsthinkbox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awstrack.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awstrust.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="awswaf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="boxofficemojo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="cdkworkshop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="cloudfront-cn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="cloudfront-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="cloudfront.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="cloudfront.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="containersonaws.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="createspace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="elasticbeanstalk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="gameon-masters.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="gdansk-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="images-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="imdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="imdb.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.fr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindle.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleoasis.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleoasis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleoasis.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleoasis.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleoasis.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleoasis.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleoasis.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleoasisnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="kindleproject.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="media-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="media-imdb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="nwcdcloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="nwcdcloud.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="nwcddns.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="nwcdinfosec.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="prime-video.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="primeday.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="primeday.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="primeday.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="primevideo.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="primevideo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="primevideo.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="primevideo.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="primevideo.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="pv-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="route53.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="sagemaker.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="seattlespheres.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="serving-sys.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="siege-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="ss2.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="ssl-images-amazon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="thinkboxsoftware.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="ueberamazon.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="wfm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="wholecitiesfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="wholefoods.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="wholefoodsmarket.co.uk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="wholefoodsmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="wholekidsfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="wholeplanetfoundation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="yamaxun.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="yamaxun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}
+:do { /ip dns static add name="z.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:amazon" } on-error={}

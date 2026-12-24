@@ -1,49 +1,49 @@
 :global v2flyDns; :if ([:typeof $v2flyDns] = "nothing") do={ :set v2flyDns "1.0.0.1" }
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:binance"]
-/ip dns static add name="binance.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.charity" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binance.vision" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binanceapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancecnt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancefuture.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binanceru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.ink" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.kim" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="binancezh.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="bmwweb.solutions" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="bnappweb.black" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="bnbchain.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="bnbstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="bntrace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="bsappapi.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="bsappapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="bscdnweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="nftstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="saasexch.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="saasexch.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="saasexch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="saasexch.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="saasexch.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance"
-/ip dns static add name="zftksc.cdn-settings.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:binance"
-/ip dns static add name="zftksc.launches.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:binance"
+:do { /ip dns static add name="binance.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.charity" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binance.vision" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binanceapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancecnt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancefuture.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binanceru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.be" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.biz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.ink" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.kim" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.mobi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="binancezh.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="bmwweb.solutions" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="bnappweb.black" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="bnbchain.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="bnbstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="bntrace.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="bsappapi.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="bsappapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="bscdnweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="nftstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="saasexch.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="saasexch.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="saasexch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="saasexch.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="saasexch.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="zftksc.cdn-settings.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:binance" } on-error={}
+:do { /ip dns static add name="zftksc.launches.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:binance" } on-error={}
