@@ -1,2 +1,4 @@
 0.0.0.0 geetest.com
 0.0.0.0 geetest.datasink.sensorsdata.cn
+0.0.0.0 geevisit.com
+0.0.0.0 gsensebot.com

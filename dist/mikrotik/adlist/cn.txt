@@ -3149,6 +3149,7 @@
 0.0.0.0 geektool.top
 0.0.0.0 geely.com
 0.0.0.0 geetest.com
+0.0.0.0 geevisit.com
 0.0.0.0 gefund.com.cn
 0.0.0.0 gei6.com
 0.0.0.0 geilicdn.com
@@ -3285,6 +3286,7 @@
 0.0.0.0 gsadds.com
 0.0.0.0 gsctyiptv.cn
 0.0.0.0 gseen.com
+0.0.0.0 gsensebot.com
 0.0.0.0 gsgh.cn
 0.0.0.0 gsjtyiptv.cn
 0.0.0.0 gslbdns.com

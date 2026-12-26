@@ -3146,6 +3146,7 @@
 :do { /ip dns static add name="geektool.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="geely.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="geetest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
+:do { /ip dns static add name="geevisit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="gefund.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="gei6.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="geilicdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
@@ -3282,6 +3283,7 @@
 :do { /ip dns static add name="gsadds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="gsctyiptv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="gseen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
+:do { /ip dns static add name="gsensebot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="gsgh.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="gsjtyiptv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
 :do { /ip dns static add name="gslbdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-cn" } on-error={}
