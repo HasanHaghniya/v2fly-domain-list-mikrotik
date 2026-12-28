@@ -7,6 +7,7 @@
 0.0.0.0 mel.fm
 0.0.0.0 melfm.ru
 0.0.0.0 obr03.ru
+0.0.0.0 omgtu.ru
 0.0.0.0 pishi-pravilno.ru
 0.0.0.0 pravilno-pishem.ru
 0.0.0.0 setevoygorodkrasnodar.ru

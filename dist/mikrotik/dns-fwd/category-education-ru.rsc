@@ -10,6 +10,7 @@
 :do { /ip dns static add name="mel.fm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-ru" } on-error={}
 :do { /ip dns static add name="melfm.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-ru" } on-error={}
 :do { /ip dns static add name="obr03.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-ru" } on-error={}
+:do { /ip dns static add name="omgtu.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-ru" } on-error={}
 :do { /ip dns static add name="pishi-pravilno.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-ru" } on-error={}
 :do { /ip dns static add name="pravilno-pishem.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-ru" } on-error={}
 :do { /ip dns static add name="setevoygorodkrasnodar.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-education-ru" } on-error={}

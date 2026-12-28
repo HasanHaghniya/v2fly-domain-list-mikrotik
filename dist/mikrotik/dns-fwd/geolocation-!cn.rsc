@@ -23774,11 +23774,16 @@
 :do { /ip dns static add name="youtube.co.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.il" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.co.it" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.ke" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.ma" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.co.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.co.ni" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.co.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.nz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.co.rs" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.th" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.tz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.co.ug" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -23796,6 +23801,7 @@
 :do { /ip dns static add name="youtube.com.br" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.by" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.com.cy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.do" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -23809,6 +23815,7 @@
 :do { /ip dns static add name="youtube.com.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.jm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.jo" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.com.kh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.kw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.lb" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.com.lv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -23841,6 +23848,7 @@
 :do { /ip dns static add name="youtube.cz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.dk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.ec" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.ee" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.es" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.fi" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -23849,8 +23857,10 @@
 :do { /ip dns static add name="youtube.gr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.gt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.hn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.hr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.hu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.id" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.ie" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.iq" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -23861,6 +23871,7 @@
 :do { /ip dns static add name="youtube.kr" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.kz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.la" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtube.li" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.lk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.lt" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.lu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -23902,6 +23913,7 @@
 :do { /ip dns static add name="youtube.ug" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.uy" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtube.vn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtubebrandcast.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtubecisco.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtubeeducation.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtubefanfest.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -23914,6 +23926,8 @@
 :do { /ip dns static add name="youtubego.in" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtubekids.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youtubemobilesupport.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtubemusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="youtubetv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youwuss.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youx.xxx" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="youyu.services" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}

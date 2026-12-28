@@ -178,6 +178,7 @@
 :do { /ip dns static add name="sider.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="sora.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="spicywriter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
+:do { /ip dns static add name="stitch.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="stitch.withgoogle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="suno.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="suno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
@@ -252,5 +253,6 @@
 :do { /ip dns static add name="production-openaicom-storage.azureedge.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="robinfrontend-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="servd-anthropic-website.b-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-chat-!cn" } on-error={}
+:do { /ip dns static add name="stitch.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="webchannel-alkalimakersuite-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="webchannel-alkalimakersuite-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ai-chat-!cn" } on-error={}

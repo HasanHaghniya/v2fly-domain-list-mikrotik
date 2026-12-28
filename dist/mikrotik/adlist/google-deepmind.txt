@@ -56,6 +56,8 @@
 0.0.0.0 opal.google.com
 0.0.0.0 proactivebackend-pa.googleapis.com
 0.0.0.0 robinfrontend-pa.googleapis.com
+0.0.0.0 stitch.google.com
+0.0.0.0 stitch.googleapis.com
 0.0.0.0 stitch.withgoogle.com
 0.0.0.0 webchannel-alkalimakersuite-pa.clients.google.com
 0.0.0.0 webchannel-alkalimakersuite-pa.clients6.google.com

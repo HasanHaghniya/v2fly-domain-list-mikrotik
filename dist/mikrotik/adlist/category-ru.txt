@@ -1112,6 +1112,7 @@
 0.0.0.0 okolo.app
 0.0.0.0 oktadm.ru
 0.0.0.0 oktech.ru
+0.0.0.0 omgtu.ru
 0.0.0.0 omsk.ru
 0.0.0.0 omskportal.ru
 0.0.0.0 on-media.ru

@@ -715,11 +715,16 @@
 0.0.0.0 youtube.co.id
 0.0.0.0 youtube.co.il
 0.0.0.0 youtube.co.in
+0.0.0.0 youtube.co.it
 0.0.0.0 youtube.co.jp
 0.0.0.0 youtube.co.ke
 0.0.0.0 youtube.co.kr
 0.0.0.0 youtube.co.ma
+0.0.0.0 youtube.co.me
+0.0.0.0 youtube.co.ni
+0.0.0.0 youtube.co.nl
 0.0.0.0 youtube.co.nz
+0.0.0.0 youtube.co.rs
 0.0.0.0 youtube.co.th
 0.0.0.0 youtube.co.tz
 0.0.0.0 youtube.co.ug
@@ -737,6 +742,7 @@
 0.0.0.0 youtube.com.br
 0.0.0.0 youtube.com.by
 0.0.0.0 youtube.com.co
+0.0.0.0 youtube.com.cy
 0.0.0.0 youtube.com.do
 0.0.0.0 youtube.com.ec
 0.0.0.0 youtube.com.ee
@@ -750,6 +756,7 @@
 0.0.0.0 youtube.com.hr
 0.0.0.0 youtube.com.jm
 0.0.0.0 youtube.com.jo
+0.0.0.0 youtube.com.kh
 0.0.0.0 youtube.com.kw
 0.0.0.0 youtube.com.lb
 0.0.0.0 youtube.com.lv
@@ -782,6 +789,7 @@
 0.0.0.0 youtube.cz
 0.0.0.0 youtube.de
 0.0.0.0 youtube.dk
+0.0.0.0 youtube.ec
 0.0.0.0 youtube.ee
 0.0.0.0 youtube.es
 0.0.0.0 youtube.fi
@@ -790,8 +798,10 @@
 0.0.0.0 youtube.gr
 0.0.0.0 youtube.gt
 0.0.0.0 youtube.hk
+0.0.0.0 youtube.hn
 0.0.0.0 youtube.hr
 0.0.0.0 youtube.hu
+0.0.0.0 youtube.id
 0.0.0.0 youtube.ie
 0.0.0.0 youtube.in
 0.0.0.0 youtube.iq
@@ -802,6 +812,7 @@
 0.0.0.0 youtube.kr
 0.0.0.0 youtube.kz
 0.0.0.0 youtube.la
+0.0.0.0 youtube.li
 0.0.0.0 youtube.lk
 0.0.0.0 youtube.lt
 0.0.0.0 youtube.lu
@@ -843,6 +854,7 @@
 0.0.0.0 youtube.ug
 0.0.0.0 youtube.uy
 0.0.0.0 youtube.vn
+0.0.0.0 youtubebrandcast.com
 0.0.0.0 youtubeeducation.com
 0.0.0.0 youtubefanfest.com
 0.0.0.0 youtubegaming.com
@@ -854,6 +866,8 @@
 0.0.0.0 youtubego.in
 0.0.0.0 youtubekids.com
 0.0.0.0 youtubemobilesupport.com
+0.0.0.0 youtubemusic.com
+0.0.0.0 youtubetv.com
 0.0.0.0 yt.be
 0.0.0.0 ytimg.com
 0.0.0.0 zukunftswerkstatt.de

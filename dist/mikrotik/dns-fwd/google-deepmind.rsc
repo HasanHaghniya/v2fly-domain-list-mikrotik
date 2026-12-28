@@ -30,6 +30,7 @@
 :do { /ip dns static add name="notebooklm.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="opal.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="opal.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-deepmind" } on-error={}
+:do { /ip dns static add name="stitch.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="stitch.withgoogle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="aicode.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="aicode.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-deepmind" } on-error={}
@@ -60,5 +61,6 @@
 :do { /ip dns static add name="notebooklm.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="proactivebackend-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="robinfrontend-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-deepmind" } on-error={}
+:do { /ip dns static add name="stitch.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="webchannel-alkalimakersuite-pa.clients.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-deepmind" } on-error={}
 :do { /ip dns static add name="webchannel-alkalimakersuite-pa.clients6.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:google-deepmind" } on-error={}

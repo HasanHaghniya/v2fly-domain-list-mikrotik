@@ -1113,6 +1113,7 @@
 :do { /ip dns static add name="okolo.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="oktadm.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="oktech.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
+:do { /ip dns static add name="omgtu.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="omsk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="omskportal.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="on-media.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
