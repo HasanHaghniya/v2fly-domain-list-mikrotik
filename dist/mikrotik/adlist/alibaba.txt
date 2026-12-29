@@ -134,6 +134,7 @@
 0.0.0.0 cheng.xin
 0.0.0.0 cloudeagle.cn
 0.0.0.0 cn-beijing.aliyuncs.com
+0.0.0.0 cn-beijing.maas.aliyuncs.com
 0.0.0.0 cn-chengdu.aliyuncs.com
 0.0.0.0 cn-guangzhou.aliyuncs.com
 0.0.0.0 cn-hangzhou.aliyuncs.com
@@ -143,6 +144,7 @@
 0.0.0.0 cueme.cn
 0.0.0.0 damai.cn
 0.0.0.0 danniao.com
+0.0.0.0 dashscope.aliyuncs.com
 0.0.0.0 dayu.com
 0.0.0.0 ddurl.to
 0.0.0.0 dfkhgj.com

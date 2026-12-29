@@ -219,7 +219,9 @@
 0.0.0.0 cache666.com
 0.0.0.0 capcut.cn
 0.0.0.0 capcut.com
+0.0.0.0 capcutapi.com
 0.0.0.0 capcutcdn-us.com
+0.0.0.0 capcutstatic.com
 0.0.0.0 cdnbuild.com
 0.0.0.0 cdnbuild.net
 0.0.0.0 cdndns1.com
@@ -269,6 +271,7 @@
 0.0.0.0 dongchediapp.com
 0.0.0.0 doubao-dev.com
 0.0.0.0 doubao.com
+0.0.0.0 doubao.link
 0.0.0.0 doubaoapps.com
 0.0.0.0 doubaocdn.com
 0.0.0.0 doubo03.com

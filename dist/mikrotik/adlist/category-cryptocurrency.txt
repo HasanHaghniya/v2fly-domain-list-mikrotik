@@ -172,6 +172,7 @@
 0.0.0.0 mexc.com
 0.0.0.0 mexcsensors.com
 0.0.0.0 mytokenapi.com
+0.0.0.0 nano.org
 0.0.0.0 nexo.com
 0.0.0.0 nexo.io
 0.0.0.0 nftstatic.com

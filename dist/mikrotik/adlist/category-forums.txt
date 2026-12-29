@@ -105,6 +105,7 @@
 0.0.0.0 spacebattles.com
 0.0.0.0 v2ex.co
 0.0.0.0 v2ex.com
+0.0.0.0 v2ex.pro
 0.0.0.0 www.quora.com.cdn.cloudflare.net
 0.0.0.0 xda-cdn.com
 0.0.0.0 xda-developers.com

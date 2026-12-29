@@ -8,4 +8,5 @@
 :do { /ip dns static add name="hoyolab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hoyoverse" } on-error={}
 :do { /ip dns static add name="hoyoverse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hoyoverse" } on-error={}
 :do { /ip dns static add name="n0vadesktop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hoyoverse" } on-error={}
+:do { /ip dns static add name="starrails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hoyoverse" } on-error={}
 :do { /ip dns static add name="zenlesszonezero.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hoyoverse" } on-error={}

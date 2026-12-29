@@ -18,6 +18,7 @@
 0.0.0.0 mihoyomall.com
 0.0.0.0 miyoushe.com
 0.0.0.0 n0vadesktop.com
+0.0.0.0 starrails.com
 0.0.0.0 themisweeps.com
 0.0.0.0 yuanshen.com
 0.0.0.0 zenlesszonezero.com

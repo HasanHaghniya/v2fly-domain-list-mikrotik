@@ -1,0 +1,11 @@
+0.0.0.0 roborock.cn
+0.0.0.0 roborock.com
+0.0.0.0 roborock.com.ru
+0.0.0.0 roborock.com.tw
+0.0.0.0 roborock.com.ua
+0.0.0.0 roborock.jp
+0.0.0.0 roborock.sg
+0.0.0.0 roborock.tw
+0.0.0.0 rockrobo.cn
+0.0.0.0 rockrobo.com
+0.0.0.0 rockrobo.net

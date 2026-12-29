@@ -3,6 +3,8 @@
 /ip dns static remove [find comment="v2fly:category-forums-ru"]
 :do { /ip dns static add name="dtf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums-ru" } on-error={}
 :do { /ip dns static add name="joyreactor.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums-ru" } on-error={}
+:do { /ip dns static add name="li.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums-ru" } on-error={}
+:do { /ip dns static add name="liveinternet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums-ru" } on-error={}
 :do { /ip dns static add name="opennet.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums-ru" } on-error={}
 :do { /ip dns static add name="opennet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums-ru" } on-error={}
 :do { /ip dns static add name="pikabu.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums-ru" } on-error={}

@@ -56,6 +56,7 @@
 :do { /ip dns static add name="kanzlerdaddy.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-ru" } on-error={}
 :do { /ip dns static add name="khangar.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-ru" } on-error={}
 :do { /ip dns static add name="ktech.team" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-ru" } on-error={}
+:do { /ip dns static add name="mediametrics.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-ru" } on-error={}
 :do { /ip dns static add name="noticias-rt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-ru" } on-error={}
 :do { /ip dns static add name="notimundo.press" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-ru" } on-error={}
 :do { /ip dns static add name="oknovrossiu.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-ru" } on-error={}

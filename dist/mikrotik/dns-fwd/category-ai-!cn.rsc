@@ -96,6 +96,7 @@
 :do { /ip dns static add name="gemma.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
 :do { /ip dns static add name="generativeai.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
 :do { /ip dns static add name="githubcopilot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
+:do { /ip dns static add name="google.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
 :do { /ip dns static add name="grazie.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
 :do { /ip dns static add name="grazie.aws.intellij.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}
 :do { /ip dns static add name="grok.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-!cn" } on-error={}

@@ -1306,6 +1306,7 @@
 :do { /ip dns static add name="alienware.se" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="alienware.us" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="alive-project.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="alive.bar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="aliveipc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="aliveitsm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="aliveprofiler.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -9492,6 +9493,7 @@
 :do { /ip dns static add name="google-syndication.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="google.ad" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="google.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="google.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="google.al" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="google.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="google.as" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -11484,6 +11486,7 @@
 :do { /ip dns static add name="instgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="instituteofwar.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="insuyo.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="int-azure-api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="intagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="intagrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="intc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -15017,6 +15020,7 @@
 :do { /ip dns static add name="namethatporn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="namethatpornad.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="nan-net.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="nano.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="nantobank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="naoconto.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="napiszex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -18028,6 +18032,7 @@
 :do { /ip dns static add name="registerhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="registeridm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="registry.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="regprivate.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="reiporno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="relateiq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="remirepo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -19741,6 +19746,7 @@
 :do { /ip dns static add name="starott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="starp2p.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="starplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="starrails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="starship-ent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="starsze.icu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="start.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -19810,6 +19816,7 @@
 :do { /ip dns static add name="steelbrick.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="steemit.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="steezylist.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="stel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="stellasora.global" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="stellasora.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="stepdaughter.love" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -21255,6 +21262,7 @@
 :do { /ip dns static add name="usvimosquito.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="usvimosquitoproject.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="utdstc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="utopia.cool" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="uug22.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="uug23.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="uug25.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -21295,6 +21303,7 @@
 :do { /ip dns static add name="v0.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="v2ex.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="v2ex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="v2ex.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="v2fly.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="v2ph.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="v2ray.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
@@ -22590,6 +22599,7 @@
 :do { /ip dns static add name="willyporn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="wimpmusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="windows-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="windows-ppe.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="windows.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="windows.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}

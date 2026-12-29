@@ -251,6 +251,7 @@
 :do { /ip dns static add name="google-syndication.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alphabet" } on-error={}
 :do { /ip dns static add name="google.ad" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alphabet" } on-error={}
 :do { /ip dns static add name="google.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alphabet" } on-error={}
+:do { /ip dns static add name="google.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alphabet" } on-error={}
 :do { /ip dns static add name="google.al" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alphabet" } on-error={}
 :do { /ip dns static add name="google.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alphabet" } on-error={}
 :do { /ip dns static add name="google.as" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alphabet" } on-error={}

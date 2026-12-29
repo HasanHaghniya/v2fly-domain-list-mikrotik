@@ -53,6 +53,7 @@
 0.0.0.0 kanzlerdaddy.ru
 0.0.0.0 khangar.net
 0.0.0.0 ktech.team
+0.0.0.0 mediametrics.ru
 0.0.0.0 noticias-rt.com
 0.0.0.0 notimundo.press
 0.0.0.0 oknovrossiu.ru

@@ -353,6 +353,7 @@
 0.0.0.0 ai.studio
 0.0.0.0 aigc-cloud.com
 0.0.0.0 aihst8.com
+0.0.0.0 aipage.cn
 0.0.0.0 aipage.com
 0.0.0.0 aireads.cn
 0.0.0.0 airnut.com
@@ -990,7 +991,6 @@
 0.0.0.0 appmediagroup.com
 0.0.0.0 apps5.oingo.com
 0.0.0.0 appserviceenvironment.cn
-0.0.0.0 appsflyersdk.com
 0.0.0.0 appsmail.ru
 0.0.0.0 appspot.com
 0.0.0.0 appsto.re
@@ -1154,6 +1154,7 @@
 0.0.0.0 azurecosmosdb.net
 0.0.0.0 azurecr-test.cn
 0.0.0.0 azurecr.cn
+0.0.0.0 azurecr.io
 0.0.0.0 azuredatabricks.net
 0.0.0.0 azuredevopslaunch.com
 0.0.0.0 azuredigitaltwin.com
@@ -1199,6 +1200,7 @@
 0.0.0.0 baiducontent.com
 0.0.0.0 baidupcs.com
 0.0.0.0 baidustatic.com
+0.0.0.0 baiduyijian.com
 0.0.0.0 baiduyuncdn.cn
 0.0.0.0 baiduyuncdn.com
 0.0.0.0 baiduyuncdn.net
@@ -1222,6 +1224,7 @@
 0.0.0.0 bce-cdn.com
 0.0.0.0 bce-cdn.net
 0.0.0.0 bcebos.com
+0.0.0.0 bcehost.com
 0.0.0.0 bcelive.com
 0.0.0.0 bcfmglobal.com
 0.0.0.0 bcvbw.com
@@ -1884,7 +1887,9 @@
 0.0.0.0 canada-beatsbydre.com
 0.0.0.0 capcut.cn
 0.0.0.0 capcut.com
+0.0.0.0 capcutapi.com
 0.0.0.0 capcutcdn-us.com
+0.0.0.0 capcutstatic.com
 0.0.0.0 carbon.com
 0.0.0.0 careersatfb.com
 0.0.0.0 carekit.org
@@ -2280,6 +2285,7 @@
 0.0.0.0 cmgadx.com
 0.0.0.0 cms-twdigitalassets.com
 0.0.0.0 cn-beijing.aliyuncs.com
+0.0.0.0 cn-beijing.maas.aliyuncs.com
 0.0.0.0 cn-chengdu.aliyuncs.com
 0.0.0.0 cn-guangzhou.aliyuncs.com
 0.0.0.0 cn-hangzhou.aliyuncs.com
@@ -2385,6 +2391,7 @@
 0.0.0.0 cy.com
 0.0.0.0 cybermondaybeats4sale.com
 0.0.0.0 cybersport.ru
+0.0.0.0 cysuo.com
 0.0.0.0 cza84.cn
 0.0.0.0 dacebook.com
 0.0.0.0 dahl.su
@@ -2407,6 +2414,7 @@
 0.0.0.0 dashly.io
 0.0.0.0 dashly.me
 0.0.0.0 dashlytrack.app
+0.0.0.0 dashscope.aliyuncs.com
 0.0.0.0 dashwood360.com
 0.0.0.0 datacloudmy.com
 0.0.0.0 dataliberation.org
@@ -2652,6 +2660,7 @@
 0.0.0.0 dotmac.de
 0.0.0.0 doubao-dev.com
 0.0.0.0 doubao.com
+0.0.0.0 doubao.link
 0.0.0.0 doubaoapps.com
 0.0.0.0 doubaocdn.com
 0.0.0.0 doubleclick-cn.net
@@ -3521,6 +3530,7 @@
 0.0.0.0 google-syndication.com
 0.0.0.0 google.ad
 0.0.0.0 google.ae
+0.0.0.0 google.ai
 0.0.0.0 google.al
 0.0.0.0 google.am
 0.0.0.0 google.as
@@ -4337,6 +4347,7 @@
 0.0.0.0 instastyle.tv
 0.0.0.0 instgram.com
 0.0.0.0 instreet.com
+0.0.0.0 int-azure-api.net
 0.0.0.0 intagram.com
 0.0.0.0 intagrm.com
 0.0.0.0 interforest.org
@@ -5667,6 +5678,7 @@
 0.0.0.0 o207216.ingest.sentry.io
 0.0.0.0 o207216.ingest.us.sentry.io
 0.0.0.0 o3.ru
+0.0.0.0 o30969.ingest.us.sentry.io
 0.0.0.0 o33249.ingest.sentry.io
 0.0.0.0 o33249.ingest.us.sentry.io
 0.0.0.0 o365cn.com
@@ -6223,6 +6235,10 @@
 0.0.0.0 rocksdb.net
 0.0.0.0 rocksdb.org
 0.0.0.0 rongshuxia.com
+0.0.0.0 roovza-launches.appsflyersdk.com
+0.0.0.0 roovza.inapps.appsflyersdk.com
+0.0.0.0 roovza.launches.appsflyersdk.com
+0.0.0.0 roovza.skadsdk.appsflyersdk.com
 0.0.0.0 rostaxi.org
 0.0.0.0 rostelecom-rb.ru
 0.0.0.0 rostelecom.ru
@@ -6591,13 +6607,13 @@
 0.0.0.0 starlakelab.com
 0.0.0.0 starott.com
 0.0.0.0 starplus.com
+0.0.0.0 starrails.com
 0.0.0.0 start.com
 0.0.0.0 starwars.com
 0.0.0.0 starwarsgalacticstarcruiser.com
 0.0.0.0 starwarskids.com
 0.0.0.0 starworldgames.com
 0.0.0.0 static-storage.net
-0.0.0.0 static.hotjar.com
 0.0.0.0 static.javhd.com
 0.0.0.0 static.sensorsdata.cn
 0.0.0.0 static163.net
@@ -6790,6 +6806,7 @@
 0.0.0.0 tencentcloudapi.com
 0.0.0.0 tencentcloudclub.com
 0.0.0.0 tencentcloudcr.com
+0.0.0.0 tencentcloudmaas.com
 0.0.0.0 tencentcloudmarket.com
 0.0.0.0 tencentcloudns.com
 0.0.0.0 tencentcloudsec.com
@@ -6809,6 +6826,7 @@
 0.0.0.0 tencentgames.com
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
+0.0.0.0 tencentmaas.com
 0.0.0.0 tencentmiying.com
 0.0.0.0 tencentmusic.com
 0.0.0.0 tencentproxy.com
@@ -7544,6 +7562,7 @@
 0.0.0.0 willberiess.ru
 0.0.0.0 willberis.ru
 0.0.0.0 windows-int.net
+0.0.0.0 windows-ppe.net
 0.0.0.0 windows.com
 0.0.0.0 windows.net
 0.0.0.0 windows.nl

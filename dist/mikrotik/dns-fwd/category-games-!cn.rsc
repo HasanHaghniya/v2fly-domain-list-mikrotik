@@ -628,6 +628,7 @@
 :do { /ip dns static add name="starcraft2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-!cn" } on-error={}
 :do { /ip dns static add name="starfox.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-!cn" } on-error={}
 :do { /ip dns static add name="stargazer-games.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-!cn" } on-error={}
+:do { /ip dns static add name="starrails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-!cn" } on-error={}
 :do { /ip dns static add name="starwarsbattlefront.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-!cn" } on-error={}
 :do { /ip dns static add name="starwarsbattlefront2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-!cn" } on-error={}
 :do { /ip dns static add name="starwarsfallenorder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-!cn" } on-error={}

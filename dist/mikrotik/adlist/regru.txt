@@ -1,3 +1,4 @@
 0.0.0.0 reg.cloud
 0.0.0.0 reg.com
 0.0.0.0 reg.ru
+0.0.0.0 regprivate.ru

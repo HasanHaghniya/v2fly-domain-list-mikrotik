@@ -227,6 +227,7 @@
 :do { /ip dns static add name="tencentcloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentcloudclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentcloudcr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentcloudmaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentcloudmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentcloudns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentcloudsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
@@ -245,6 +246,7 @@
 :do { /ip dns static add name="tencentelasticsearch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentidentity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
+:do { /ip dns static add name="tencentmaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentproxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencentrio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}
 :do { /ip dns static add name="tencenttid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:qcloud" } on-error={}

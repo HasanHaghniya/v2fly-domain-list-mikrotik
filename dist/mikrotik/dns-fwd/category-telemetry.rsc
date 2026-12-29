@@ -186,6 +186,7 @@
 :do { /ip dns static add name="ai-kaleidoscope.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="aigc-cloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="aihst8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="aipage.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="aipage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="aireads.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="airstarfinance.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -400,6 +401,8 @@
 :do { /ip dns static add name="applicationinsights.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="applogcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="appserviceenvironment.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="appsflyer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="appsmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="apptracer.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="aptdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -495,6 +498,7 @@
 :do { /ip dns static add name="azurecosmosdb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="azurecr-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="azurecr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="azurecr.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="azuredatabricks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="azuredevopslaunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="azuredigitaltwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -539,6 +543,7 @@
 :do { /ip dns static add name="baiducontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="baidupcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="baidustatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="baiduyijian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -557,6 +562,7 @@
 :do { /ip dns static add name="bce-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="bce-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="bcebos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="bcehost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="bcelive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="bcfmglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="bcvbw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -683,6 +689,7 @@
 :do { /ip dns static add name="brightdairy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="brighticecream.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="browser.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="bugsnag.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="bugzilla.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="build9s.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="building.fun" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -839,7 +846,9 @@
 :do { /ip dns static add name="callhulu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="capcut.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="capcut.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="capcutapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="capcutcdn-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="capcutstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="card.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="cash2.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="cashify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1052,6 +1061,7 @@
 :do { /ip dns static add name="clstorage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="clubx5.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="cn-beijing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="cn-beijing.maas.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="cn-chengdu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="cn-guangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="cn-hangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1113,14 +1123,17 @@
 :do { /ip dns static add name="cups.online" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="cxhub.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="cybersport.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="cysuo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="dahl.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="dahlmessenger.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="dailygn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="damai.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="danniao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="dao123.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="dashscope.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="datacloudmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="datawindexmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="datayi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="dayu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="dbbuilding.fun" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="dcarapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1313,6 +1326,7 @@
 :do { /ip dns static add name="dothework.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="doubao-dev.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="doubao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="doubao.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="doubaoapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="doubaocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="doubo03.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1546,6 +1560,7 @@
 :do { /ip dns static add name="freexh.live" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="freshhema.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="freshippo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="freshmarketer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="fsphere.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="ftcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="fund123.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1605,6 +1620,7 @@
 :do { /ip dns static add name="getpocket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="getsays.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="getsays.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="getsentry.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="getsynapse.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="gfotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="gfx.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1616,6 +1632,8 @@
 :do { /ip dns static add name="gifshow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="giga.chat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="gigjam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="gio.ren" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="giocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="git.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="gitdrone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="github.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1663,6 +1681,9 @@
 :do { /ip dns static add name="govqcloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="graphengine.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="greatwallwine.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="growin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="growingio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="growingio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="gsadds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="gslbdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="gslbdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1725,6 +1746,7 @@
 :do { /ip dns static add name="hophing.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="host.livekit.cloud" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="hotfix-api.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="hotjar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="hotmail.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="hotmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="hotmail.eu" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -1911,6 +1933,7 @@
 :do { /ip dns static add name="inspirecloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="inspirecloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="instreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="int-azure-api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="interforest.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="internet.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="internetexplorer.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -2254,6 +2277,7 @@
 :do { /ip dns static add name="lrts.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="lucasfilm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="luckincoffeecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="luckyorange.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="luckysf.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="ludosuperstar.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="ludoworld.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -2584,6 +2608,7 @@
 :do { /ip dns static add name="more.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="morphcharts.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="motolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="mouseflow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="moviesanywhere.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="movika.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="mozaws.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -3350,6 +3375,13 @@
 :do { /ip dns static add name="securepaypal.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="securityfeishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="securityfs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="segment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="segment.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="segmenthub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="segmentify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="sentry-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="sentry.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="serverlesscloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="serverlesslibrary.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="servicewechat.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -3534,6 +3566,7 @@
 :do { /ip dns static add name="starlakelab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="starott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="starplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="starrails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="start.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="starwars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="starwarsgalacticstarcruiser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -3703,6 +3736,7 @@
 :do { /ip dns static add name="tencentcloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentcloudclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentcloudcr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="tencentcloudmaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentcloudmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentcloudns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentcloudsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -3722,6 +3756,7 @@
 :do { /ip dns static add name="tencentgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentidentity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="tencentmaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentmiying.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentmusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="tencentproxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -3965,6 +4000,7 @@
 :do { /ip dns static add name="videobreakdown.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="videodelivery.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="videoindexer.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="videopress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="videoself.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="videoxiaoyouxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="vildberis.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -4195,6 +4231,7 @@
 :do { /ip dns static add name="vsemrabota.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="vxo7tu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="vzuu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="w.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="wahaha.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="waildberies.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="waldberies.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -4322,6 +4359,7 @@
 :do { /ip dns static add name="willberiess.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="willberis.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="windows-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="windows-ppe.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="windows.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="windows.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -4345,9 +4383,17 @@
 :do { /ip dns static add name="woaihuoshan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="wohst8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="wolfberries.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="wordcamp.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="wordpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="wordpress.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="wordpress.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="wordpress.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="workers.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="worldsecureemail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="worldsecuresystems.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="wp-themes.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="wp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
+:do { /ip dns static add name="wpvip.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="writingo-editor.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="writingo.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="wskwai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-telemetry" } on-error={}
@@ -4712,7 +4758,6 @@
 :do { /ip dns static add name="c.ppy.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="crashlyticsreports-pa.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="crl.versign.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="disney.my.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="firebase.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="firebaseappcheck.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="firebaseappdistribution.googleapis.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
@@ -4741,21 +4786,12 @@
 :do { /ip dns static add name="mozilla-ohttp.fastly-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="mozilla.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="notify.ppy.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="o207216.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="o207216.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="o33249.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="o33249.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="o4504926511693824.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="ood.opsource.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="openai.qualtrics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="openaicom.imgix.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="osu.ppy.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="report.ap.yandex-net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="rink.hockeyapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="roovza-launches.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="roovza.inapps.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="roovza.launches.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
-:do { /ip dns static add name="roovza.skadsdk.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="sberpro.vedomosti.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="sentry.ppy.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}
 :do { /ip dns static add name="spectator.ppy.sh" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-telemetry" } on-error={}

@@ -29,3 +29,4 @@
 :do { /ip dns static add name="vine.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:x" } on-error={}
 :do { /ip dns static add name="x.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:x" } on-error={}
 :do { /ip dns static add name="x.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:x" } on-error={}
+:do { /ip dns static add name="o30969.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:x" } on-error={}

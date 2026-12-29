@@ -20,6 +20,7 @@
 0.0.0.0 dbbuilding.fun
 0.0.0.0 doubao-dev.com
 0.0.0.0 doubao.com
+0.0.0.0 doubao.link
 0.0.0.0 doubaoapps.com
 0.0.0.0 doubaocdn.com
 0.0.0.0 hi-butterfly.cn

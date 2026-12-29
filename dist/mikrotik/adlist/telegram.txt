@@ -4,6 +4,7 @@
 0.0.0.0 fragment.com
 0.0.0.0 graph.org
 0.0.0.0 quiz.directory
+0.0.0.0 stel.com
 0.0.0.0 t.me
 0.0.0.0 tdesktop.com
 0.0.0.0 telega.one

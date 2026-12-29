@@ -40,6 +40,7 @@
 0.0.0.0 gemma.ai
 0.0.0.0 generativeai.google
 0.0.0.0 generativelanguage.googleapis.com
+0.0.0.0 google.ai
 0.0.0.0 jules.google
 0.0.0.0 jules.google.com
 0.0.0.0 labs.google

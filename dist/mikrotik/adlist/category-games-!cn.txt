@@ -674,6 +674,7 @@
 0.0.0.0 starcraft2.com
 0.0.0.0 starfox.com
 0.0.0.0 stargazer-games.com
+0.0.0.0 starrails.com
 0.0.0.0 starwarsbattlefront.com
 0.0.0.0 starwarsbattlefront2.com
 0.0.0.0 starwarsfallenorder.com

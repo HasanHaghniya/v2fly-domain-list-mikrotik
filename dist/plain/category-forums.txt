@@ -105,6 +105,7 @@ soyjak.st
 spacebattles.com
 v2ex.co
 v2ex.com
+v2ex.pro
 www.quora.com.cdn.cloudflare.net
 xda-cdn.com
 xda-developers.com

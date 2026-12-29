@@ -595,7 +595,9 @@ cainiaoyizhan.com
 caiyu.com
 capcut.cn
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 ccb-life.com.cn
 ccb.cn
 ccb.com
@@ -900,6 +902,7 @@ cmpay.com
 cmread.com
 cmvideo.cn
 cn-beijing.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
 cn-chengdu.aliyuncs.com
 cn-guangzhou.aliyuncs.com
 cn-hangzhou.aliyuncs.com
@@ -973,6 +976,7 @@ dailygn.com
 damai.cn
 danniao.com
 dao123.com
+dashscope.aliyuncs.com
 datawindexmarket.com
 dayu.com
 dbank.com
@@ -1089,6 +1093,7 @@ dothework.cn
 doticloud.com
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 doubo03.com
@@ -2506,6 +2511,7 @@ tencentcloud.com
 tencentcloudapi.com
 tencentcloudclub.com
 tencentcloudcr.com
+tencentcloudmaas.com
 tencentcloudmarket.com
 tencentcloudns.com
 tencentcloudsec.com
@@ -2525,6 +2531,7 @@ tencentelasticsearch.com
 tencentgames.com
 tencentid.com
 tencentidentity.com
+tencentmaas.com
 tencentmiying.com
 tencentmusic.com
 tencentproxy.com

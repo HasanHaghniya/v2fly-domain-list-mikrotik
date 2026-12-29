@@ -1176,6 +1176,7 @@
 0.0.0.0 azurecosmosdb.net
 0.0.0.0 azurecr-test.cn
 0.0.0.0 azurecr.cn
+0.0.0.0 azurecr.io
 0.0.0.0 azuredatabricks.net
 0.0.0.0 azuredevopslaunch.com
 0.0.0.0 azuredigitaltwin.com
@@ -3325,6 +3326,7 @@
 0.0.0.0 google-syndication.com
 0.0.0.0 google.ad
 0.0.0.0 google.ae
+0.0.0.0 google.ai
 0.0.0.0 google.al
 0.0.0.0 google.am
 0.0.0.0 google.as
@@ -4124,6 +4126,7 @@
 0.0.0.0 instaplayer.net
 0.0.0.0 instastyle.tv
 0.0.0.0 instgram.com
+0.0.0.0 int-azure-api.net
 0.0.0.0 intagram.com
 0.0.0.0 intagrm.com
 0.0.0.0 intc.com
@@ -5921,6 +5924,7 @@
 0.0.0.0 reg.ru
 0.0.0.0 registeridm.com
 0.0.0.0 registry.google
+0.0.0.0 regprivate.ru
 0.0.0.0 relateiq.com
 0.0.0.0 renderingtoolkit.org
 0.0.0.0 renovacionoffice.com
@@ -6376,6 +6380,8 @@
 0.0.0.0 sun.com
 0.0.0.0 sundanceignite2016.com
 0.0.0.0 sundayready.com
+0.0.0.0 suno.ai
+0.0.0.0 suno.com
 0.0.0.0 supersrv.de
 0.0.0.0 support-uber.com
 0.0.0.0 supportfacebook.com
@@ -6942,6 +6948,7 @@
 0.0.0.0 wifi-mx.com
 0.0.0.0 wifiman.com
 0.0.0.0 windows-int.net
+0.0.0.0 windows-ppe.net
 0.0.0.0 windows.com
 0.0.0.0 windows.net
 0.0.0.0 windows.nl

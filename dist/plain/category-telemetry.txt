@@ -185,6 +185,7 @@ ai-guardrail.com.cn
 ai-kaleidoscope.com
 aigc-cloud.com
 aihst8.com
+aipage.cn
 aipage.com
 aireads.cn
 airstarfinance.net
@@ -399,6 +400,8 @@ applicationinsights.io
 applicationinsights.net
 applogcdn.com
 appserviceenvironment.cn
+appsflyer.com
+appsflyersdk.com
 appsmail.ru
 apptracer.ru
 aptdn.net
@@ -496,6 +499,7 @@ azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn
 azurecr.cn
+azurecr.io
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -540,6 +544,7 @@ baidubcr.com
 baiducontent.com
 baidupcs.com
 baidustatic.com
+baiduyijian.com
 baiduyuncdn.cn
 baiduyuncdn.com
 baiduyuncdn.net
@@ -558,6 +563,7 @@ bce-cdn.cn
 bce-cdn.com
 bce-cdn.net
 bcebos.com
+bcehost.com
 bcelive.com
 bcfmglobal.com
 bcvbw.com
@@ -685,6 +691,7 @@ brightdairy.com
 brighticecream.com
 browser-intake-datadoghq.com
 browser.run
+bugsnag.com
 bugzilla.org
 build9s.io
 building.fun
@@ -843,7 +850,9 @@ callersbane.com
 callhulu.com
 capcut.cn
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 card.io
 cash2.com
 cashify.com
@@ -1056,6 +1065,7 @@ cloudzhuhai.com
 clstorage.net
 clubx5.ru
 cn-beijing.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
 cn-chengdu.aliyuncs.com
 cn-guangzhou.aliyuncs.com
 cn-hangzhou.aliyuncs.com
@@ -1119,14 +1129,17 @@ cueme.cn
 cups.online
 cxhub.ru
 cybersport.ru
+cysuo.com
 dahl.su
 dahlmessenger.com
 dailygn.com
 damai.cn
 danniao.com
 dao123.com
+dashscope.aliyuncs.com
 datacloudmy.com
 datawindexmarket.com
+datayi.cn
 dayu.com
 dbbuilding.fun
 dcarapi.com
@@ -1212,7 +1225,6 @@ disney.in
 disney.io
 disney.it
 disney.my
-disney.my.sentry.io
 disney.nl
 disney.no
 disney.ph
@@ -1320,6 +1332,7 @@ dot.pub
 dothework.cn
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 doubo03.com
@@ -1566,6 +1579,7 @@ freexh.blog
 freexh.live
 freshhema.com
 freshippo.com
+freshmarketer.com
 fsphere.cn
 ftcdn.net
 fund123.cn
@@ -1625,6 +1639,7 @@ getpersonas.com
 getpocket.com
 getsays.cn
 getsays.com
+getsentry.com
 getsynapse.io
 gfotolia.com
 gfx.ms
@@ -1636,6 +1651,8 @@ ghe.com
 gifshow.com
 giga.chat
 gigjam.com
+gio.ren
+giocdn.com
 git.io
 gitdrone.cn
 github-api.arkoselabs.com
@@ -1692,6 +1709,9 @@ goup.ai
 govqcloud.com
 graphengine.io
 greatwallwine.com.cn
+growin.cn
+growingio.cn
+growingio.com
 gsadds.com
 gslbdns.com
 gslbdns.net
@@ -1754,6 +1774,7 @@ hophing.cn
 hophing.com.cn
 host.livekit.cloud
 hotfix-api.aliyuncs.com
+hotjar.com
 hotmail.co
 hotmail.com
 hotmail.eu
@@ -1940,6 +1961,7 @@ insiderdevtour.com
 inspirecloud.cn
 inspirecloud.com
 instreet.com
+int-azure-api.net
 interforest.org
 internet.ru
 internetexplorer.co
@@ -2285,6 +2307,7 @@ lppzimg.com
 lrts.me
 lucasfilm.com
 luckincoffeecdn.com
+luckyorange.com
 luckysf.net
 ludosuperstar.cn
 ludoworld.net
@@ -2616,6 +2639,7 @@ mono-project.com
 more.tv
 morphcharts.com
 motolia.com
+mouseflow.com
 moviesanywhere.com
 movika.com
 mozaws.net
@@ -2785,11 +2809,7 @@ nvsgames.cn
 nxta.org
 o-courier.ru
 o-uchi.ru
-o207216.ingest.sentry.io
-o207216.ingest.us.sentry.io
 o3.ru
-o33249.ingest.sentry.io
-o33249.ingest.us.sentry.io
 o365cn.com
 o365files.cn
 o365weve-dev.com
@@ -2797,7 +2817,6 @@ o365weve-ppe.com
 o365weve.com
 o3t.ru
 o3team.ru
-o4504926511693824.ingest.sentry.io
 o7.com
 oaistatic.com
 oaistatsig.com
@@ -3315,10 +3334,6 @@ robloxdev.cn
 roboneo.com
 rocketozon.by
 rongshuxia.com
-roovza-launches.appsflyersdk.com
-roovza.inapps.appsflyersdk.com
-roovza.launches.appsflyersdk.com
-roovza.skadsdk.appsflyersdk.com
 rostaxi.org
 rostelecom-rb.ru
 rostelecom.ru
@@ -3401,6 +3416,13 @@ secure-paypal.info
 securepaypal.info
 securityfeishu.cn
 securityfs.cn
+segment.com
+segment.io
+segmenthub.com
+segmentify.com
+sentry-cdn.com
+sentry.dev
+sentry.io
 sentry.ppy.sh
 serverlesscloud.cn
 serverlesslibrary.net
@@ -3587,6 +3609,7 @@ starbuckssummergame.com
 starlakelab.com
 starott.com
 starplus.com
+starrails.com
 start.com
 starwars.com
 starwarsgalacticstarcruiser.com
@@ -3756,6 +3779,7 @@ tencentcloud.com
 tencentcloudapi.com
 tencentcloudclub.com
 tencentcloudcr.com
+tencentcloudmaas.com
 tencentcloudmarket.com
 tencentcloudns.com
 tencentcloudsec.com
@@ -3775,6 +3799,7 @@ tencentelasticsearch.com
 tencentgames.com
 tencentid.com
 tencentidentity.com
+tencentmaas.com
 tencentmiying.com
 tencentmusic.com
 tencentproxy.com
@@ -4019,6 +4044,7 @@ vg.com
 videobreakdown.com
 videodelivery.net
 videoindexer.ai
+videopress.com
 videoself.cn
 videoxiaoyouxi.com
 vildberis.ru
@@ -4250,6 +4276,7 @@ vsemrabota.ru
 vsmarketplacebadge.apphb.com
 vxo7tu.com
 vzuu.com
+w.org
 wahaha.com.cn
 waildberies.ru
 waldberies.ru
@@ -4378,6 +4405,7 @@ wiliberes.ru
 willberiess.ru
 willberis.ru
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
@@ -4401,9 +4429,17 @@ wldberris.ru
 woaihuoshan.com
 wohst8.com
 wolfberries.ru
+wordcamp.org
+wordpress.com
+wordpress.net
+wordpress.org
+wordpress.tv
 workers.dev
 worldsecureemail.com
 worldsecuresystems.com
+wp-themes.com
+wp.com
+wpvip.com
 writingo-editor.com
 writingo.net
 wskwai.com

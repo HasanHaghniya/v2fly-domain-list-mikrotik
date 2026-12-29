@@ -89,6 +89,7 @@
 :do { /ip dns static add name="azurecosmosdb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="azurecr-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="azurecr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
+:do { /ip dns static add name="azurecr.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="azuredatabricks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="azuredevopslaunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="azuredigitaltwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
@@ -237,6 +238,7 @@
 :do { /ip dns static add name="imaginecup.pl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="ingads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="insiderdevtour.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
+:do { /ip dns static add name="int-azure-api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="internetexplorer.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="internetexplorer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="intunewiki.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
@@ -581,6 +583,7 @@
 :do { /ip dns static add name="wbd.ms" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="what-fan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="windows-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
+:do { /ip dns static add name="windows-ppe.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="windows.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}
 :do { /ip dns static add name="windows.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:microsoft" } on-error={}

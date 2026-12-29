@@ -1307,6 +1307,7 @@
 0.0.0.0 alienware.se
 0.0.0.0 alienware.us
 0.0.0.0 alive-project.com
+0.0.0.0 alive.bar
 0.0.0.0 aliveipc.com
 0.0.0.0 aliveitsm.com
 0.0.0.0 aliveprofiler.com
@@ -9528,6 +9529,7 @@
 0.0.0.0 google-syndication.com
 0.0.0.0 google.ad
 0.0.0.0 google.ae
+0.0.0.0 google.ai
 0.0.0.0 google.al
 0.0.0.0 google.am
 0.0.0.0 google.as
@@ -11532,6 +11534,7 @@
 0.0.0.0 instgram.com
 0.0.0.0 instituteofwar.org
 0.0.0.0 insuyo.xyz
+0.0.0.0 int-azure-api.net
 0.0.0.0 intagram.com
 0.0.0.0 intagrm.com
 0.0.0.0 intc.com
@@ -15071,6 +15074,7 @@
 0.0.0.0 namethatporn.com
 0.0.0.0 namethatpornad.com
 0.0.0.0 nan-net.com
+0.0.0.0 nano.org
 0.0.0.0 nantobank.co.jp
 0.0.0.0 naoconto.com
 0.0.0.0 napiszex.com
@@ -18123,6 +18127,7 @@
 0.0.0.0 registerhulu.com
 0.0.0.0 registeridm.com
 0.0.0.0 registry.google
+0.0.0.0 regprivate.ru
 0.0.0.0 reiporno.com
 0.0.0.0 relateiq.com
 0.0.0.0 remirepo.net
@@ -19863,6 +19868,7 @@
 0.0.0.0 starott.com
 0.0.0.0 starp2p.com
 0.0.0.0 starplus.com
+0.0.0.0 starrails.com
 0.0.0.0 starship-ent.com
 0.0.0.0 starsze.icu
 0.0.0.0 start.com
@@ -19933,6 +19939,7 @@
 0.0.0.0 steelbrick.com
 0.0.0.0 steemit.com
 0.0.0.0 steezylist.com
+0.0.0.0 stel.com
 0.0.0.0 stellasora.global
 0.0.0.0 stellasora.jp
 0.0.0.0 stepdaughter.love
@@ -21386,6 +21393,7 @@
 0.0.0.0 usvimosquito.com
 0.0.0.0 usvimosquitoproject.com
 0.0.0.0 utdstc.com
+0.0.0.0 utopia.cool
 0.0.0.0 uug22.com
 0.0.0.0 uug23.com
 0.0.0.0 uug25.com
@@ -21426,6 +21434,7 @@
 0.0.0.0 v0.dev
 0.0.0.0 v2ex.co
 0.0.0.0 v2ex.com
+0.0.0.0 v2ex.pro
 0.0.0.0 v2fly.org
 0.0.0.0 v2ph.com
 0.0.0.0 v2ray.com
@@ -22723,6 +22732,7 @@
 0.0.0.0 willyporn.com
 0.0.0.0 wimpmusic.com
 0.0.0.0 windows-int.net
+0.0.0.0 windows-ppe.net
 0.0.0.0 windows.com
 0.0.0.0 windows.net
 0.0.0.0 windows.nl

@@ -119,6 +119,7 @@
 :do { /ip dns static add name="slackcertified.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
 :do { /ip dns static add name="slackdemo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
 :do { /ip dns static add name="slackhq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
+:do { /ip dns static add name="stel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
 :do { /ip dns static add name="t.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
 :do { /ip dns static add name="tdesktop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}
 :do { /ip dns static add name="teamspeak-services.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-communication" } on-error={}

@@ -171,6 +171,7 @@
 :do { /ip dns static add name="mexc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
 :do { /ip dns static add name="mexcsensors.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
 :do { /ip dns static add name="mytokenapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
+:do { /ip dns static add name="nano.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
 :do { /ip dns static add name="nexo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
 :do { /ip dns static add name="nexo.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}
 :do { /ip dns static add name="nftstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-cryptocurrency" } on-error={}

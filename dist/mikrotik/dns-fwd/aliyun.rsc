@@ -22,11 +22,13 @@
 :do { /ip dns static add name="ap-southeast-1.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="cdngslb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="cn-beijing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
+:do { /ip dns static add name="cn-beijing.maas.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="cn-chengdu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="cn-guangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="cn-hangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="cn-hongkong.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="cn-shanghai.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
+:do { /ip dns static add name="dashscope.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="fcapp.run" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="hichina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}
 :do { /ip dns static add name="hotfix-api.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:aliyun" } on-error={}

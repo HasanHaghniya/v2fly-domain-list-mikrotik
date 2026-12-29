@@ -19,11 +19,13 @@
 0.0.0.0 ap-southeast-1.aliyuncs.com
 0.0.0.0 cdngslb.com
 0.0.0.0 cn-beijing.aliyuncs.com
+0.0.0.0 cn-beijing.maas.aliyuncs.com
 0.0.0.0 cn-chengdu.aliyuncs.com
 0.0.0.0 cn-guangzhou.aliyuncs.com
 0.0.0.0 cn-hangzhou.aliyuncs.com
 0.0.0.0 cn-hongkong.aliyuncs.com
 0.0.0.0 cn-shanghai.aliyuncs.com
+0.0.0.0 dashscope.aliyuncs.com
 0.0.0.0 fcapp.run
 0.0.0.0 hichina.com
 0.0.0.0 hotfix-api.aliyuncs.com

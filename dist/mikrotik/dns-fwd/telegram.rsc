@@ -7,6 +7,7 @@
 :do { /ip dns static add name="fragment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:telegram" } on-error={}
 :do { /ip dns static add name="graph.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:telegram" } on-error={}
 :do { /ip dns static add name="quiz.directory" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:telegram" } on-error={}
+:do { /ip dns static add name="stel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:telegram" } on-error={}
 :do { /ip dns static add name="t.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:telegram" } on-error={}
 :do { /ip dns static add name="tdesktop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:telegram" } on-error={}
 :do { /ip dns static add name="telega.one" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:telegram" } on-error={}

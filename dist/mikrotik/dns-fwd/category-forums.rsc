@@ -107,6 +107,7 @@
 :do { /ip dns static add name="spacebattles.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums" } on-error={}
 :do { /ip dns static add name="v2ex.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums" } on-error={}
 :do { /ip dns static add name="v2ex.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums" } on-error={}
+:do { /ip dns static add name="v2ex.pro" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums" } on-error={}
 :do { /ip dns static add name="xda-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums" } on-error={}
 :do { /ip dns static add name="xda-developers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums" } on-error={}
 :do { /ip dns static add name="xdaforums.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-forums" } on-error={}

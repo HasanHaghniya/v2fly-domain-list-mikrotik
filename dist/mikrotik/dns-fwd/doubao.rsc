@@ -23,6 +23,7 @@
 :do { /ip dns static add name="dbbuilding.fun" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:doubao" } on-error={}
 :do { /ip dns static add name="doubao-dev.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:doubao" } on-error={}
 :do { /ip dns static add name="doubao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:doubao" } on-error={}
+:do { /ip dns static add name="doubao.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:doubao" } on-error={}
 :do { /ip dns static add name="doubaoapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:doubao" } on-error={}
 :do { /ip dns static add name="doubaocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:doubao" } on-error={}
 :do { /ip dns static add name="hi-butterfly.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:doubao" } on-error={}

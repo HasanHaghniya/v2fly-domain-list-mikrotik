@@ -1,3 +1,4 @@
+0.0.0.0 azurecr.cn
 0.0.0.0 azurecr.io
 0.0.0.0 docker.io
 0.0.0.0 ecr.aws

@@ -574,6 +574,7 @@
 0.0.0.0 aihuishou.com
 0.0.0.0 aiketour.com
 0.0.0.0 aiops.com
+0.0.0.0 aipage.cn
 0.0.0.0 aipage.com
 0.0.0.0 aipai.com
 0.0.0.0 aiqicha.cn
@@ -745,6 +746,12 @@
 0.0.0.0 allflow.cn
 0.0.0.0 allhistory.com
 0.0.0.0 alloyteam.com
+0.0.0.0 allsaints.group
+0.0.0.0 allsaints.site
+0.0.0.0 allsaints.tv
+0.0.0.0 allsaintsapp.cn
+0.0.0.0 allsaintsm.com
+0.0.0.0 allsaintsmusic.com
 0.0.0.0 allwinnertech.com
 0.0.0.0 allyes.com
 0.0.0.0 alookweb.com
@@ -864,6 +871,11 @@
 0.0.0.0 asklink.com
 0.0.0.0 asktug.com
 0.0.0.0 asmlink.cn
+0.0.0.0 asofme.cn
+0.0.0.0 asofme.com
+0.0.0.0 asofone.cn
+0.0.0.0 asofone.com
+0.0.0.0 asofone.xyz
 0.0.0.0 astral-vector.com
 0.0.0.0 atatech.org
 0.0.0.0 atianqi.com
@@ -939,6 +951,7 @@
 0.0.0.0 baidupan.com
 0.0.0.0 baidupcs.com
 0.0.0.0 baidustatic.com
+0.0.0.0 baiduyijian.com
 0.0.0.0 baiduyuncdn.cn
 0.0.0.0 baiduyuncdn.com
 0.0.0.0 baiduyuncdn.net
@@ -1004,6 +1017,7 @@
 0.0.0.0 bce-cdn.com
 0.0.0.0 bce-cdn.net
 0.0.0.0 bcebos.com
+0.0.0.0 bcehost.com
 0.0.0.0 bcelive.com
 0.0.0.0 bcfmglobal.com
 0.0.0.0 bcvbw.com
@@ -1424,7 +1438,9 @@
 0.0.0.0 caoliao.net
 0.0.0.0 capcut.cn
 0.0.0.0 capcut.com
+0.0.0.0 capcutapi.com
 0.0.0.0 capcutcdn-us.com
+0.0.0.0 capcutstatic.com
 0.0.0.0 capitalonline.net
 0.0.0.0 cardbaobao.com
 0.0.0.0 carnoc.com
@@ -1477,6 +1493,7 @@
 0.0.0.0 cczq.net
 0.0.0.0 cd120.com
 0.0.0.0 cd120.info
+0.0.0.0 cddyjy.com
 0.0.0.0 cdkeynogap.com
 0.0.0.0 cdn-go.cn
 0.0.0.0 cdn20.com
@@ -1655,6 +1672,7 @@
 0.0.0.0 cgames.com
 0.0.0.0 cgbchina.com.cn
 0.0.0.0 cgigc.com.cn
+0.0.0.0 cgsan.com
 0.0.0.0 cgws.com
 0.0.0.0 cgyouxi.com
 0.0.0.0 ch.com
@@ -2003,6 +2021,7 @@
 0.0.0.0 cmread.com
 0.0.0.0 cmvideo.cn
 0.0.0.0 cn-beijing.aliyuncs.com
+0.0.0.0 cn-beijing.maas.aliyuncs.com
 0.0.0.0 cn-chengdu.aliyuncs.com
 0.0.0.0 cn-guangzhou.aliyuncs.com
 0.0.0.0 cn-hangzhou.aliyuncs.com
@@ -2276,6 +2295,7 @@
 0.0.0.0 cydiabc.top
 0.0.0.0 cyol.com
 0.0.0.0 cyol.net
+0.0.0.0 cysuo.com
 0.0.0.0 cyts.com
 0.0.0.0 cytxl.com.cn
 0.0.0.0 cyzone.cn
@@ -2314,6 +2334,7 @@
 0.0.0.0 daojia.com
 0.0.0.0 daotudashi.com
 0.0.0.0 daovoice.io
+0.0.0.0 dashscope.aliyuncs.com
 0.0.0.0 datacon.org.cn
 0.0.0.0 dataeye.com
 0.0.0.0 datasea.cn
@@ -2552,6 +2573,7 @@
 0.0.0.0 doubanio.com
 0.0.0.0 doubao-dev.com
 0.0.0.0 doubao.com
+0.0.0.0 doubao.link
 0.0.0.0 doubaoapps.com
 0.0.0.0 doubaocdn.com
 0.0.0.0 doubo03.com
@@ -4427,6 +4449,7 @@
 0.0.0.0 kcdnvip.com
 0.0.0.0 kcttpa.com
 0.0.0.0 kd100.com
+0.0.0.0 kdgalaxy.com
 0.0.0.0 kdocs.cn
 0.0.0.0 kdslife.com
 0.0.0.0 ke.com
@@ -5145,6 +5168,7 @@
 0.0.0.0 mingyuanfund.com
 0.0.0.0 mingyuanyun.com
 0.0.0.0 minhangshi.com
+0.0.0.0 minimax.cn
 0.0.0.0 minimaxi.com
 0.0.0.0 minitiao.com
 0.0.0.0 mioffice.cn
@@ -5190,6 +5214,7 @@
 0.0.0.0 modelarts-maas.cn
 0.0.0.0 modelarts-maas.com
 0.0.0.0 modelers.cn
+0.0.0.0 modelscope.cn
 0.0.0.0 modernjs.cn
 0.0.0.0 modex.com.cn
 0.0.0.0 moedu.com
@@ -5830,6 +5855,7 @@
 0.0.0.0 qianuni.com
 0.0.0.0 qianwen.com
 0.0.0.0 qianwenai.com
+0.0.0.0 qianwenaiapi.com
 0.0.0.0 qianxin.com
 0.0.0.0 qianxincdn.com
 0.0.0.0 qianxuecloud.com
@@ -6273,6 +6299,7 @@
 0.0.0.0 si12333.cn
 0.0.0.0 sichuanair.com
 0.0.0.0 sifou.com
+0.0.0.0 siliconflow.cn
 0.0.0.0 simei8.com
 0.0.0.0 simuwang.com
 0.0.0.0 sina.cn
@@ -6756,6 +6783,7 @@
 0.0.0.0 tencentcloudapi.com
 0.0.0.0 tencentcloudclub.com
 0.0.0.0 tencentcloudcr.com
+0.0.0.0 tencentcloudmaas.com
 0.0.0.0 tencentcloudmarket.com
 0.0.0.0 tencentcloudns.com
 0.0.0.0 tencentcloudsec.com
@@ -6775,6 +6803,7 @@
 0.0.0.0 tencentgames.com
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
+0.0.0.0 tencentmaas.com
 0.0.0.0 tencentmiying.com
 0.0.0.0 tencentmusic.com
 0.0.0.0 tencentproxy.com
@@ -8036,6 +8065,7 @@
 0.0.0.0 yinxiang.com
 0.0.0.0 yinyuetai.com
 0.0.0.0 yinzhaowang.com
+0.0.0.0 yiqiaigc.com
 0.0.0.0 yiqianbao.com
 0.0.0.0 yiqifa.com
 0.0.0.0 yiqifa.org
@@ -8407,6 +8437,7 @@
 0.0.0.0 zjshulong.com
 0.0.0.0 zjstv.com
 0.0.0.0 zjxhedu.com
+0.0.0.0 zjxingyun.xin
 0.0.0.0 zjytxd.cn
 0.0.0.0 zjytxp.cn
 0.0.0.0 zjzs.net

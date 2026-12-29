@@ -370,6 +370,7 @@
 :do { /ip dns static add name="ai.studio" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="aigc-cloud.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="aihst8.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="aipage.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="aipage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="aireads.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="airnut.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -1004,7 +1005,6 @@
 :do { /ip dns static add name="applw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="appmediagroup.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="appserviceenvironment.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="appsmail.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="appspot.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="appsto.re" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -1164,6 +1164,7 @@
 :do { /ip dns static add name="azurecosmosdb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="azurecr-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="azurecr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="azurecr.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="azuredatabricks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="azuredevopslaunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="azuredigitaltwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -1209,6 +1210,7 @@
 :do { /ip dns static add name="baiducontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="baidupcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="baidustatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="baiduyijian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -1232,6 +1234,7 @@
 :do { /ip dns static add name="bce-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="bce-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="bcebos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="bcehost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="bcelive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="bcfmglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="bcvbw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -1892,7 +1895,9 @@
 :do { /ip dns static add name="canada-beatsbydre.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="capcut.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="capcut.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="capcutapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="capcutcdn-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="capcutstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="carbon.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="careersatfb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="carekit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -2288,6 +2293,7 @@
 :do { /ip dns static add name="cmgadx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="cms-twdigitalassets.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="cn-beijing.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="cn-beijing.maas.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="cn-chengdu.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="cn-guangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="cn-hangzhou.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -2394,6 +2400,7 @@
 :do { /ip dns static add name="cy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="cybermondaybeats4sale.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="cybersport.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="cysuo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="cza84.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dacebook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dahl.su" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -2415,11 +2422,11 @@
 :do { /ip dns static add name="dashly.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dashly.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dashlytrack.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="dashscope.aliyuncs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dashwood360.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="datacloudmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dataliberation.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="datawindexmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="datayi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dayu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dbankcdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -2660,6 +2667,7 @@
 :do { /ip dns static add name="dotmac.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="doubao-dev.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="doubao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="doubao.link" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="doubaoapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="doubaocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="doubleclick-cn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -3435,7 +3443,6 @@
 :do { /ip dns static add name="getpocket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="getsays.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="getsays.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="getsentry.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="getsynapse.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gfacecbook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gfotolia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -3451,8 +3458,6 @@
 :do { /ip dns static add name="gifshow.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="giga.chat" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gigjam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="gio.ren" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="giocdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gipscorp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="git.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gitdrone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -3525,6 +3530,7 @@
 :do { /ip dns static add name="google-syndication.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="google.ad" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="google.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="google.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="google.al" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="google.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="google.as" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -3789,9 +3795,6 @@
 :do { /ip dns static add name="greatwallwine.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gridaware.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="groups.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="growin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="growingio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="growingio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gsadds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gslbdns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gslbdns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -4334,6 +4337,7 @@
 :do { /ip dns static add name="instastyle.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="instgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="instreet.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="int-azure-api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="intagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="intagrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="interforest.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -6324,14 +6328,7 @@
 :do { /ip dns static add name="second-ns.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="securityfeishu.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="securityfs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="segment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="segment.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="segmenthub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="segmentify.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="sensors.umetrip.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="sentry-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="sentry.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="serverlesscloud.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="serverlesslibrary.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="services-apple.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -6582,13 +6579,13 @@
 :do { /ip dns static add name="starlakelab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="starott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="starplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="starrails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="start.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="starwars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="starwarsgalacticstarcruiser.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="starwarskids.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="starworldgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="static-storage.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
-:do { /ip dns static add name="static.hotjar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="static.javhd.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="static.sensorsdata.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="static163.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -6781,6 +6778,7 @@
 :do { /ip dns static add name="tencentcloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentcloudclub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentcloudcr.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="tencentcloudmaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentcloudmarket.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentcloudns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentcloudsec.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -6800,6 +6798,7 @@
 :do { /ip dns static add name="tencentgames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentidentity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="tencentmaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentmiying.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentmusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="tencentproxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -7535,6 +7534,7 @@
 :do { /ip dns static add name="willberiess.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="willberis.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="windows-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="windows-ppe.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="windows.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="windows.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ads-all" } on-error={}
@@ -8368,6 +8368,7 @@
 :do { /ip dns static add name="clickserve.cc-dt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="crl.versign.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="dartsearch-cn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="disney.my.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="fbcdn-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="github-api.arkoselabs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="gog-cdn-lumen.secure2.footprint.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
@@ -8391,6 +8392,12 @@
 :do { /ip dns static add name="mozilla-ohttp.fastly-edge.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="mozilla.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="mwf-service.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="o207216.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="o207216.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="o30969.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="o33249.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="o33249.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="o4504926511693824.ingest.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="officecdn-microsoft-com.akamaized.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="ood.opsource.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="openai.qualtrics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
@@ -8406,6 +8413,10 @@
 :do { /ip dns static add name="recaptcha.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="report.ap.yandex-net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="rink.hockeyapp.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="roovza-launches.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="roovza.inapps.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="roovza.launches.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
+:do { /ip dns static add name="roovza.skadsdk.appsflyersdk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="sberpro.vedomosti.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="spotify.map.fastly.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}
 :do { /ip dns static add name="spotify.map.fastlylb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-ads-all" } on-error={}

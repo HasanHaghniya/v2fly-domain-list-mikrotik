@@ -1409,6 +1409,7 @@
 :do { /ip dns static add name="stargazer-games.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="starott.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="starplus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
+:do { /ip dns static add name="starrails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="start.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="starwars.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="starwarsbattlefront.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
@@ -1450,6 +1451,8 @@
 :do { /ip dns static add name="stellasora.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="streamingdisney.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="subscene.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
+:do { /ip dns static add name="suno.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
+:do { /ip dns static add name="suno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="supercell.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="supercell.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="supercellcreators.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment" } on-error={}

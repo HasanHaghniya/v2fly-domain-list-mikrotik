@@ -1,4 +1,5 @@
 0.0.0.0 91.com
+0.0.0.0 aipage.cn
 0.0.0.0 aipage.com
 0.0.0.0 antpcdn.com
 0.0.0.0 apollo.auto
@@ -14,6 +15,7 @@
 0.0.0.0 baiducontent.com
 0.0.0.0 baidupcs.com
 0.0.0.0 baidustatic.com
+0.0.0.0 baiduyijian.com
 0.0.0.0 baiduyuncdn.cn
 0.0.0.0 baiduyuncdn.com
 0.0.0.0 baiduyuncdn.net
@@ -23,6 +25,7 @@
 0.0.0.0 bce-cdn.com
 0.0.0.0 bce-cdn.net
 0.0.0.0 bcebos.com
+0.0.0.0 bcehost.com
 0.0.0.0 bcelive.com
 0.0.0.0 bdcloudapi.com
 0.0.0.0 bdimg.com
@@ -36,6 +39,7 @@
 0.0.0.0 bdydns.net
 0.0.0.0 chuanke.com
 0.0.0.0 combofin.com
+0.0.0.0 cysuo.com
 0.0.0.0 dlnel.com
 0.0.0.0 dlnel.org
 0.0.0.0 duapp.com

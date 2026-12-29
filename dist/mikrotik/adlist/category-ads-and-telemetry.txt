@@ -362,6 +362,7 @@
 0.0.0.0 ai.studio
 0.0.0.0 aigc-cloud.com
 0.0.0.0 aihst8.com
+0.0.0.0 aipage.cn
 0.0.0.0 aipage.com
 0.0.0.0 aireads.cn
 0.0.0.0 airnut.com
@@ -1067,6 +1068,7 @@
 0.0.0.0 appmediagroup.com
 0.0.0.0 apps5.oingo.com
 0.0.0.0 appserviceenvironment.cn
+0.0.0.0 appsflyer.com
 0.0.0.0 appsflyersdk.com
 0.0.0.0 appsmail.ru
 0.0.0.0 appspot.com
@@ -1232,6 +1234,7 @@
 0.0.0.0 azurecosmosdb.net
 0.0.0.0 azurecr-test.cn
 0.0.0.0 azurecr.cn
+0.0.0.0 azurecr.io
 0.0.0.0 azuredatabricks.net
 0.0.0.0 azuredevopslaunch.com
 0.0.0.0 azuredigitaltwin.com
@@ -1277,6 +1280,7 @@
 0.0.0.0 baiducontent.com
 0.0.0.0 baidupcs.com
 0.0.0.0 baidustatic.com
+0.0.0.0 baiduyijian.com
 0.0.0.0 baiduyuncdn.cn
 0.0.0.0 baiduyuncdn.com
 0.0.0.0 baiduyuncdn.net
@@ -1300,6 +1304,7 @@
 0.0.0.0 bce-cdn.com
 0.0.0.0 bce-cdn.net
 0.0.0.0 bcebos.com
+0.0.0.0 bcehost.com
 0.0.0.0 bcelive.com
 0.0.0.0 bcfmglobal.com
 0.0.0.0 bcvbw.com
@@ -1795,6 +1800,7 @@
 0.0.0.0 buck.build
 0.0.0.0 buckbuild.com
 0.0.0.0 buf35.cn
+0.0.0.0 bugsnag.com
 0.0.0.0 bugzilla.org
 0.0.0.0 build9s.io
 0.0.0.0 building.fun
@@ -1983,7 +1989,9 @@
 0.0.0.0 canada-beatsbydre.com
 0.0.0.0 capcut.cn
 0.0.0.0 capcut.com
+0.0.0.0 capcutapi.com
 0.0.0.0 capcutcdn-us.com
+0.0.0.0 capcutstatic.com
 0.0.0.0 carbon.com
 0.0.0.0 card.io
 0.0.0.0 careersatfb.com
@@ -2440,6 +2448,7 @@
 0.0.0.0 cmgadx.com
 0.0.0.0 cms-twdigitalassets.com
 0.0.0.0 cn-beijing.aliyuncs.com
+0.0.0.0 cn-beijing.maas.aliyuncs.com
 0.0.0.0 cn-chengdu.aliyuncs.com
 0.0.0.0 cn-guangzhou.aliyuncs.com
 0.0.0.0 cn-hangzhou.aliyuncs.com
@@ -2544,6 +2553,7 @@
 0.0.0.0 cy.com
 0.0.0.0 cybermondaybeats4sale.com
 0.0.0.0 cybersport.ru
+0.0.0.0 cysuo.com
 0.0.0.0 cza84.cn
 0.0.0.0 dacebook.com
 0.0.0.0 dahl.su
@@ -2566,10 +2576,12 @@
 0.0.0.0 dashly.io
 0.0.0.0 dashly.me
 0.0.0.0 dashlytrack.app
+0.0.0.0 dashscope.aliyuncs.com
 0.0.0.0 dashwood360.com
 0.0.0.0 datacloudmy.com
 0.0.0.0 dataliberation.org
 0.0.0.0 datawindexmarket.com
+0.0.0.0 datayi.cn
 0.0.0.0 dayu.com
 0.0.0.0 dbank.com
 0.0.0.0 dbankcdn.cn
@@ -2691,7 +2703,6 @@
 0.0.0.0 disney.io
 0.0.0.0 disney.it
 0.0.0.0 disney.my
-0.0.0.0 disney.my.sentry.io
 0.0.0.0 disney.nl
 0.0.0.0 disney.no
 0.0.0.0 disney.ph
@@ -2813,6 +2824,7 @@
 0.0.0.0 dotmac.de
 0.0.0.0 doubao-dev.com
 0.0.0.0 doubao.com
+0.0.0.0 doubao.link
 0.0.0.0 doubaoapps.com
 0.0.0.0 doubaocdn.com
 0.0.0.0 doubleclick-cn.net
@@ -3495,6 +3507,7 @@
 0.0.0.0 frescolib.org
 0.0.0.0 freshhema.com
 0.0.0.0 freshippo.com
+0.0.0.0 freshmarketer.com
 0.0.0.0 friendbook.info
 0.0.0.0 friendfed.com
 0.0.0.0 friendfeed-api.com
@@ -3601,6 +3614,7 @@
 0.0.0.0 getpocket.com
 0.0.0.0 getsays.cn
 0.0.0.0 getsays.com
+0.0.0.0 getsentry.com
 0.0.0.0 getsynapse.io
 0.0.0.0 gfacecbook.com
 0.0.0.0 gfotolia.com
@@ -3616,6 +3630,8 @@
 0.0.0.0 gifshow.com
 0.0.0.0 giga.chat
 0.0.0.0 gigjam.com
+0.0.0.0 gio.ren
+0.0.0.0 giocdn.com
 0.0.0.0 gipscorp.com
 0.0.0.0 git.io
 0.0.0.0 gitdrone.cn
@@ -3694,6 +3710,7 @@
 0.0.0.0 google-syndication.com
 0.0.0.0 google.ad
 0.0.0.0 google.ae
+0.0.0.0 google.ai
 0.0.0.0 google.al
 0.0.0.0 google.am
 0.0.0.0 google.as
@@ -3961,6 +3978,9 @@
 0.0.0.0 greatwallwine.com.cn
 0.0.0.0 gridaware.app
 0.0.0.0 groups.com
+0.0.0.0 growin.cn
+0.0.0.0 growingio.cn
+0.0.0.0 growingio.com
 0.0.0.0 gsadds.com
 0.0.0.0 gslbdns.com
 0.0.0.0 gslbdns.net
@@ -4086,6 +4106,7 @@
 0.0.0.0 host.livekit.cloud
 0.0.0.0 hotbeatsonsale.com
 0.0.0.0 hotfix-api.aliyuncs.com
+0.0.0.0 hotjar.com
 0.0.0.0 hotmail.co
 0.0.0.0 hotmail.com
 0.0.0.0 hotmail.eu
@@ -4505,6 +4526,7 @@
 0.0.0.0 instastyle.tv
 0.0.0.0 instgram.com
 0.0.0.0 instreet.com
+0.0.0.0 int-azure-api.net
 0.0.0.0 intagram.com
 0.0.0.0 intagrm.com
 0.0.0.0 interforest.org
@@ -5117,6 +5139,7 @@
 0.0.0.0 lu1da.cn
 0.0.0.0 lucasfilm.com
 0.0.0.0 luckincoffeecdn.com
+0.0.0.0 luckyorange.com
 0.0.0.0 luckysf.net
 0.0.0.0 ludashi.com
 0.0.0.0 ludosuperstar.cn
@@ -5609,6 +5632,7 @@
 0.0.0.0 more.tv
 0.0.0.0 morphcharts.com
 0.0.0.0 motolia.com
+0.0.0.0 mouseflow.com
 0.0.0.0 moviesanywhere.com
 0.0.0.0 movika.com
 0.0.0.0 mozaws.net
@@ -5848,11 +5872,7 @@
 0.0.0.0 nzwgs.com
 0.0.0.0 o-courier.ru
 0.0.0.0 o-uchi.ru
-0.0.0.0 o207216.ingest.sentry.io
-0.0.0.0 o207216.ingest.us.sentry.io
 0.0.0.0 o3.ru
-0.0.0.0 o33249.ingest.sentry.io
-0.0.0.0 o33249.ingest.us.sentry.io
 0.0.0.0 o365cn.com
 0.0.0.0 o365files.cn
 0.0.0.0 o365weve-dev.com
@@ -5860,7 +5880,6 @@
 0.0.0.0 o365weve.com
 0.0.0.0 o3t.ru
 0.0.0.0 o3team.ru
-0.0.0.0 o4504926511693824.ingest.sentry.io
 0.0.0.0 o7.com
 0.0.0.0 o7mu8.cn
 0.0.0.0 oaistatic.com
@@ -6695,7 +6714,14 @@
 0.0.0.0 securepaypal.info
 0.0.0.0 securityfeishu.cn
 0.0.0.0 securityfs.cn
+0.0.0.0 segment.com
+0.0.0.0 segment.io
+0.0.0.0 segmenthub.com
+0.0.0.0 segmentify.com
 0.0.0.0 sensors.umetrip.com.cn
+0.0.0.0 sentry-cdn.com
+0.0.0.0 sentry.dev
+0.0.0.0 sentry.io
 0.0.0.0 sentry.ppy.sh
 0.0.0.0 serverlesscloud.cn
 0.0.0.0 serverlesslibrary.net
@@ -6951,13 +6977,13 @@
 0.0.0.0 starlakelab.com
 0.0.0.0 starott.com
 0.0.0.0 starplus.com
+0.0.0.0 starrails.com
 0.0.0.0 start.com
 0.0.0.0 starwars.com
 0.0.0.0 starwarsgalacticstarcruiser.com
 0.0.0.0 starwarskids.com
 0.0.0.0 starworldgames.com
 0.0.0.0 static-storage.net
-0.0.0.0 static.hotjar.com
 0.0.0.0 static.javhd.com
 0.0.0.0 static.sensorsdata.cn
 0.0.0.0 static163.net
@@ -7152,6 +7178,7 @@
 0.0.0.0 tencentcloudapi.com
 0.0.0.0 tencentcloudclub.com
 0.0.0.0 tencentcloudcr.com
+0.0.0.0 tencentcloudmaas.com
 0.0.0.0 tencentcloudmarket.com
 0.0.0.0 tencentcloudns.com
 0.0.0.0 tencentcloudsec.com
@@ -7171,6 +7198,7 @@
 0.0.0.0 tencentgames.com
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
+0.0.0.0 tencentmaas.com
 0.0.0.0 tencentmiying.com
 0.0.0.0 tencentmusic.com
 0.0.0.0 tencentproxy.com
@@ -7504,6 +7532,7 @@
 0.0.0.0 videobreakdown.com
 0.0.0.0 videodelivery.net
 0.0.0.0 videoindexer.ai
+0.0.0.0 videopress.com
 0.0.0.0 videoself.cn
 0.0.0.0 videoxiaoyouxi.com
 0.0.0.0 viewpointsfromfacebook.com
@@ -7743,6 +7772,7 @@
 0.0.0.0 vsmarketplacebadge.apphb.com
 0.0.0.0 vxo7tu.com
 0.0.0.0 vzuu.com
+0.0.0.0 w.org
 0.0.0.0 wa.me
 0.0.0.0 wahaha.com.cn
 0.0.0.0 waildberies.ru
@@ -7914,6 +7944,7 @@
 0.0.0.0 willberiess.ru
 0.0.0.0 willberis.ru
 0.0.0.0 windows-int.net
+0.0.0.0 windows-ppe.net
 0.0.0.0 windows.com
 0.0.0.0 windows.net
 0.0.0.0 windows.nl
@@ -7944,6 +7975,11 @@
 0.0.0.0 womenwill.id
 0.0.0.0 womenwill.in
 0.0.0.0 womenwill.mx
+0.0.0.0 wordcamp.org
+0.0.0.0 wordpress.com
+0.0.0.0 wordpress.net
+0.0.0.0 wordpress.org
+0.0.0.0 wordpress.tv
 0.0.0.0 workers.dev
 0.0.0.0 workplace.com
 0.0.0.0 workplaceusecases.com
@@ -7957,7 +7993,10 @@
 0.0.0.0 wotgame.cn
 0.0.0.0 wowsgame.cn
 0.0.0.0 woxihuan.com
+0.0.0.0 wp-themes.com
+0.0.0.0 wp.com
 0.0.0.0 wpewebkit.org
+0.0.0.0 wpvip.com
 0.0.0.0 writingo-editor.com
 0.0.0.0 writingo.net
 0.0.0.0 wskwai.com

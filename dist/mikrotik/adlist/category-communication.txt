@@ -118,6 +118,7 @@
 0.0.0.0 slackcertified.com
 0.0.0.0 slackdemo.com
 0.0.0.0 slackhq.com
+0.0.0.0 stel.com
 0.0.0.0 t.me
 0.0.0.0 tdesktop.com
 0.0.0.0 teamspeak-services.com

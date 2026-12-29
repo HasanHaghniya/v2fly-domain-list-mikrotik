@@ -1174,6 +1174,7 @@
 :do { /ip dns static add name="azurecosmosdb.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="azurecr-test.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="azurecr.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="azurecr.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="azuredatabricks.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="azuredevopslaunch.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="azuredigitaltwin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
@@ -3310,6 +3311,7 @@
 :do { /ip dns static add name="google-syndication.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="google.ad" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="google.ae" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="google.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="google.al" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="google.am" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="google.as" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
@@ -4099,6 +4101,7 @@
 :do { /ip dns static add name="instaplayer.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="instastyle.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="instgram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="int-azure-api.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="intagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="intagrm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="intc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
@@ -5882,6 +5885,7 @@
 :do { /ip dns static add name="reg.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="registeridm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="registry.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="regprivate.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="relateiq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="renderingtoolkit.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="renovacionoffice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
@@ -6326,6 +6330,8 @@
 :do { /ip dns static add name="sun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="sundanceignite2016.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="sundayready.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="suno.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="suno.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="supersrv.de" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="support-uber.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="supportfacebook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
@@ -6890,6 +6896,7 @@
 :do { /ip dns static add name="wifi-mx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="wifiman.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="windows-int.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="windows-ppe.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="windows.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="windows.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="windows.nl" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}

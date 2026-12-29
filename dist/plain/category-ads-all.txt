@@ -368,6 +368,7 @@ ai.dev
 ai.studio
 aigc-cloud.com
 aihst8.com
+aipage.cn
 aipage.com
 aireads.cn
 airnut.com
@@ -1005,7 +1006,6 @@ applw.com
 appmediagroup.com
 apps5.oingo.com
 appserviceenvironment.cn
-appsflyersdk.com
 appsmail.ru
 appspot.com
 appsto.re
@@ -1169,6 +1169,7 @@ azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn
 azurecr.cn
+azurecr.io
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -1214,6 +1215,7 @@ baidubcr.com
 baiducontent.com
 baidupcs.com
 baidustatic.com
+baiduyijian.com
 baiduyuncdn.cn
 baiduyuncdn.com
 baiduyuncdn.net
@@ -1237,6 +1239,7 @@ bce-cdn.cn
 bce-cdn.com
 bce-cdn.net
 bcebos.com
+bcehost.com
 bcelive.com
 bcfmglobal.com
 bcvbw.com
@@ -1899,7 +1902,9 @@ campuslondon.com
 canada-beatsbydre.com
 capcut.cn
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 carbon.com
 careersatfb.com
 carekit.org
@@ -2299,6 +2304,7 @@ clubx5.ru
 cmgadx.com
 cms-twdigitalassets.com
 cn-beijing.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
 cn-chengdu.aliyuncs.com
 cn-guangzhou.aliyuncs.com
 cn-hangzhou.aliyuncs.com
@@ -2406,6 +2412,7 @@ cxhub.ru
 cy.com
 cybermondaybeats4sale.com
 cybersport.ru
+cysuo.com
 cza84.cn
 dacebook.com
 dahl.su
@@ -2428,11 +2435,11 @@ dashly.help
 dashly.io
 dashly.me
 dashlytrack.app
+dashscope.aliyuncs.com
 dashwood360.com
 datacloudmy.com
 dataliberation.org
 datawindexmarket.com
-datayi.cn
 dayu.com
 dbank.com
 dbankcdn.cn
@@ -2552,6 +2559,7 @@ disney.in
 disney.io
 disney.it
 disney.my
+disney.my.sentry.io
 disney.nl
 disney.no
 disney.ph
@@ -2673,6 +2681,7 @@ dothework.cn
 dotmac.de
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 doubleclick-cn.net
@@ -3449,7 +3458,6 @@ getpersonas.com
 getpocket.com
 getsays.cn
 getsays.com
-getsentry.com
 getsynapse.io
 gfacecbook.com
 gfotolia.com
@@ -3465,8 +3473,6 @@ ghe.com
 gifshow.com
 giga.chat
 gigjam.com
-gio.ren
-giocdn.com
 gipscorp.com
 git.io
 gitdrone.cn
@@ -3545,6 +3551,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 google-syndication.com
 google.ad
 google.ae
+google.ai
 google.al
 google.am
 google.as
@@ -3812,9 +3819,6 @@ graphengine.io
 greatwallwine.com.cn
 gridaware.app
 groups.com
-growin.cn
-growingio.cn
-growingio.com
 gsadds.com
 gslbdns.com
 gslbdns.net
@@ -4365,6 +4369,7 @@ instaplayer.net
 instastyle.tv
 instgram.com
 instreet.com
+int-azure-api.net
 intagram.com
 intagrm.com
 interforest.org
@@ -5696,7 +5701,12 @@ nxta.org
 nzwgs.com
 o-courier.ru
 o-uchi.ru
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o3.ru
+o30969.ingest.us.sentry.io
+o33249.ingest.sentry.io
+o33249.ingest.us.sentry.io
 o365cn.com
 o365files.cn
 o365weve-dev.com
@@ -5704,6 +5714,7 @@ o365weve-ppe.com
 o365weve.com
 o3t.ru
 o3team.ru
+o4504926511693824.ingest.sentry.io
 o7.com
 o7mu8.cn
 oaistatic.com
@@ -6260,6 +6271,10 @@ rocksdb.com
 rocksdb.net
 rocksdb.org
 rongshuxia.com
+roovza-launches.appsflyersdk.com
+roovza.inapps.appsflyersdk.com
+roovza.launches.appsflyersdk.com
+roovza.skadsdk.appsflyersdk.com
 rostaxi.org
 rostelecom-rb.ru
 rostelecom.ru
@@ -6376,14 +6391,7 @@ second-ns.com
 second-ns.de
 securityfeishu.cn
 securityfs.cn
-segment.com
-segment.io
-segmenthub.com
-segmentify.com
 sensors.umetrip.com.cn
-sentry-cdn.com
-sentry.dev
-sentry.io
 serverlesscloud.cn
 serverlesslibrary.net
 services-apple.net
@@ -6639,13 +6647,13 @@ starbuckssummergame.com
 starlakelab.com
 starott.com
 starplus.com
+starrails.com
 start.com
 starwars.com
 starwarsgalacticstarcruiser.com
 starwarskids.com
 starworldgames.com
 static-storage.net
-static.hotjar.com
 static.javhd.com
 static.sensorsdata.cn
 static163.net
@@ -6842,6 +6850,7 @@ tencentcloud.com
 tencentcloudapi.com
 tencentcloudclub.com
 tencentcloudcr.com
+tencentcloudmaas.com
 tencentcloudmarket.com
 tencentcloudns.com
 tencentcloudsec.com
@@ -6861,6 +6870,7 @@ tencentelasticsearch.com
 tencentgames.com
 tencentid.com
 tencentidentity.com
+tencentmaas.com
 tencentmiying.com
 tencentmusic.com
 tencentproxy.com
@@ -7598,6 +7608,7 @@ wiliberes.ru
 willberiess.ru
 willberis.ru
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl

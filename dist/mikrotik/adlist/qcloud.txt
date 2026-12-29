@@ -224,6 +224,7 @@
 0.0.0.0 tencentcloudapi.com
 0.0.0.0 tencentcloudclub.com
 0.0.0.0 tencentcloudcr.com
+0.0.0.0 tencentcloudmaas.com
 0.0.0.0 tencentcloudmarket.com
 0.0.0.0 tencentcloudns.com
 0.0.0.0 tencentcloudsec.com
@@ -242,6 +243,7 @@
 0.0.0.0 tencentelasticsearch.com
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
+0.0.0.0 tencentmaas.com
 0.0.0.0 tencentproxy.com
 0.0.0.0 tencentrio.com
 0.0.0.0 tencenttid.com

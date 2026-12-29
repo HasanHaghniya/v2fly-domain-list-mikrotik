@@ -72,6 +72,7 @@
 0.0.0.0 azurecosmosdb.net
 0.0.0.0 azurecr-test.cn
 0.0.0.0 azurecr.cn
+0.0.0.0 azurecr.io
 0.0.0.0 azuredatabricks.net
 0.0.0.0 azuredevopslaunch.com
 0.0.0.0 azuredigitaltwin.com
@@ -115,6 +116,7 @@
 0.0.0.0 devopsms.com
 0.0.0.0 gotcosmos.com
 0.0.0.0 hdinsightservices.cn
+0.0.0.0 int-azure-api.net
 0.0.0.0 management-azure-devices-int.net
 0.0.0.0 management-azure-devices-provisioning.cn
 0.0.0.0 management-azure-devices.cn

@@ -230,6 +230,7 @@
 0.0.0.0 bm-bank.ru
 0.0.0.0 bmwbank.ru
 0.0.0.0 boc.ru
+0.0.0.0 bonuscake.ru
 0.0.0.0 book-catalog.ru
 0.0.0.0 book1917.live
 0.0.0.0 booking-tec.ru
@@ -484,6 +485,7 @@
 0.0.0.0 etna.ai
 0.0.0.0 etradebook.ru
 0.0.0.0 eurasiadaily.su
+0.0.0.0 eventtrace.ru
 0.0.0.0 evrasia.rest
 0.0.0.0 evrofinance.ru
 0.0.0.0 ewisdom.us.kg
@@ -879,6 +881,7 @@
 0.0.0.0 lerna.ru
 0.0.0.0 letai.ru
 0.0.0.0 lexgarant.com
+0.0.0.0 li.ru
 0.0.0.0 lifestyle-tec.ru
 0.0.0.0 ligadobra.ru
 0.0.0.0 ligastavok-csr.ru
@@ -886,6 +889,7 @@
 0.0.0.0 lipetsk.ru
 0.0.0.0 list.ru
 0.0.0.0 litres.ru
+0.0.0.0 liveinternet.ru
 0.0.0.0 lockobank.ru
 0.0.0.0 lovina.app
 0.0.0.0 lovit.ru
@@ -911,6 +915,8 @@
 0.0.0.0 mcs.st
 0.0.0.0 mcx.ru
 0.0.0.0 medflex.ru
+0.0.0.0 mediametrics.ru
+0.0.0.0 mediascope.net
 0.0.0.0 mediumquality.ru
 0.0.0.0 medlock.ru
 0.0.0.0 medrocket.me
@@ -1278,6 +1284,7 @@
 0.0.0.0 reg.ru
 0.0.0.0 regard.ru
 0.0.0.0 regionvideo.ru
+0.0.0.0 regprivate.ru
 0.0.0.0 rencapbank.ru
 0.0.0.0 rencredit.ru
 0.0.0.0 renins.com
@@ -1674,6 +1681,7 @@
 0.0.0.0 tiwi.pro
 0.0.0.0 tkbbank.ru
 0.0.0.0 tmiaf.ru
+0.0.0.0 tns-counter.ru
 0.0.0.0 tochka-tech.com
 0.0.0.0 tochka.com
 0.0.0.0 tok.media
@@ -1883,6 +1891,7 @@
 0.0.0.0 wallberis.ru
 0.0.0.0 warehouse.domains
 0.0.0.0 watchingthehawks.com
+0.0.0.0 wavesend.ru
 0.0.0.0 wb-bank.ru
 0.0.0.0 wb-basket.ru
 0.0.0.0 wb-cloud.ru
@@ -2055,6 +2064,9 @@
 0.0.0.0 ya.cc
 0.0.0.0 ya.ru
 0.0.0.0 yadi.sk
+0.0.0.0 yadro.com
+0.0.0.0 yadro.ru
+0.0.0.0 yadrocom.ru
 0.0.0.0 yads.tech
 0.0.0.0 yaklass.ru
 0.0.0.0 yakutia.ru

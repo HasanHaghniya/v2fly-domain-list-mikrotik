@@ -5,4 +5,5 @@
 0.0.0.0 hoyolab.com
 0.0.0.0 hoyoverse.com
 0.0.0.0 n0vadesktop.com
+0.0.0.0 starrails.com
 0.0.0.0 zenlesszonezero.com

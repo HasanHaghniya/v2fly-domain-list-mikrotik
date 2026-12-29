@@ -3,6 +3,7 @@
 0.0.0.0 grok.com
 0.0.0.0 grokbot.com
 0.0.0.0 grokipedia.com
+0.0.0.0 o30969.ingest.us.sentry.io
 0.0.0.0 periscope.tv
 0.0.0.0 pscp.tv
 0.0.0.0 t.co

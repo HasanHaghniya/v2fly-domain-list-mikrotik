@@ -103,6 +103,12 @@
 :do { /ip dns static add name="aligames.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="aliwx.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="aliwx.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="allsaints.group" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="allsaints.site" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="allsaints.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="allsaintsapp.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="allsaintsm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="allsaintsmusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="amemv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="amemv.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="amemv.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
@@ -116,6 +122,11 @@
 :do { /ip dns static add name="arcaea.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="arknights.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="arknights.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="asofme.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="asofme.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="asofone.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="asofone.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="asofone.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="astral-vector.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="atianqi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="awemeughun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}

@@ -19,6 +19,7 @@
 :do { /ip dns static add name="gemini.gstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-gemini" } on-error={}
 :do { /ip dns static add name="gemma.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-gemini" } on-error={}
 :do { /ip dns static add name="generativeai.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-gemini" } on-error={}
+:do { /ip dns static add name="google.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-gemini" } on-error={}
 :do { /ip dns static add name="jules.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-gemini" } on-error={}
 :do { /ip dns static add name="jules.google.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-gemini" } on-error={}
 :do { /ip dns static add name="labs.google" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:google-gemini" } on-error={}

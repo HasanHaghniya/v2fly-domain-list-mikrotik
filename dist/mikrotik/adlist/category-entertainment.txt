@@ -1571,6 +1571,7 @@
 0.0.0.0 stargazer-games.com
 0.0.0.0 starott.com
 0.0.0.0 starplus.com
+0.0.0.0 starrails.com
 0.0.0.0 start.ru
 0.0.0.0 starwars.com
 0.0.0.0 starwarsbattlefront.com
@@ -1628,6 +1629,8 @@
 0.0.0.0 stellasora.jp
 0.0.0.0 streamingdisney.net
 0.0.0.0 subscene.com
+0.0.0.0 suno.ai
+0.0.0.0 suno.com
 0.0.0.0 supercell.com
 0.0.0.0 supercell.helpshift.com
 0.0.0.0 supercell.net

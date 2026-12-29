@@ -595,7 +595,9 @@
 0.0.0.0 caiyu.com
 0.0.0.0 capcut.cn
 0.0.0.0 capcut.com
+0.0.0.0 capcutapi.com
 0.0.0.0 capcutcdn-us.com
+0.0.0.0 capcutstatic.com
 0.0.0.0 ccb-life.com.cn
 0.0.0.0 ccb.cn
 0.0.0.0 ccb.com
@@ -900,6 +902,7 @@
 0.0.0.0 cmread.com
 0.0.0.0 cmvideo.cn
 0.0.0.0 cn-beijing.aliyuncs.com
+0.0.0.0 cn-beijing.maas.aliyuncs.com
 0.0.0.0 cn-chengdu.aliyuncs.com
 0.0.0.0 cn-guangzhou.aliyuncs.com
 0.0.0.0 cn-hangzhou.aliyuncs.com
@@ -973,6 +976,7 @@
 0.0.0.0 damai.cn
 0.0.0.0 danniao.com
 0.0.0.0 dao123.com
+0.0.0.0 dashscope.aliyuncs.com
 0.0.0.0 datawindexmarket.com
 0.0.0.0 dayu.com
 0.0.0.0 dbank.com
@@ -1089,6 +1093,7 @@
 0.0.0.0 doticloud.com
 0.0.0.0 doubao-dev.com
 0.0.0.0 doubao.com
+0.0.0.0 doubao.link
 0.0.0.0 doubaoapps.com
 0.0.0.0 doubaocdn.com
 0.0.0.0 doubo03.com
@@ -2506,6 +2511,7 @@
 0.0.0.0 tencentcloudapi.com
 0.0.0.0 tencentcloudclub.com
 0.0.0.0 tencentcloudcr.com
+0.0.0.0 tencentcloudmaas.com
 0.0.0.0 tencentcloudmarket.com
 0.0.0.0 tencentcloudns.com
 0.0.0.0 tencentcloudsec.com
@@ -2525,6 +2531,7 @@
 0.0.0.0 tencentgames.com
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
+0.0.0.0 tencentmaas.com
 0.0.0.0 tencentmiying.com
 0.0.0.0 tencentmusic.com
 0.0.0.0 tencentproxy.com

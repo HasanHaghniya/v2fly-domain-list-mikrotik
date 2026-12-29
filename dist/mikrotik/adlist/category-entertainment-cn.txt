@@ -104,6 +104,12 @@
 0.0.0.0 aligames.com
 0.0.0.0 aliwx.com.cn
 0.0.0.0 aliwx.net
+0.0.0.0 allsaints.group
+0.0.0.0 allsaints.site
+0.0.0.0 allsaints.tv
+0.0.0.0 allsaintsapp.cn
+0.0.0.0 allsaintsm.com
+0.0.0.0 allsaintsmusic.com
 0.0.0.0 amemv.cn
 0.0.0.0 amemv.com
 0.0.0.0 amemv.net
@@ -117,6 +123,11 @@
 0.0.0.0 arcaea.cn
 0.0.0.0 arknights.com
 0.0.0.0 arknights.com.cn
+0.0.0.0 asofme.cn
+0.0.0.0 asofme.com
+0.0.0.0 asofone.cn
+0.0.0.0 asofone.com
+0.0.0.0 asofone.xyz
 0.0.0.0 astral-vector.com
 0.0.0.0 atianqi.com
 0.0.0.0 awemeughun.com

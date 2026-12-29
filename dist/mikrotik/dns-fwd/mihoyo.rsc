@@ -21,6 +21,7 @@
 :do { /ip dns static add name="mihoyomall.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mihoyo" } on-error={}
 :do { /ip dns static add name="miyoushe.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mihoyo" } on-error={}
 :do { /ip dns static add name="n0vadesktop.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mihoyo" } on-error={}
+:do { /ip dns static add name="starrails.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mihoyo" } on-error={}
 :do { /ip dns static add name="themisweeps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mihoyo" } on-error={}
 :do { /ip dns static add name="yuanshen.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mihoyo" } on-error={}
 :do { /ip dns static add name="zenlesszonezero.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:mihoyo" } on-error={}

@@ -1,5 +1,7 @@
 0.0.0.0 dtf.ru
 0.0.0.0 joyreactor.cc
+0.0.0.0 li.ru
+0.0.0.0 liveinternet.ru
 0.0.0.0 opennet.dev
 0.0.0.0 opennet.ru
 0.0.0.0 pikabu.ru

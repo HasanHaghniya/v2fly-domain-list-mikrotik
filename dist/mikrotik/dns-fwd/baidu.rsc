@@ -2,6 +2,7 @@
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:baidu"]
 :do { /ip dns static add name="91.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
+:do { /ip dns static add name="aipage.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="aipage.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="antpcdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="apollo.auto" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
@@ -17,6 +18,7 @@
 :do { /ip dns static add name="baiducontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="baidupcs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="baidustatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
+:do { /ip dns static add name="baiduyijian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="baiduyuncdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
@@ -26,6 +28,7 @@
 :do { /ip dns static add name="bce-cdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="bce-cdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="bcebos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
+:do { /ip dns static add name="bcehost.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="bcelive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="bdcloudapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="bdimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
@@ -39,6 +42,7 @@
 :do { /ip dns static add name="bdydns.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="chuanke.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="combofin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
+:do { /ip dns static add name="cysuo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="dlnel.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="dlnel.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}
 :do { /ip dns static add name="duapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:baidu" } on-error={}

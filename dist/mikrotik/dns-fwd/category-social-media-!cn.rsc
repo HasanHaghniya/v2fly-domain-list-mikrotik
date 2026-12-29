@@ -12,6 +12,7 @@
 :do { /ip dns static add name="acheterfollowersinstagram.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="ads-twitter.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="advancediddetection.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
+:do { /ip dns static add name="alive.bar" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="apiok.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="askfacebook.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="askfacebook.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
@@ -556,6 +557,7 @@
 :do { /ip dns static add name="twvid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="userapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="userapi.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
+:do { /ip dns static add name="utopia.cool" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="viewpointsfromfacebook.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="vine.co" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="vk-analytics.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-!cn" } on-error={}
@@ -608,3 +610,4 @@
 :do { /ip dns static add name="fbcdn-a.akamaihd.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="licdn.cn.cdn20.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-social-media-!cn" } on-error={}
 :do { /ip dns static add name="linkedin.sc.omtrdc.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-social-media-!cn" } on-error={}
+:do { /ip dns static add name="o30969.ingest.us.sentry.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-social-media-!cn" } on-error={}

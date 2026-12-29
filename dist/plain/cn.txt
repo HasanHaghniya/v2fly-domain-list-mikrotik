@@ -574,6 +574,7 @@ aihst8.com
 aihuishou.com
 aiketour.com
 aiops.com
+aipage.cn
 aipage.com
 aipai.com
 aiqicha.cn
@@ -745,6 +746,12 @@ allday.work
 allflow.cn
 allhistory.com
 alloyteam.com
+allsaints.group
+allsaints.site
+allsaints.tv
+allsaintsapp.cn
+allsaintsm.com
+allsaintsmusic.com
 allwinnertech.com
 allyes.com
 alookweb.com
@@ -864,6 +871,11 @@ asklib.com
 asklink.com
 asktug.com
 asmlink.cn
+asofme.cn
+asofme.com
+asofone.cn
+asofone.com
+asofone.xyz
 astral-vector.com
 atatech.org
 atianqi.com
@@ -939,6 +951,7 @@ baidufree.com
 baidupan.com
 baidupcs.com
 baidustatic.com
+baiduyijian.com
 baiduyuncdn.cn
 baiduyuncdn.com
 baiduyuncdn.net
@@ -1004,6 +1017,7 @@ bce-cdn.cn
 bce-cdn.com
 bce-cdn.net
 bcebos.com
+bcehost.com
 bcelive.com
 bcfmglobal.com
 bcvbw.com
@@ -1424,7 +1438,9 @@ caocaokeji.cn
 caoliao.net
 capcut.cn
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 capitalonline.net
 cardbaobao.com
 carnoc.com
@@ -1477,6 +1493,7 @@ cczq.com
 cczq.net
 cd120.com
 cd120.info
+cddyjy.com
 cdkeynogap.com
 cdn-go.cn
 cdn20.com
@@ -1655,6 +1672,7 @@ cg3da.com
 cgames.com
 cgbchina.com.cn
 cgigc.com.cn
+cgsan.com
 cgws.com
 cgyouxi.com
 ch.com
@@ -2003,6 +2021,7 @@ cmpay.com
 cmread.com
 cmvideo.cn
 cn-beijing.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
 cn-chengdu.aliyuncs.com
 cn-guangzhou.aliyuncs.com
 cn-hangzhou.aliyuncs.com
@@ -2276,6 +2295,7 @@ cyctapp.com
 cydiabc.top
 cyol.com
 cyol.net
+cysuo.com
 cyts.com
 cytxl.com.cn
 cyzone.cn
@@ -2314,6 +2334,7 @@ daogou.ai
 daojia.com
 daotudashi.com
 daovoice.io
+dashscope.aliyuncs.com
 datacon.org.cn
 dataeye.com
 datasea.cn
@@ -2552,6 +2573,7 @@ douban.fm
 doubanio.com
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 doubo03.com
@@ -4427,6 +4449,7 @@ kcbebank.com
 kcdnvip.com
 kcttpa.com
 kd100.com
+kdgalaxy.com
 kdocs.cn
 kdslife.com
 ke.com
@@ -5145,6 +5168,7 @@ mingxuan.store
 mingyuanfund.com
 mingyuanyun.com
 minhangshi.com
+minimax.cn
 minimaxi.com
 minitiao.com
 mioffice.cn
@@ -5190,6 +5214,7 @@ modelarts-infer.com
 modelarts-maas.cn
 modelarts-maas.com
 modelers.cn
+modelscope.cn
 modernjs.cn
 modex.com.cn
 moedu.com
@@ -5830,6 +5855,7 @@ qiantucdn.com
 qianuni.com
 qianwen.com
 qianwenai.com
+qianwenaiapi.com
 qianxin.com
 qianxincdn.com
 qianxuecloud.com
@@ -6273,6 +6299,7 @@ shzq.com
 si12333.cn
 sichuanair.com
 sifou.com
+siliconflow.cn
 simei8.com
 simuwang.com
 sina.cn
@@ -6756,6 +6783,7 @@ tencentcloud.com
 tencentcloudapi.com
 tencentcloudclub.com
 tencentcloudcr.com
+tencentcloudmaas.com
 tencentcloudmarket.com
 tencentcloudns.com
 tencentcloudsec.com
@@ -6775,6 +6803,7 @@ tencentelasticsearch.com
 tencentgames.com
 tencentid.com
 tencentidentity.com
+tencentmaas.com
 tencentmiying.com
 tencentmusic.com
 tencentproxy.com
@@ -8036,6 +8065,7 @@ yinhang123.net
 yinxiang.com
 yinyuetai.com
 yinzhaowang.com
+yiqiaigc.com
 yiqianbao.com
 yiqifa.com
 yiqifa.org
@@ -8407,6 +8437,7 @@ zjol.com.cn
 zjshulong.com
 zjstv.com
 zjxhedu.com
+zjxingyun.xin
 zjytxd.cn
 zjytxp.cn
 zjzs.net

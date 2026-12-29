@@ -9,6 +9,7 @@
 0.0.0.0 acheterfollowersinstagram.com
 0.0.0.0 ads-twitter.com
 0.0.0.0 advancediddetection.com
+0.0.0.0 alive.bar
 0.0.0.0 apiok.ru
 0.0.0.0 askfacebook.net
 0.0.0.0 askfacebook.org
@@ -493,6 +494,7 @@
 0.0.0.0 newsfeed.com
 0.0.0.0 nextstop.com
 0.0.0.0 nijimiss.moe
+0.0.0.0 o30969.ingest.us.sentry.io
 0.0.0.0 odkl.ru
 0.0.0.0 odnoklasniki.by
 0.0.0.0 odnoklasniki.ua
@@ -557,6 +559,7 @@
 0.0.0.0 twvid.com
 0.0.0.0 userapi.com
 0.0.0.0 userapi.ru
+0.0.0.0 utopia.cool
 0.0.0.0 viewpointsfromfacebook.com
 0.0.0.0 vine.co
 0.0.0.0 vk-analytics.ru

@@ -12,6 +12,7 @@
 0.0.0.0 building.fun
 0.0.0.0 butterfly-static.cn
 0.0.0.0 butterflyai.cn
+0.0.0.0 chat.baidu.com
 0.0.0.0 chatglm.cn
 0.0.0.0 chatterfly.cn
 0.0.0.0 chatterfly.tencent.com
@@ -41,6 +42,7 @@
 0.0.0.0 diandianlife.top
 0.0.0.0 doubao-dev.com
 0.0.0.0 doubao.com
+0.0.0.0 doubao.link
 0.0.0.0 doubaoapps.com
 0.0.0.0 doubaocdn.com
 0.0.0.0 doudou.com
@@ -83,7 +85,9 @@
 0.0.0.0 miaoyanai.com
 0.0.0.0 mimo.mi.com
 0.0.0.0 mimo.xiaomi.com
+0.0.0.0 minimax.cn
 0.0.0.0 minimaxi.com
+0.0.0.0 modelscope.cn
 0.0.0.0 moonshot.cn
 0.0.0.0 myparallelstory.com
 0.0.0.0 n.cn
@@ -97,6 +101,7 @@
 0.0.0.0 qianwen.aliyun.com
 0.0.0.0 qianwen.com
 0.0.0.0 qianwenai.com
+0.0.0.0 qianwenaiapi.com
 0.0.0.0 rwkv.cn
 0.0.0.0 rwkv.com
 0.0.0.0 safeskill.cn
@@ -107,6 +112,7 @@
 0.0.0.0 sensenova.cn
 0.0.0.0 sensetime.com
 0.0.0.0 shunjing.xin
+0.0.0.0 siliconflow.cn
 0.0.0.0 skillhub.cn
 0.0.0.0 sleeplesshorizon.cn
 0.0.0.0 stepfun.com
@@ -129,6 +135,7 @@
 0.0.0.0 xiezuocat.com
 0.0.0.0 xinghuo.xfyun.cn
 0.0.0.0 xingyeai.com
+0.0.0.0 yiyan.baidu.com
 0.0.0.0 yoma.cn
 0.0.0.0 yuanbao.tencent.com
 0.0.0.0 yuanqi.tencent.com
