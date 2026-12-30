@@ -1860,6 +1860,7 @@
 0.0.0.0 vlbb.ru
 0.0.0.0 vlc.ru
 0.0.0.0 vmailru.net
+0.0.0.0 vneshtbank.ru
 0.0.0.0 volgadmin.ru
 0.0.0.0 volganet.net
 0.0.0.0 volgoduma.ru

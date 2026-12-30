@@ -1218,6 +1218,7 @@
 0.0.0.0 visb.org
 0.0.0.0 vlb100.ru
 0.0.0.0 vlbb.ru
+0.0.0.0 vneshtbank.ru
 0.0.0.0 vtb-direct.com
 0.0.0.0 vtb-grants.fut.ru
 0.0.0.0 vtb.com

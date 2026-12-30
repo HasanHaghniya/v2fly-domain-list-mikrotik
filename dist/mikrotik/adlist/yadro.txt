@@ -1,3 +1,2 @@
 0.0.0.0 yadro.com
-0.0.0.0 yadro.ru
 0.0.0.0 yadrocom.ru

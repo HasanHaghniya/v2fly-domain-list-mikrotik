@@ -21942,6 +21942,7 @@
 :do { /ip dns static add name="vmwservices.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="vmwxw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="vnanchoi.ca" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
+:do { /ip dns static add name="vneshtbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="vnware.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="voa.gov" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}
 :do { /ip dns static add name="voaafaanoromoo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:geolocation-!cn" } on-error={}

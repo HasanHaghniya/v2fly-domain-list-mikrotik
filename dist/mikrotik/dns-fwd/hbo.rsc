@@ -65,3 +65,4 @@
 :do { /ip dns static add name="max.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
 :do { /ip dns static add name="maxgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
 :do { /ip dns static add name="redbyhbo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:hbo" } on-error={}
+:do { /ip dns static add name="d1mgq2hv32qvw2.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:hbo" } on-error={}

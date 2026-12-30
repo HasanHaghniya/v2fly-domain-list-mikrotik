@@ -1933,6 +1933,7 @@
 :do { /ip dns static add name="d1g1f25tn8m2e6.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="d1k2us671qcoau.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="d1m7jfoe9zdc1j.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment" } on-error={}
+:do { /ip dns static add name="d1mgq2hv32qvw2.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="d1mhjrowxxagfy.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="d1ndex63qxojbr.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment" } on-error={}
 :do { /ip dns static add name="d1nu566dreq9vj.cloudfront.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=no comment="v2fly:category-entertainment" } on-error={}

@@ -1218,6 +1218,7 @@
 :do { /ip dns static add name="visb.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vlb100.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vlbb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vneshtbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vtb-direct.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vtb-grants.fut.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vtb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}

@@ -1859,6 +1859,7 @@
 :do { /ip dns static add name="vlbb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="vlc.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="vmailru.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
+:do { /ip dns static add name="vneshtbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="volgadmin.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="volganet.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="volgoduma.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
