@@ -3955,6 +3955,7 @@
 :do { /ip dns static add name="nudelive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-porn" } on-error={}
 :do { /ip dns static add name="nudematurewomenpics.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-porn" } on-error={}
 :do { /ip dns static add name="nudemilfporn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-porn" } on-error={}
+:do { /ip dns static add name="nudeov.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-porn" } on-error={}
 :do { /ip dns static add name="nudes7.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-porn" } on-error={}
 :do { /ip dns static add name="nudespree.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-porn" } on-error={}
 :do { /ip dns static add name="nudeteen.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-porn" } on-error={}

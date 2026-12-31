@@ -9,6 +9,7 @@
 0.0.0.0 blyun.com
 0.0.0.0 cae.cn
 0.0.0.0 cas.cn
+0.0.0.0 cass.cn
 0.0.0.0 ccf.org.cn
 0.0.0.0 chaoxing.cc
 0.0.0.0 chaoxing.com

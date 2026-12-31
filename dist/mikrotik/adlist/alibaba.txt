@@ -163,6 +163,7 @@
 0.0.0.0 doservice.com
 0.0.0.0 dratio.com
 0.0.0.0 duanqu.com
+0.0.0.0 effirst.com
 0.0.0.0 ele.me
 0.0.0.0 ele.to
 0.0.0.0 eleme.cn

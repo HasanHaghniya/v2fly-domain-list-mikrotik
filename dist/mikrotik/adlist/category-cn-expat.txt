@@ -110,6 +110,7 @@
 0.0.0.0 ai-guardrail.com
 0.0.0.0 ai-guardrail.com.cn
 0.0.0.0 ai-kaleidoscope.com
+0.0.0.0 aibank.com
 0.0.0.0 aigc-cloud.com
 0.0.0.0 aihst8.com
 0.0.0.0 airchina.ae
@@ -782,6 +783,7 @@
 0.0.0.0 cignacmb.com
 0.0.0.0 cignacmbamc.com
 0.0.0.0 citic-prudential.com.cn
+0.0.0.0 citicaibank.cn
 0.0.0.0 citicbank.com
 0.0.0.0 citiccapital.com
 0.0.0.0 citiciam.com
@@ -1040,6 +1042,7 @@
 0.0.0.0 didichuxing.com
 0.0.0.0 didiglobal.com
 0.0.0.0 didimobility.co.jp
+0.0.0.0 didipayment.com.cn
 0.0.0.0 didistatic.com
 0.0.0.0 diditaxi.com.cn
 0.0.0.0 dig.bdurl.net
@@ -1146,6 +1149,7 @@
 0.0.0.0 edgeone.cool
 0.0.0.0 edgeonedy1.com
 0.0.0.0 eduapaashwc.com
+0.0.0.0 effirst.com
 0.0.0.0 ele.me
 0.0.0.0 ele.to
 0.0.0.0 eleme.cn
@@ -1378,6 +1382,7 @@
 0.0.0.0 hongyibo.com.cn
 0.0.0.0 hotfix-api.aliyuncs.com
 0.0.0.0 hr-welink.com
+0.0.0.0 hstong.com
 0.0.0.0 hsz71.cn
 0.0.0.0 huasheng.cn
 0.0.0.0 huawei.cn
@@ -1934,11 +1939,13 @@
 0.0.0.0 mioffice.cn
 0.0.0.0 miot-spec.org
 0.0.0.0 mipay.com
+0.0.0.0 mipay.net
 0.0.0.0 missevan.com
 0.0.0.0 missjia.net
 0.0.0.0 mitvos.com
 0.0.0.0 miui.com
 0.0.0.0 miwifi.com
+0.0.0.0 mixiaojin.com
 0.0.0.0 mle5p.cn
 0.0.0.0 mmarket.com
 0.0.0.0 mmarket6.com
@@ -2029,6 +2036,7 @@
 0.0.0.0 o7mu8.cn
 0.0.0.0 obriccloud.com
 0.0.0.0 obricclouddw.com
+0.0.0.0 occpay.com
 0.0.0.0 oceancloudapi.com
 0.0.0.0 oceanengine.com
 0.0.0.0 octavedge.com
@@ -2223,6 +2231,7 @@
 0.0.0.0 qiyukf.net.cn
 0.0.0.0 qlivecdn.com
 0.0.0.0 qlogo.cn
+0.0.0.0 qmail.com
 0.0.0.0 qpic.cn
 0.0.0.0 qq.cn.com
 0.0.0.0 qq.com
@@ -2274,6 +2283,7 @@
 0.0.0.0 roovza.skadsdk.appsflyersdk.com
 0.0.0.0 rsproxy.cn
 0.0.0.0 rtx.com.cn
+0.0.0.0 rtxapp.com
 0.0.0.0 rumt-sg.com
 0.0.0.0 rumt-us.com
 0.0.0.0 rumt-zh.com
@@ -2532,11 +2542,14 @@
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
 0.0.0.0 tencentmaas.com
+0.0.0.0 tencentmeeting.cn
+0.0.0.0 tencentmeeting.com
 0.0.0.0 tencentmiying.com
 0.0.0.0 tencentmusic.com
 0.0.0.0 tencentproxy.com
 0.0.0.0 tencentrio.com
 0.0.0.0 tencentstart.com
+0.0.0.0 tencentsuite.com
 0.0.0.0 tencenttid.com
 0.0.0.0 tencentwemeet.club
 0.0.0.0 tencentwepark.com
@@ -2973,6 +2986,7 @@
 0.0.0.0 wxgateway.com
 0.0.0.0 wxlivecdn.com
 0.0.0.0 wxmpurl.cn
+0.0.0.0 wxworklive.com
 0.0.0.0 x9exk.cn
 0.0.0.0 xck31.cn
 0.0.0.0 xd.cn
@@ -2997,6 +3011,7 @@
 0.0.0.0 xiaomi.cn
 0.0.0.0 xiaomi.com
 0.0.0.0 xiaomi.net
+0.0.0.0 xiaomiauto.com
 0.0.0.0 xiaomicp.com
 0.0.0.0 xiaomidns.cn
 0.0.0.0 xiaomidns.com

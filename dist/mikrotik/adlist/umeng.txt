@@ -1,4 +1,5 @@
 0.0.0.0 cnzz.com
+0.0.0.0 effirst.com
 0.0.0.0 mobmore.com
 0.0.0.0 new-aaid.umeng.com.gds.alibabadns.com
 0.0.0.0 puata.info

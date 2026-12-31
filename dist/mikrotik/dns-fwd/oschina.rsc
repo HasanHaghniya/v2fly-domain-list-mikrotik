@@ -5,4 +5,5 @@
 :do { /ip dns static add name="gitee.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:oschina" } on-error={}
 :do { /ip dns static add name="giteeusercontent.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:oschina" } on-error={}
 :do { /ip dns static add name="moark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:oschina" } on-error={}
+:do { /ip dns static add name="oschina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:oschina" } on-error={}
 :do { /ip dns static add name="oschina.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:oschina" } on-error={}

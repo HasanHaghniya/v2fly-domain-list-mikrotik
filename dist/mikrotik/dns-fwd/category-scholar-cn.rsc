@@ -12,6 +12,7 @@
 :do { /ip dns static add name="blyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-scholar-cn" } on-error={}
 :do { /ip dns static add name="cae.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-scholar-cn" } on-error={}
 :do { /ip dns static add name="cas.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-scholar-cn" } on-error={}
+:do { /ip dns static add name="cass.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-scholar-cn" } on-error={}
 :do { /ip dns static add name="ccf.org.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-scholar-cn" } on-error={}
 :do { /ip dns static add name="chaoxing.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-scholar-cn" } on-error={}
 :do { /ip dns static add name="chaoxing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-scholar-cn" } on-error={}

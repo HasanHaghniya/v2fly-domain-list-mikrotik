@@ -317,6 +317,7 @@
 :do { /ip dns static add name="transstroybank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-ru" } on-error={}
 :do { /ip dns static add name="travel-tec.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-ru" } on-error={}
 :do { /ip dns static add name="tsbnk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-ru" } on-error={}
+:do { /ip dns static add name="tt.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-ru" } on-error={}
 :do { /ip dns static add name="ubrr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-ru" } on-error={}
 :do { /ip dns static add name="ubs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-ru" } on-error={}
 :do { /ip dns static add name="umbank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-ru" } on-error={}

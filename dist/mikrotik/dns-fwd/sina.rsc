@@ -2,6 +2,7 @@
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:sina"]
 :do { /ip dns static add name="97973.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sina" } on-error={}
+:do { /ip dns static add name="hstong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sina" } on-error={}
 :do { /ip dns static add name="krcom.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sina" } on-error={}
 :do { /ip dns static add name="picself.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sina" } on-error={}
 :do { /ip dns static add name="sina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:sina" } on-error={}

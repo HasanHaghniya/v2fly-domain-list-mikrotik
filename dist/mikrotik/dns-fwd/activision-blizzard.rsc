@@ -9,6 +9,7 @@
 :do { /ip dns static add name="blizzard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:activision-blizzard" } on-error={}
 :do { /ip dns static add name="blizzardgearstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:activision-blizzard" } on-error={}
 :do { /ip dns static add name="blz-contentstack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:activision-blizzard" } on-error={}
+:do { /ip dns static add name="blzstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:activision-blizzard" } on-error={}
 :do { /ip dns static add name="callofduty.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:activision-blizzard" } on-error={}
 :do { /ip dns static add name="callofdutyendowment.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:activision-blizzard" } on-error={}
 :do { /ip dns static add name="callofdutyendowment.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:activision-blizzard" } on-error={}

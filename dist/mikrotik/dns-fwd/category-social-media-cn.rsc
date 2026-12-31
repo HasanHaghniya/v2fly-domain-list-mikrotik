@@ -18,6 +18,7 @@
 :do { /ip dns static add name="gracg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-cn" } on-error={}
 :do { /ip dns static add name="hammi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-cn" } on-error={}
 :do { /ip dns static add name="hoopchina.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-cn" } on-error={}
+:do { /ip dns static add name="hstong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-cn" } on-error={}
 :do { /ip dns static add name="hupu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-cn" } on-error={}
 :do { /ip dns static add name="hupucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-cn" } on-error={}
 :do { /ip dns static add name="immomo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-social-media-cn" } on-error={}

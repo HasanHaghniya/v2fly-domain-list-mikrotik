@@ -272,6 +272,7 @@
 :do { /ip dns static add name="qidian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="qlivecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="qlogo.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
+:do { /ip dns static add name="qmail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="qpic.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="qq.cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="qq.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
@@ -294,6 +295,7 @@
 :do { /ip dns static add name="robloxdev.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="rongshuxia.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="rtx.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
+:do { /ip dns static add name="rtxapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="rumt-sg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="rumt-us.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="rumt-zh.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
@@ -452,11 +454,14 @@
 :do { /ip dns static add name="tencentid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentidentity.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentmaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
+:do { /ip dns static add name="tencentmeeting.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
+:do { /ip dns static add name="tencentmeeting.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentmiying.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentmusic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentproxy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentrio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentstart.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
+:do { /ip dns static add name="tencentsuite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencenttid.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentwemeet.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="tencentwepark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
@@ -533,6 +538,7 @@
 :do { /ip dns static add name="wxgateway.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="wxlivecdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="wxmpurl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
+:do { /ip dns static add name="wxworklive.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="xiangrikuijianzhan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="xiangrikuisite.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}
 :do { /ip dns static add name="ximalaya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tencent" } on-error={}

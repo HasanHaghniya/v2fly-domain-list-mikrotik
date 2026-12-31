@@ -333,6 +333,7 @@ ads.trafficjunky.net
 ads.wteam.xyz
 ads.yandex
 adsadvisor.io
+adsbygoogle.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -2833,6 +2834,7 @@ edgeone.cool
 edgeonedy1.com
 edu-research.org
 eduapaashwc.com
+effirst.com
 efproject.net
 ekahau.cloud
 ekahau.com
@@ -3777,6 +3779,7 @@ googlefiber.com
 googlefiber.net
 googlefinland.com
 googleflights-cn.net
+googlegroups.com
 googlemail.com
 googlemaps.com
 googleoptimize-cn.com
@@ -3966,6 +3969,7 @@ hr-welink.com
 hrtek.ru
 hsfacebook.com
 hsprepack.akamaized.net
+hstong.com
 hsz71.cn
 html5rocks.com
 httpfacebook.com
@@ -5351,6 +5355,7 @@ minitiao.com
 mioffice.cn
 miot-spec.org
 mipay.com
+mipay.net
 mipcdn.com
 mirabilis.com
 mirandaicq.com
@@ -5358,6 +5363,7 @@ missjia.net
 mitvos.com
 miui.com
 miwifi.com
+mixiaojin.com
 miyoushe.com
 mktdns.com
 mkto-c0100.com
@@ -6187,6 +6193,7 @@ qlivecdn.com
 qlogo.cn
 qmai.cn
 qmai.com
+qmail.com
 qmimg.cn
 qpic.cn
 qpx.googleflights.net
@@ -6282,6 +6289,7 @@ route53.cn
 rsproxy.cn
 rt.ru
 rtx.com.cn
+rtxapp.com
 ruhub.tv
 rumt-sg.com
 rumt-us.com
@@ -6871,11 +6879,14 @@ tencentgames.com
 tencentid.com
 tencentidentity.com
 tencentmaas.com
+tencentmeeting.cn
+tencentmeeting.com
 tencentmiying.com
 tencentmusic.com
 tencentproxy.com
 tencentrio.com
 tencentstart.com
+tencentsuite.com
 tencenttid.com
 tencentwemeet.club
 tencentwepark.com
@@ -7692,6 +7703,7 @@ wxcloudrun.com
 wxgateway.com
 wxlivecdn.com
 wxmpurl.cn
+wxworklive.com
 wztsy.cn
 wztsy.com
 x.com
@@ -7768,6 +7780,7 @@ xiaoluzhidian.com
 xiaomi.cn
 xiaomi.com
 xiaomi.net
+xiaomiauto.com
 xiaomicp.com
 xiaomidns.cn
 xiaomidns.com

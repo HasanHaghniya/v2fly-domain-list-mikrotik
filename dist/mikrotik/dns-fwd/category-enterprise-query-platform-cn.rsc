@@ -9,7 +9,9 @@
 :do { /ip dns static add name="qichacha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}
 :do { /ip dns static add name="qichamao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}
 :do { /ip dns static add name="qixin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}
+:do { /ip dns static add name="qizhidao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}
 :do { /ip dns static add name="qyyjt.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}
+:do { /ip dns static add name="shuidi.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}
 :do { /ip dns static add name="tianyancha.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}
 :do { /ip dns static add name="x315.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}
 :do { /ip dns static add name="xcc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-enterprise-query-platform-cn" } on-error={}

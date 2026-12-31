@@ -440,6 +440,7 @@
 :do { /ip dns static add name="huya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="hycdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="hycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="hyhudong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="hypercachenode.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="hypergryph.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="hypergryph.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
@@ -592,6 +593,7 @@
 :do { /ip dns static add name="manben.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="manbenapi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="manhuaren.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="manjuu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="manmankan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="maoer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="maoercdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
@@ -899,6 +901,7 @@
 :do { /ip dns static add name="yystatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="yystv.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="yzyxgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
+:do { /ip dns static add name="zaimanhua.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="zcjbgame.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="zhanqi.tv" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}
 :do { /ip dns static add name="zhibo8.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-entertainment-cn" } on-error={}

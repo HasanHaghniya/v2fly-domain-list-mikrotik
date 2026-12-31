@@ -101,6 +101,7 @@
 0.0.0.0 tmiaf.ru
 0.0.0.0 tpension.ru
 0.0.0.0 travel-tec.ru
+0.0.0.0 tt.ru
 0.0.0.0 unidraw.io
 0.0.0.0 xn----7sbhmncai5a0arm7c1e.xn--p1ai
 0.0.0.0 xn----8sbkfzespdwig.xn--p1ai

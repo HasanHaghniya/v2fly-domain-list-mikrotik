@@ -250,6 +250,7 @@
 0.0.0.0 webchannel-alkalimakersuite-pa.clients6.google.com
 0.0.0.0 windsurf.build
 0.0.0.0 windsurf.com
+0.0.0.0 workbuddy.ai
 0.0.0.0 x.ai
 0.0.0.0 youmind.ai
 0.0.0.0 youmind.com

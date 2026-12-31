@@ -24,6 +24,7 @@
 :do { /ip dns static add name="hhtravel.com.tw" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ctrip" } on-error={}
 :do { /ip dns static add name="izuchebao.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ctrip" } on-error={}
 :do { /ip dns static add name="lvtds.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ctrip" } on-error={}
+:do { /ip dns static add name="occpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ctrip" } on-error={}
 :do { /ip dns static add name="opsai.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ctrip" } on-error={}
 :do { /ip dns static add name="qunaer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ctrip" } on-error={}
 :do { /ip dns static add name="qunar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:ctrip" } on-error={}

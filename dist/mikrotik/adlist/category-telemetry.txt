@@ -1417,6 +1417,7 @@
 0.0.0.0 edgeone.cool
 0.0.0.0 edgeonedy1.com
 0.0.0.0 edgesuite.net
+0.0.0.0 effirst.com
 0.0.0.0 efproject.net
 0.0.0.0 elama.ru
 0.0.0.0 elderscrolls.com
@@ -1789,6 +1790,7 @@
 0.0.0.0 hoyoverse.com
 0.0.0.0 hr-welink.com
 0.0.0.0 hrtek.ru
+0.0.0.0 hstong.com
 0.0.0.0 hsz71.cn
 0.0.0.0 htznr.li
 0.0.0.0 hu1u.com
@@ -2608,6 +2610,7 @@
 0.0.0.0 mioffice.cn
 0.0.0.0 miot-spec.org
 0.0.0.0 mipay.com
+0.0.0.0 mipay.net
 0.0.0.0 mipcdn.com
 0.0.0.0 mirabilis.com
 0.0.0.0 miraclevision.com
@@ -2616,6 +2619,7 @@
 0.0.0.0 mitvos.com
 0.0.0.0 miui.com
 0.0.0.0 miwifi.com
+0.0.0.0 mixiaojin.com
 0.0.0.0 miyoushe.com
 0.0.0.0 mktdns.com
 0.0.0.0 mkto-c0100.com
@@ -3286,6 +3290,7 @@
 0.0.0.0 qlogo.cn
 0.0.0.0 qmai.cn
 0.0.0.0 qmai.com
+0.0.0.0 qmail.com
 0.0.0.0 qmimg.cn
 0.0.0.0 qpic.cn
 0.0.0.0 qq.cn.com
@@ -3340,6 +3345,7 @@
 0.0.0.0 rsproxy.cn
 0.0.0.0 rt.ru
 0.0.0.0 rtx.com.cn
+0.0.0.0 rtxapp.com
 0.0.0.0 ruhub.tv
 0.0.0.0 rumt-sg.com
 0.0.0.0 rumt-us.com
@@ -3800,11 +3806,14 @@
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
 0.0.0.0 tencentmaas.com
+0.0.0.0 tencentmeeting.cn
+0.0.0.0 tencentmeeting.com
 0.0.0.0 tencentmiying.com
 0.0.0.0 tencentmusic.com
 0.0.0.0 tencentproxy.com
 0.0.0.0 tencentrio.com
 0.0.0.0 tencentstart.com
+0.0.0.0 tencentsuite.com
 0.0.0.0 tencenttid.com
 0.0.0.0 tencentwemeet.club
 0.0.0.0 tencentwepark.com
@@ -4460,6 +4469,7 @@
 0.0.0.0 wxgateway.com
 0.0.0.0 wxlivecdn.com
 0.0.0.0 wxmpurl.cn
+0.0.0.0 wxworklive.com
 0.0.0.0 x5.ai
 0.0.0.0 x5.com
 0.0.0.0 x5.digital
@@ -4528,6 +4538,7 @@
 0.0.0.0 xiaomi.cn
 0.0.0.0 xiaomi.com
 0.0.0.0 xiaomi.net
+0.0.0.0 xiaomiauto.com
 0.0.0.0 xiaomicp.com
 0.0.0.0 xiaomidns.cn
 0.0.0.0 xiaomidns.com

@@ -14,10 +14,13 @@
 0.0.0.0 haohaodoc.com
 0.0.0.0 jinchutou.com
 0.0.0.0 lazyer.net
+0.0.0.0 lfppt.com
 0.0.0.0 renrendoc.com
 0.0.0.0 safewk.com
 0.0.0.0 taodocs.com
+0.0.0.0 tukuppt.com
 0.0.0.0 wenkeju.com
 0.0.0.0 wenkub.com
+0.0.0.0 wykw.com
 0.0.0.0 ypppt.com
 0.0.0.0 zhijidoc.com

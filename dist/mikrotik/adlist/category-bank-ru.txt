@@ -314,6 +314,7 @@
 0.0.0.0 transstroybank.ru
 0.0.0.0 travel-tec.ru
 0.0.0.0 tsbnk.ru
+0.0.0.0 tt.ru
 0.0.0.0 ubrr.ru
 0.0.0.0 ubs.com
 0.0.0.0 umbank.ru

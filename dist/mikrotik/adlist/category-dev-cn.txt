@@ -83,10 +83,15 @@
 0.0.0.0 moark.com
 0.0.0.0 mysxl.cn
 0.0.0.0 nnthink.com
+0.0.0.0 oafimg.cn
 0.0.0.0 oend.net
+0.0.0.0 openatom.cn
+0.0.0.0 openeuler.org
 0.0.0.0 openkylin.top
+0.0.0.0 openloongarch.cn
 0.0.0.0 openmidas.com
 0.0.0.0 openvela.com
+0.0.0.0 oschina.cn
 0.0.0.0 oschina.net
 0.0.0.0 owsgo.com
 0.0.0.0 p1-juejin.byteimg.com

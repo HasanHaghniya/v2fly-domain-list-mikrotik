@@ -1051,6 +1051,7 @@
 0.0.0.0 travelexmoneycard.com
 0.0.0.0 tsbnk.ru
 0.0.0.0 tsukubabank.co.jp
+0.0.0.0 tt.ru
 0.0.0.0 tuncommercialbank.com
 0.0.0.0 uab.com.mm
 0.0.0.0 ubrr.ru

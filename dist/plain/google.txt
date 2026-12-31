@@ -10,6 +10,7 @@ adgoogle.net
 admeld.com
 admob-cn.com
 admob.com
+adsbygoogle.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -477,6 +478,7 @@ googlefiber.com
 googlefiber.net
 googlefinland.com
 googleflights-cn.net
+googlegroups.com
 googlemail.com
 googlemaps.com
 googleoptimize-cn.com

@@ -104,6 +104,7 @@
 :do { /ip dns static add name="tmiaf.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tbank-ru" } on-error={}
 :do { /ip dns static add name="tpension.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tbank-ru" } on-error={}
 :do { /ip dns static add name="travel-tec.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tbank-ru" } on-error={}
+:do { /ip dns static add name="tt.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tbank-ru" } on-error={}
 :do { /ip dns static add name="unidraw.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tbank-ru" } on-error={}
 :do { /ip dns static add name="xn----7sbhmncai5a0arm7c1e.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tbank-ru" } on-error={}
 :do { /ip dns static add name="xn----8sbkfzespdwig.xn--p1ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:tbank-ru" } on-error={}

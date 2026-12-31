@@ -448,6 +448,7 @@
 0.0.0.0 postgresql.org
 0.0.0.0 postman.com
 0.0.0.0 production-copilot-host-westus.webpubsub.azure.com
+0.0.0.0 protobuf.dev
 0.0.0.0 psg-int-centralus.cloudapp.net
 0.0.0.0 psg-int-eastus.cloudapp.net
 0.0.0.0 pub.dev

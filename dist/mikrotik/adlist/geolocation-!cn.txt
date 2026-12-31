@@ -850,6 +850,7 @@
 0.0.0.0 ads-twitter.com
 0.0.0.0 ads.yandex
 0.0.0.0 adsadvisor.io
+0.0.0.0 adsbygoogle.com
 0.0.0.0 adsense.com
 0.0.0.0 adsensecustomsearchads.com
 0.0.0.0 adsenseformobileapps.com
@@ -3783,6 +3784,7 @@
 0.0.0.0 blurams.com
 0.0.0.0 blylq.buzz
 0.0.0.0 blz-contentstack.com
+0.0.0.0 blzstatic.com
 0.0.0.0 bm-bank.ru
 0.0.0.0 bmi.ir
 0.0.0.0 bmia.org
@@ -9756,6 +9758,7 @@
 0.0.0.0 googlefiber.net
 0.0.0.0 googlefinland.com
 0.0.0.0 googleflights-cn.net
+0.0.0.0 googlegroups.com
 0.0.0.0 googlemail.com
 0.0.0.0 googlemaps.com
 0.0.0.0 googleoptimize-cn.com
@@ -15848,6 +15851,7 @@
 0.0.0.0 nudelive.com
 0.0.0.0 nudematurewomenpics.com
 0.0.0.0 nudemilfporn.com
+0.0.0.0 nudeov.com
 0.0.0.0 nudes7.com
 0.0.0.0 nudespree.com
 0.0.0.0 nudeteen.org
@@ -17628,6 +17632,7 @@
 0.0.0.0 prostores.com.cn
 0.0.0.0 prostudiobeatscybersale.com
 0.0.0.0 prothots.com
+0.0.0.0 protobuf.dev
 0.0.0.0 proton.me
 0.0.0.0 protondb.com
 0.0.0.0 protonmail.ch
@@ -18732,6 +18737,7 @@
 0.0.0.0 screenwisetrends.com
 0.0.0.0 screenwisetrendspanel.com
 0.0.0.0 screw-my-wife.com
+0.0.0.0 scriptcat.org
 0.0.0.0 scripts-for-ucoz.ru
 0.0.0.0 scrolller.com
 0.0.0.0 sculpoly.com
@@ -21025,6 +21031,7 @@
 0.0.0.0 tsundora.com
 0.0.0.0 tsuradou.noonvob.com
 0.0.0.0 tsyum.com
+0.0.0.0 tt.ru
 0.0.0.0 ttcdn-us.com
 0.0.0.0 ttlivecdn.com
 0.0.0.0 ttoverseaus.net
@@ -22833,6 +22840,7 @@
 0.0.0.0 wordpress.net
 0.0.0.0 wordpress.org
 0.0.0.0 wordpress.tv
+0.0.0.0 workbuddy.ai
 0.0.0.0 workers.dev
 0.0.0.0 workplace.com
 0.0.0.0 workplaceusecases.com

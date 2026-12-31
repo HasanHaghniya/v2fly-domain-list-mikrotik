@@ -17,6 +17,8 @@
 :do { /ip dns static add name="maoyan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:meituan" } on-error={}
 :do { /ip dns static add name="meituan.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:meituan" } on-error={}
 :do { /ip dns static add name="meituan.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:meituan" } on-error={}
+:do { /ip dns static add name="mt.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:meituan" } on-error={}
 :do { /ip dns static add name="mtyun.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:meituan" } on-error={}
 :do { /ip dns static add name="neixin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:meituan" } on-error={}
+:do { /ip dns static add name="qiandai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:meituan" } on-error={}
 :do { /ip dns static add name="sankuai.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:meituan" } on-error={}

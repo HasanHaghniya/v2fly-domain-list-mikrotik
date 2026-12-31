@@ -9,6 +9,8 @@
 :do { /ip dns static add name="95588.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="95588.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="abchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
+:do { /ip dns static add name="abchina.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
+:do { /ip dns static add name="aibank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="bank-of-china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="bankcomm.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="bankcomm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
@@ -68,6 +70,7 @@
 :do { /ip dns static add name="cignacmbamc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="citibank.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="citic-prudential.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
+:do { /ip dns static add name="citicaibank.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="citicbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="citiccapital.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="citiciam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
@@ -93,6 +96,7 @@
 :do { /ip dns static add name="cmfchina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="cmfunds.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="cncbinternational.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
+:do { /ip dns static add name="crbank.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="csc108.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="csci.hk" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="csxbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
@@ -101,6 +105,7 @@
 :do { /ip dns static add name="dccnet.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="ecitic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="fbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
+:do { /ip dns static add name="hsbank.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="hsbc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="hsbcinsurance.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="hsbcqh.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
@@ -161,10 +166,12 @@
 :do { /ip dns static add name="icbkfs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="icbkus.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="joying.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
+:do { /ip dns static add name="jsbchina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="kcbebank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="kshbank.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="ms-bank.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="mybank.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
+:do { /ip dns static add name="nbcb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="newupbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="njcb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="onebank.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
@@ -172,6 +179,7 @@
 :do { /ip dns static add name="shrbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="spdb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="suningbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
+:do { /ip dns static add name="suzhoubank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="tctpwebankcdn.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="test-cignacmb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}
 :do { /ip dns static add name="unionpay.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-bank-cn" } on-error={}

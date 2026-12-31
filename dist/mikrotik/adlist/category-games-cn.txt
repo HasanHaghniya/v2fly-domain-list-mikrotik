@@ -133,6 +133,7 @@
 0.0.0.0 huanle.com
 0.0.0.0 hycdn.cn
 0.0.0.0 hycdn.com
+0.0.0.0 hyhudong.com
 0.0.0.0 hypergryph.cn
 0.0.0.0 hypergryph.com
 0.0.0.0 hypergryph.com.cn
@@ -174,6 +175,7 @@
 0.0.0.0 mail4399.com
 0.0.0.0 maimai.wahlap.com
 0.0.0.0 maindown4399.com
+0.0.0.0 manjuu.com
 0.0.0.0 me4399.com
 0.0.0.0 metalrevolution.com
 0.0.0.0 mhystatic.com

@@ -5,6 +5,7 @@
 0.0.0.0 didichuxing.com
 0.0.0.0 didiglobal.com
 0.0.0.0 didimobility.co.jp
+0.0.0.0 didipayment.com.cn
 0.0.0.0 didistatic.com
 0.0.0.0 diditaxi.com.cn
 0.0.0.0 hongyibo.com.cn

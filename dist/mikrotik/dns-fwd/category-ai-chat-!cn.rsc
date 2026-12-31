@@ -198,6 +198,7 @@
 :do { /ip dns static add name="vibes.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="windsurf.build" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="windsurf.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
+:do { /ip dns static add name="workbuddy.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="x.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="youmind.ai" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}
 :do { /ip dns static add name="youmind.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ai-chat-!cn" } on-error={}

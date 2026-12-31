@@ -8,6 +8,7 @@
 0.0.0.0 blzddistkr1-a.akamaihd.net
 0.0.0.0 blzmedia-a.akamaihd.net
 0.0.0.0 blznav.akamaized.net
+0.0.0.0 blzstatic.com
 0.0.0.0 bnetcmsus-a.akamaihd.net
 0.0.0.0 bnetproduct-a.akamaihd.net
 0.0.0.0 bnetshopus.akamaized.net

@@ -15,6 +15,7 @@
 0.0.0.0 gracg.com
 0.0.0.0 hammi.cn
 0.0.0.0 hoopchina.com.cn
+0.0.0.0 hstong.com
 0.0.0.0 hupu.com
 0.0.0.0 hupucdn.com
 0.0.0.0 immomo.com

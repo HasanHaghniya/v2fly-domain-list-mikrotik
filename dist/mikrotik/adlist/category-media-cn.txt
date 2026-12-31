@@ -40,9 +40,15 @@
 0.0.0.0 btime.com
 0.0.0.0 caijing.com.cn
 0.0.0.0 cailianpress.com
+0.0.0.0 caiwennews.com
 0.0.0.0 caixin.com
 0.0.0.0 cankaoxiaoxi.com
+0.0.0.0 cb.com.cn
 0.0.0.0 cbinews.com
+0.0.0.0 cbjai.com.cn
+0.0.0.0 cbndata.com
+0.0.0.0 cbnet.com.cn
+0.0.0.0 cbnweek.com
 0.0.0.0 ccidcom.com
 0.0.0.0 ccn.com.cn
 0.0.0.0 ccreports.com.cn
@@ -91,10 +97,13 @@
 0.0.0.0 cls.cn
 0.0.0.0 cmgadx.com
 0.0.0.0 cneo.com.cn
+0.0.0.0 cnfin.com
 0.0.0.0 cnfol.com
 0.0.0.0 cnfolimg.com
 0.0.0.0 cnfood.cn
 0.0.0.0 cnhubei.com
+0.0.0.0 cnii.com.cn
+0.0.0.0 cnledw.com
 0.0.0.0 cnmo.com
 0.0.0.0 cnms.net.cn
 0.0.0.0 cnpharm.com
@@ -139,6 +148,8 @@
 0.0.0.0 dili360.com
 0.0.0.0 dingxinwen.cn
 0.0.0.0 donews.com
+0.0.0.0 dramx.com
+0.0.0.0 dtcj.com
 0.0.0.0 dutenews.com
 0.0.0.0 dzh.com.cn
 0.0.0.0 dzng.com
@@ -235,6 +246,7 @@
 0.0.0.0 jcrb.com
 0.0.0.0 jfdaily.com
 0.0.0.0 jfdaily.com.cn
+0.0.0.0 jhnews.com.cn
 0.0.0.0 jianyuweb.com
 0.0.0.0 jiemian.com
 0.0.0.0 jiemian.com.cn
@@ -242,6 +254,7 @@
 0.0.0.0 jinantimes.com.cn
 0.0.0.0 jingjiribao.cn
 0.0.0.0 jingpt.com
+0.0.0.0 jinhua.com.cn
 0.0.0.0 jiqizhixin.com
 0.0.0.0 jjrbs.cn
 0.0.0.0 jrj.com.cn
@@ -275,7 +288,9 @@
 0.0.0.0 lifeweek.com.cn
 0.0.0.0 livechina.cn
 0.0.0.0 livechina.com
+0.0.0.0 lmtw.com
 0.0.0.0 mcndata.cn
+0.0.0.0 mengya.com
 0.0.0.0 miercn.com
 0.0.0.0 minapp.com
 0.0.0.0 mnw.cn
@@ -290,7 +305,10 @@
 0.0.0.0 newscdn.cn
 0.0.0.0 newsimg.cn
 0.0.0.0 newssc.org
+0.0.0.0 nfncb.cn
+0.0.0.0 nfnews.com
 0.0.0.0 nfpeople.com
+0.0.0.0 nfzmy.com
 0.0.0.0 oeeee.com
 0.0.0.0 ofweek.com
 0.0.0.0 olympicchannelchina.cn
@@ -323,6 +341,7 @@
 0.0.0.0 qzwb.com
 0.0.0.0 radio.cn
 0.0.0.0 rednet.cn
+0.0.0.0 rmlt.com.cn
 0.0.0.0 ruanmei.com
 0.0.0.0 saayaa.com
 0.0.0.0 scdaily.cn
@@ -356,6 +375,7 @@
 0.0.0.0 stcn.com
 0.0.0.0 stdaily.com
 0.0.0.0 stockstar.com
+0.0.0.0 sumg.com.cn
 0.0.0.0 sxtvs.com
 0.0.0.0 szhk.com
 0.0.0.0 sznews.com
@@ -381,6 +401,7 @@
 0.0.0.0 toodaylab.com
 0.0.0.0 topnews.cn
 0.0.0.0 traveldaily.cn
+0.0.0.0 trendforce.cn
 0.0.0.0 tvcc.cn
 0.0.0.0 tvcc.com.cn
 0.0.0.0 upsort.com
@@ -390,7 +411,9 @@
 0.0.0.0 wallstcn.com
 0.0.0.0 wallstreetcn.com
 0.0.0.0 weiphone.net
+0.0.0.0 weiyangx.com
 0.0.0.0 wfdata.club
+0.0.0.0 whb.cn
 0.0.0.0 win7china.com
 0.0.0.0 win8china.com
 0.0.0.0 workercn.cn
@@ -416,6 +439,7 @@
 0.0.0.0 yangshipin.cn
 0.0.0.0 yangtse.com
 0.0.0.0 ycwb.com
+0.0.0.0 yemacaijing.com
 0.0.0.0 yesky.com
 0.0.0.0 yeyou.com
 0.0.0.0 yeyoucdn.com

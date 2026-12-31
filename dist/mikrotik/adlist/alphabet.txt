@@ -11,6 +11,7 @@
 0.0.0.0 admeld.com
 0.0.0.0 admob-cn.com
 0.0.0.0 admob.com
+0.0.0.0 adsbygoogle.com
 0.0.0.0 adsense.com
 0.0.0.0 adsensecustomsearchads.com
 0.0.0.0 adsenseformobileapps.com
@@ -481,6 +482,7 @@
 0.0.0.0 googlefiber.net
 0.0.0.0 googlefinland.com
 0.0.0.0 googleflights-cn.net
+0.0.0.0 googlegroups.com
 0.0.0.0 googlemail.com
 0.0.0.0 googlemaps.com
 0.0.0.0 googleoptimize-cn.com

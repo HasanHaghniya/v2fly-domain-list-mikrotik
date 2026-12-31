@@ -1,0 +1,7 @@
+0.0.0.0 infzm.com
+0.0.0.0 nfncb.cn
+0.0.0.0 nfnews.com
+0.0.0.0 nfpeople.com
+0.0.0.0 nfzmy.com
+0.0.0.0 oeeee.com
+0.0.0.0 southcn.com

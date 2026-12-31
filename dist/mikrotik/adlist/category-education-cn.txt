@@ -58,6 +58,7 @@
 0.0.0.0 eduyun.cn
 0.0.0.0 eoffcn.com
 0.0.0.0 eol.cn
+0.0.0.0 ezijing.com
 0.0.0.0 fbstatic.cn
 0.0.0.0 fenbi.com
 0.0.0.0 fenbike.cn
@@ -69,6 +70,8 @@
 0.0.0.0 gaojidata.com
 0.0.0.0 gaokao.cn
 0.0.0.0 gaokao.com
+0.0.0.0 gaotu.cn
+0.0.0.0 gaotu100.com
 0.0.0.0 gatzs.com.cn
 0.0.0.0 gfbzb.cn
 0.0.0.0 gfbzb.com
@@ -76,7 +79,10 @@
 0.0.0.0 gfbzb.gov.cn
 0.0.0.0 gfbzb.net
 0.0.0.0 gk100.com
+0.0.0.0 gsxcdn.com
+0.0.0.0 gsxtj.com
 0.0.0.0 guojibk.com
+0.0.0.0 gwy.com
 0.0.0.0 gzasc.com
 0.0.0.0 hanyuguoxue.com
 0.0.0.0 haofenshu.com
@@ -174,6 +180,8 @@
 0.0.0.0 xmcimg.com
 0.0.0.0 xueersi.com
 0.0.0.0 xuetangx.com
+0.0.0.0 yangcong345.com
+0.0.0.0 yangcongxueyuan.com
 0.0.0.0 ybccode.com
 0.0.0.0 yeshj.com
 0.0.0.0 yooc.me

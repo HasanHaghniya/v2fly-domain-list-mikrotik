@@ -142,6 +142,7 @@
 0.0.0.0 blzddistkr1-a.akamaihd.net
 0.0.0.0 blzmedia-a.akamaihd.net
 0.0.0.0 blznav.akamaized.net
+0.0.0.0 blzstatic.com
 0.0.0.0 bnetcmsus-a.akamaihd.net
 0.0.0.0 bnetproduct-a.akamaihd.net
 0.0.0.0 bnetshopus.akamaized.net
@@ -420,6 +421,7 @@
 0.0.0.0 hutpromos.com
 0.0.0.0 hycdn.cn
 0.0.0.0 hycdn.com
+0.0.0.0 hyhudong.com
 0.0.0.0 hypergryph.cn
 0.0.0.0 hypergryph.com
 0.0.0.0 hypergryph.com.cn
@@ -531,6 +533,7 @@
 0.0.0.0 maimai.wahlap.com
 0.0.0.0 maindown4399.com
 0.0.0.0 makearmanotwar.com
+0.0.0.0 manjuu.com
 0.0.0.0 marioandluigidreamteam.com
 0.0.0.0 mariobroswii.com
 0.0.0.0 mariokart.cn

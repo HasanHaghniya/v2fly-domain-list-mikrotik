@@ -8,6 +8,7 @@
 :do { /ip dns static add name="didichuxing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:didi" } on-error={}
 :do { /ip dns static add name="didiglobal.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:didi" } on-error={}
 :do { /ip dns static add name="didimobility.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:didi" } on-error={}
+:do { /ip dns static add name="didipayment.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:didi" } on-error={}
 :do { /ip dns static add name="didistatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:didi" } on-error={}
 :do { /ip dns static add name="diditaxi.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:didi" } on-error={}
 :do { /ip dns static add name="hongyibo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:didi" } on-error={}

@@ -5,4 +5,5 @@
 0.0.0.0 beisenpaas.com
 0.0.0.0 bsurl.cc
 0.0.0.0 bsurl.cn
+0.0.0.0 italent.cn
 0.0.0.0 zhiye.com

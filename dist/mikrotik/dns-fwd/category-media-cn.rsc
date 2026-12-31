@@ -43,9 +43,15 @@
 :do { /ip dns static add name="btime.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="caijing.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cailianpress.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="caiwennews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="caixin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cankaoxiaoxi.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="cb.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cbinews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="cbjai.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="cbndata.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="cbnet.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="cbnweek.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="ccidcom.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="ccn.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="ccreports.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -94,10 +100,13 @@
 :do { /ip dns static add name="cls.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cmgadx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cneo.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="cnfin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cnfol.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cnfolimg.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cnfood.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cnhubei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="cnii.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="cnledw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cnmo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cnms.net.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="cnpharm.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -141,6 +150,8 @@
 :do { /ip dns static add name="dili360.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="dingxinwen.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="donews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="dramx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="dtcj.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="dutenews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="dzh.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="dzng.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -237,6 +248,7 @@
 :do { /ip dns static add name="jcrb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jfdaily.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jfdaily.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="jhnews.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jianyuweb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jiemian.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jiemian.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -244,6 +256,7 @@
 :do { /ip dns static add name="jinantimes.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jingjiribao.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jingpt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="jinhua.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jiqizhixin.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jjrbs.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="jrj.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -277,7 +290,9 @@
 :do { /ip dns static add name="lifeweek.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="livechina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="livechina.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="lmtw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="mcndata.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="mengya.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="miercn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="minapp.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="mnw.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -292,7 +307,10 @@
 :do { /ip dns static add name="newscdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="newsimg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="newssc.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="nfncb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="nfnews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="nfpeople.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="nfzmy.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="oeeee.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="ofweek.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="olympicchannelchina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -325,6 +343,7 @@
 :do { /ip dns static add name="qzwb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="radio.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="rednet.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="rmlt.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="ruanmei.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="saayaa.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="scdaily.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -358,6 +377,7 @@
 :do { /ip dns static add name="stcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="stdaily.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="stockstar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="sumg.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="sxtvs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="szhk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="sznews.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -383,6 +403,7 @@
 :do { /ip dns static add name="toodaylab.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="topnews.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="traveldaily.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="trendforce.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="tvcc.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="tvcc.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="upsort.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -392,7 +413,9 @@
 :do { /ip dns static add name="wallstcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="wallstreetcn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="weiphone.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="weiyangx.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="wfdata.club" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="whb.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="win7china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="win8china.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="workercn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
@@ -418,6 +441,7 @@
 :do { /ip dns static add name="yangshipin.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="yangtse.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="ycwb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
+:do { /ip dns static add name="yemacaijing.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="yesky.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="yeyou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}
 :do { /ip dns static add name="yeyoucdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-media-cn" } on-error={}

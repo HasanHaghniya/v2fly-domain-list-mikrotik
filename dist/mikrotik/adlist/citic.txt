@@ -1,6 +1,8 @@
+0.0.0.0 aibank.com
 0.0.0.0 cfc108.com
 0.0.0.0 chinaamc.com
 0.0.0.0 citic-prudential.com.cn
+0.0.0.0 citicaibank.cn
 0.0.0.0 citicbank.com
 0.0.0.0 citiccapital.com
 0.0.0.0 citiciam.com

@@ -110,6 +110,7 @@ agconnect.link
 ai-guardrail.com
 ai-guardrail.com.cn
 ai-kaleidoscope.com
+aibank.com
 aigc-cloud.com
 aihst8.com
 airchina.ae
@@ -782,6 +783,7 @@ cignacmb-ipmi.com
 cignacmb.com
 cignacmbamc.com
 citic-prudential.com.cn
+citicaibank.cn
 citicbank.com
 citiccapital.com
 citiciam.com
@@ -1040,6 +1042,7 @@ didiaustralia.blog
 didichuxing.com
 didiglobal.com
 didimobility.co.jp
+didipayment.com.cn
 didistatic.com
 diditaxi.com.cn
 dig.bdurl.net
@@ -1146,6 +1149,7 @@ edgeceler.com
 edgeone.cool
 edgeonedy1.com
 eduapaashwc.com
+effirst.com
 ele.me
 ele.to
 eleme.cn
@@ -1378,6 +1382,7 @@ hongxiu.com
 hongyibo.com.cn
 hotfix-api.aliyuncs.com
 hr-welink.com
+hstong.com
 hsz71.cn
 huasheng.cn
 huawei.cn
@@ -1934,11 +1939,13 @@ minitiao.com
 mioffice.cn
 miot-spec.org
 mipay.com
+mipay.net
 missevan.com
 missjia.net
 mitvos.com
 miui.com
 miwifi.com
+mixiaojin.com
 mle5p.cn
 mmarket.com
 mmarket6.com
@@ -2029,6 +2036,7 @@ nvsgames.cn
 o7mu8.cn
 obriccloud.com
 obricclouddw.com
+occpay.com
 oceancloudapi.com
 oceanengine.com
 octavedge.com
@@ -2223,6 +2231,7 @@ qiyukf.net
 qiyukf.net.cn
 qlivecdn.com
 qlogo.cn
+qmail.com
 qpic.cn
 qq.cn.com
 qq.com
@@ -2274,6 +2283,7 @@ roovza.launches.appsflyersdk.com
 roovza.skadsdk.appsflyersdk.com
 rsproxy.cn
 rtx.com.cn
+rtxapp.com
 rumt-sg.com
 rumt-us.com
 rumt-zh.com
@@ -2532,11 +2542,14 @@ tencentgames.com
 tencentid.com
 tencentidentity.com
 tencentmaas.com
+tencentmeeting.cn
+tencentmeeting.com
 tencentmiying.com
 tencentmusic.com
 tencentproxy.com
 tencentrio.com
 tencentstart.com
+tencentsuite.com
 tencenttid.com
 tencentwemeet.club
 tencentwepark.com
@@ -2973,6 +2986,7 @@ wxcloudrun.com
 wxgateway.com
 wxlivecdn.com
 wxmpurl.cn
+wxworklive.com
 x9exk.cn
 xck31.cn
 xd.cn
@@ -2997,6 +3011,7 @@ xiaojukeji.com
 xiaomi.cn
 xiaomi.com
 xiaomi.net
+xiaomiauto.com
 xiaomicp.com
 xiaomidns.cn
 xiaomidns.com

@@ -166,6 +166,7 @@
 :do { /ip dns static add name="doservice.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
 :do { /ip dns static add name="dratio.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
 :do { /ip dns static add name="duanqu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
+:do { /ip dns static add name="effirst.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
 :do { /ip dns static add name="ele.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
 :do { /ip dns static add name="ele.to" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}
 :do { /ip dns static add name="eleme.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:alibaba" } on-error={}

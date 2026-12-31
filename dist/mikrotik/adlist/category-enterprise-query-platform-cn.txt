@@ -6,7 +6,9 @@
 0.0.0.0 qichacha.com
 0.0.0.0 qichamao.com
 0.0.0.0 qixin.com
+0.0.0.0 qizhidao.com
 0.0.0.0 qyyjt.cn
+0.0.0.0 shuidi.cn
 0.0.0.0 tianyancha.com
 0.0.0.0 x315.com
 0.0.0.0 xcc.cn

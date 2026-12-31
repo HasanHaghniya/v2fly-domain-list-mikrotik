@@ -5,6 +5,7 @@
 :do { /ip dns static add name="blizzard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blizzard" } on-error={}
 :do { /ip dns static add name="blizzardgearstore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blizzard" } on-error={}
 :do { /ip dns static add name="blz-contentstack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blizzard" } on-error={}
+:do { /ip dns static add name="blzstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blizzard" } on-error={}
 :do { /ip dns static add name="diablo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blizzard" } on-error={}
 :do { /ip dns static add name="diablo3.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blizzard" } on-error={}
 :do { /ip dns static add name="diablo4.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:blizzard" } on-error={}

@@ -443,6 +443,7 @@
 0.0.0.0 huya.com
 0.0.0.0 hycdn.cn
 0.0.0.0 hycdn.com
+0.0.0.0 hyhudong.com
 0.0.0.0 hypercachenode.com
 0.0.0.0 hypergryph.cn
 0.0.0.0 hypergryph.com
@@ -595,6 +596,7 @@
 0.0.0.0 manben.com
 0.0.0.0 manbenapi.com
 0.0.0.0 manhuaren.com
+0.0.0.0 manjuu.com
 0.0.0.0 manmankan.com
 0.0.0.0 maoer.com
 0.0.0.0 maoercdn.com
@@ -909,6 +911,7 @@
 0.0.0.0 yystatic.com
 0.0.0.0 yystv.cn
 0.0.0.0 yzyxgame.com
+0.0.0.0 zaimanhua.com
 0.0.0.0 zcjbgame.com
 0.0.0.0 zhanqi.tv
 0.0.0.0 zhibo8.cc

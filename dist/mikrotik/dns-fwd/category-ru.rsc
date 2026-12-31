@@ -1699,6 +1699,7 @@
 :do { /ip dns static add name="tsaritsyn.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="tsbnk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="tsk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
+:do { /ip dns static add name="tt.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="ttc-net.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="ttk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="ttkdv.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}

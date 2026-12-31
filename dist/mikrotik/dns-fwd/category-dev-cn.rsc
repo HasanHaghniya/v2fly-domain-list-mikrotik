@@ -86,10 +86,15 @@
 :do { /ip dns static add name="moark.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="mysxl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="nnthink.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
+:do { /ip dns static add name="oafimg.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="oend.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
+:do { /ip dns static add name="openatom.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
+:do { /ip dns static add name="openeuler.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="openkylin.top" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
+:do { /ip dns static add name="openloongarch.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="openmidas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="openvela.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
+:do { /ip dns static add name="oschina.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="oschina.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="owsgo.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}
 :do { /ip dns static add name="pgyer.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev-cn" } on-error={}

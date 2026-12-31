@@ -6,6 +6,8 @@
 0.0.0.0 95588.com
 0.0.0.0 95588.com.cn
 0.0.0.0 abchina.com
+0.0.0.0 abchina.com.cn
+0.0.0.0 aibank.com
 0.0.0.0 bank-of-china.com
 0.0.0.0 bankcomm.cn
 0.0.0.0 bankcomm.com
@@ -65,6 +67,7 @@
 0.0.0.0 cignacmbamc.com
 0.0.0.0 citibank.com.cn
 0.0.0.0 citic-prudential.com.cn
+0.0.0.0 citicaibank.cn
 0.0.0.0 citicbank.com
 0.0.0.0 citiccapital.com
 0.0.0.0 citiciam.com
@@ -90,6 +93,7 @@
 0.0.0.0 cmfchina.com
 0.0.0.0 cmfunds.cn
 0.0.0.0 cncbinternational.com
+0.0.0.0 crbank.com.cn
 0.0.0.0 csc108.com
 0.0.0.0 csci.hk
 0.0.0.0 csxbank.com
@@ -98,6 +102,7 @@
 0.0.0.0 dccnet.com.cn
 0.0.0.0 ecitic.com
 0.0.0.0 fbank.com
+0.0.0.0 hsbank.com.cn
 0.0.0.0 hsbc.com.cn
 0.0.0.0 hsbcinsurance.com.cn
 0.0.0.0 hsbcqh.com.cn
@@ -158,10 +163,12 @@
 0.0.0.0 icbkfs.com
 0.0.0.0 icbkus.com
 0.0.0.0 joying.com
+0.0.0.0 jsbchina.cn
 0.0.0.0 kcbebank.com
 0.0.0.0 kshbank.cn
 0.0.0.0 ms-bank.cn
 0.0.0.0 mybank.cn
+0.0.0.0 nbcb.com.cn
 0.0.0.0 newupbank.com
 0.0.0.0 njcb.com.cn
 0.0.0.0 onebank.com.cn
@@ -169,6 +176,7 @@
 0.0.0.0 shrbank.com
 0.0.0.0 spdb.com.cn
 0.0.0.0 suningbank.com
+0.0.0.0 suzhoubank.com
 0.0.0.0 tctpwebankcdn.net
 0.0.0.0 test-cignacmb.com
 0.0.0.0 unionpay.com

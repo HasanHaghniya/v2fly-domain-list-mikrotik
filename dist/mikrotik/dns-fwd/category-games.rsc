@@ -135,6 +135,7 @@
 :do { /ip dns static add name="bluearchive-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="bluearchive.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="blz-contentstack.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
+:do { /ip dns static add name="blzstatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="bohemia.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="boombeach.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="bowsersinsidestory.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
@@ -390,6 +391,7 @@
 :do { /ip dns static add name="hutpromos.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="hycdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="hycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
+:do { /ip dns static add name="hyhudong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="hypergryph.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="hypergryph.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="hypergryph.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
@@ -497,6 +499,7 @@
 :do { /ip dns static add name="maimai.wahlap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="maindown4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="makearmanotwar.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
+:do { /ip dns static add name="manjuu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="marioandluigidreamteam.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="mariobroswii.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}
 :do { /ip dns static add name="mariokart.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games" } on-error={}

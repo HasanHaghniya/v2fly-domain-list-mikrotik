@@ -133,6 +133,7 @@
 0.0.0.0 21cn.com
 0.0.0.0 21cnjy.com
 0.0.0.0 21jingji.com
+0.0.0.0 21wecan.com
 0.0.0.0 2265.com
 0.0.0.0 2288.org
 0.0.0.0 2345.cc
@@ -144,6 +145,7 @@
 0.0.0.0 25mao.com
 0.0.0.0 25pp.com
 0.0.0.0 263.net
+0.0.0.0 263xmail.com
 0.0.0.0 26r9y.cn
 0.0.0.0 289.com
 0.0.0.0 2cto.com
@@ -183,6 +185,7 @@
 0.0.0.0 360buy.com.cn
 0.0.0.0 360buyimg.com
 0.0.0.0 360buyinternational.com
+0.0.0.0 360che.com
 0.0.0.0 360chou.com
 0.0.0.0 360daikuan.com
 0.0.0.0 360dlcdn.com
@@ -247,6 +250,7 @@
 0.0.0.0 3elife.net
 0.0.0.0 3h3.com
 0.0.0.0 3ili6.cn
+0.0.0.0 3imx.cn
 0.0.0.0 3songshu.com
 0.0.0.0 3type.cn
 0.0.0.0 3yx.com
@@ -370,6 +374,7 @@
 0.0.0.0 5fun.com
 0.0.0.0 5gxcx.net
 0.0.0.0 5gzm.net
+0.0.0.0 5i5j.com
 0.0.0.0 5ifund.com
 0.0.0.0 5khouse.com
 0.0.0.0 5read.com
@@ -492,6 +497,7 @@
 0.0.0.0 aardio.com
 0.0.0.0 abc-ca.com
 0.0.0.0 abchina.com
+0.0.0.0 abchina.com.cn
 0.0.0.0 abdf002.com
 0.0.0.0 abhouses.com
 0.0.0.0 aboutmcdonalds.com
@@ -561,11 +567,14 @@
 0.0.0.0 ai-guardrail.com.cn
 0.0.0.0 ai-indeed.com
 0.0.0.0 ai-kaleidoscope.com
+0.0.0.0 aibank.com
 0.0.0.0 aicdn.com
 0.0.0.0 aichaoxing.com
 0.0.0.0 aichongzoo.cn
+0.0.0.0 aidaxue.com
 0.0.0.0 aidream.website
 0.0.0.0 aiemy.com
+0.0.0.0 aifuwus.com
 0.0.0.0 aiganggu.com
 0.0.0.0 aigc-cloud.com
 0.0.0.0 aigefurniture.com
@@ -855,6 +864,7 @@
 0.0.0.0 appracle.com
 0.0.0.0 appsimg.com
 0.0.0.0 appvipshop.com
+0.0.0.0 apusic.com
 0.0.0.0 arcaea.cn
 0.0.0.0 arco.design
 0.0.0.0 ark-doc-resources.cn
@@ -890,6 +900,7 @@
 0.0.0.0 autoimg.cn
 0.0.0.0 autoimg.com.cn
 0.0.0.0 autonavi.com
+0.0.0.0 autoreview.com.cn
 0.0.0.0 aux-global.com
 0.0.0.0 aux-home.com
 0.0.0.0 auxair.com
@@ -1084,6 +1095,8 @@
 0.0.0.0 benmi.com
 0.0.0.0 berui.com
 0.0.0.0 best-inc.com
+0.0.0.0 bestcem.cn
+0.0.0.0 bestcem.com
 0.0.0.0 bestcrossborder.com
 0.0.0.0 bestdataclub.com
 0.0.0.0 bestincapi.cn
@@ -1117,6 +1130,7 @@
 0.0.0.0 bidchance.com
 0.0.0.0 biddingx.com
 0.0.0.0 bigdatacq.com
+0.0.0.0 bigdataxy.com
 0.0.0.0 bigfun.cn
 0.0.0.0 bigfunapp.cn
 0.0.0.0 bigmodel.cn
@@ -1250,6 +1264,7 @@
 0.0.0.0 bseinfo.net
 0.0.0.0 bsurl.cc
 0.0.0.0 bsurl.cn
+0.0.0.0 btg.com.cn
 0.0.0.0 btghotels.com
 0.0.0.0 btgtravel.com
 0.0.0.0 bthhotels.com
@@ -1278,6 +1293,9 @@
 0.0.0.0 bx1k.com
 0.0.0.0 bxexpress.com.cn
 0.0.0.0 byd.com
+0.0.0.0 bydauto.com.cn
+0.0.0.0 bydglobal.com
+0.0.0.0 bydoceanauto.com
 0.0.0.0 byodonline.com
 0.0.0.0 bystack.com
 0.0.0.0 byte-dns.com
@@ -1407,7 +1425,9 @@
 0.0.0.0 bytexopen.com
 0.0.0.0 bytexservice.com
 0.0.0.0 c-ctrip.com
+0.0.0.0 c-ncap.org.cn
 0.0.0.0 c-t.work
+0.0.0.0 caam.org.cn
 0.0.0.0 cabbagebox.com
 0.0.0.0 cache4ever.com
 0.0.0.0 cache666.com
@@ -1419,6 +1439,7 @@
 0.0.0.0 cainiao.com
 0.0.0.0 cainiao.com.cn
 0.0.0.0 cainiaoyizhan.com
+0.0.0.0 caiwennews.com
 0.0.0.0 caixin.com
 0.0.0.0 caiyu.com
 0.0.0.0 caiyun.com
@@ -1443,13 +1464,23 @@
 0.0.0.0 capcutstatic.com
 0.0.0.0 capitalonline.net
 0.0.0.0 cardbaobao.com
+0.0.0.0 cargeer.com
 0.0.0.0 carnoc.com
 0.0.0.0 cas.cn
 0.0.0.0 casarte.com
+0.0.0.0 cass.cn
+0.0.0.0 catarc.ac.cn
+0.0.0.0 catarc.org.cn
+0.0.0.0 catarc.tech
+0.0.0.0 cb.com.cn
 0.0.0.0 cbern.com.cn
 0.0.0.0 cbinews.com
+0.0.0.0 cbjai.com.cn
 0.0.0.0 cbjq.com
 0.0.0.0 cbn.cn
+0.0.0.0 cbndata.com
+0.0.0.0 cbnet.com.cn
+0.0.0.0 cbnweek.com
 0.0.0.0 cc-pay.cn
 0.0.0.0 ccb-life.com.cn
 0.0.0.0 ccb.cn
@@ -1683,6 +1714,7 @@
 0.0.0.0 changanfunds.com
 0.0.0.0 changba.com
 0.0.0.0 changdunovel.com
+0.0.0.0 changhong.com
 0.0.0.0 changxie.com
 0.0.0.0 changyan.com
 0.0.0.0 changyou.com
@@ -1862,6 +1894,7 @@
 0.0.0.0 cindasc.com
 0.0.0.0 citibank.com.cn
 0.0.0.0 citic-prudential.com.cn
+0.0.0.0 citicaibank.cn
 0.0.0.0 citicbank.com
 0.0.0.0 citiccapital.com
 0.0.0.0 citiciam.com
@@ -2041,18 +2074,21 @@
 0.0.0.0 cncqcloud.com
 0.0.0.0 cneo.com.cn
 0.0.0.0 cnepub.com
+0.0.0.0 cnfin.com
 0.0.0.0 cnfol.com
 0.0.0.0 cnfolimg.com
 0.0.0.0 cnfood.cn
 0.0.0.0 cnhbstock.com
 0.0.0.0 cnht.com.cn
 0.0.0.0 cnhubei.com
+0.0.0.0 cnii.com.cn
 0.0.0.0 cnindex.com.cn
 0.0.0.0 cninfo.com.cn
 0.0.0.0 cnitblog.com
 0.0.0.0 cnki.com.cn
 0.0.0.0 cnki.net
 0.0.0.0 cnlaw.net
+0.0.0.0 cnledw.com
 0.0.0.0 cnmo.com
 0.0.0.0 cnmooc.org
 0.0.0.0 cnms.net.cn
@@ -2136,6 +2172,7 @@
 0.0.0.0 cozetest2.cn
 0.0.0.0 cozetest3.cn
 0.0.0.0 cpatrk.net
+0.0.0.0 cpcn.com.cn
 0.0.0.0 cpic.com.cn
 0.0.0.0 cpiccdn.com
 0.0.0.0 cpicfunds.com
@@ -2162,6 +2199,8 @@
 0.0.0.0 cr173.com
 0.0.0.0 cravatar.cn
 0.0.0.0 cravatar.com
+0.0.0.0 crbank.com.cn
+0.0.0.0 crc.com.cn
 0.0.0.0 crecg.com
 0.0.0.0 crggcn.com
 0.0.0.0 cri.cn
@@ -2303,6 +2342,7 @@
 0.0.0.0 cztv.com
 0.0.0.0 cztvcdn.com
 0.0.0.0 cztvcloud.com
+0.0.0.0 d1ev.com
 0.0.0.0 dadajiasu.com
 0.0.0.0 dadighost.com
 0.0.0.0 daguzhe.com
@@ -2466,6 +2506,7 @@
 0.0.0.0 didichuxing.com
 0.0.0.0 didiglobal.com
 0.0.0.0 didimobility.co.jp
+0.0.0.0 didipayment.com.cn
 0.0.0.0 didistatic.com
 0.0.0.0 diditaxi.com.cn
 0.0.0.0 digitalcnzz.com
@@ -2610,15 +2651,19 @@
 0.0.0.0 dpfile.com
 0.0.0.0 dpma.cc
 0.0.0.0 draftstatic.com
+0.0.0.0 dramx.com
 0.0.0.0 dratio.com
 0.0.0.0 drcnet.com.cn
 0.0.0.0 dreamcast.hk
 0.0.0.0 dreame.tech
 0.0.0.0 dreams-travel.com
 0.0.0.0 drivergenius.com
+0.0.0.0 droi.com
+0.0.0.0 droitong.com
 0.0.0.0 drp321.com
 0.0.0.0 druid.vip
 0.0.0.0 drvceo.com
+0.0.0.0 dtcj.com
 0.0.0.0 dtsbc.com.cn
 0.0.0.0 dtstatic.com
 0.0.0.0 du8.ltd
@@ -2631,6 +2676,7 @@
 0.0.0.0 duba.net
 0.0.0.0 dui.ai
 0.0.0.0 dui88.com
+0.0.0.0 duiba.cn
 0.0.0.0 duiba.com.cn
 0.0.0.0 duifene.com
 0.0.0.0 duiopen.com
@@ -2759,6 +2805,7 @@
 0.0.0.0 eefocus.com
 0.0.0.0 eeo.com.cn
 0.0.0.0 eeyy.com
+0.0.0.0 effirst.com
 0.0.0.0 eflycloud.com
 0.0.0.0 efunds.com.cn
 0.0.0.0 egsea.com
@@ -2831,6 +2878,7 @@
 0.0.0.0 exmailgz.com
 0.0.0.0 expreview.com
 0.0.0.0 extfans.com
+0.0.0.0 ezijing.com
 0.0.0.0 eziot.com
 0.0.0.0 ezpro.pro
 0.0.0.0 ezviz.com
@@ -2848,6 +2896,7 @@
 0.0.0.0 famulei.com
 0.0.0.0 fanfou.com
 0.0.0.0 fang.com
+0.0.0.0 fangchengbao.com
 0.0.0.0 fangxiaoer.com
 0.0.0.0 fanli.com
 0.0.0.0 fanmingming.com
@@ -3149,6 +3198,8 @@
 0.0.0.0 gaokao.cn
 0.0.0.0 gaokao.com
 0.0.0.0 gaoshouyou.com
+0.0.0.0 gaotu.cn
+0.0.0.0 gaotu100.com
 0.0.0.0 gaoxiaojob.com
 0.0.0.0 gatzs.com.cn
 0.0.0.0 gcable.com.cn
@@ -3247,6 +3298,7 @@
 0.0.0.0 gneec4.com
 0.0.0.0 gneec7.com
 0.0.0.0 go2map.com
+0.0.0.0 go2yd.com
 0.0.0.0 gobasearcher.com
 0.0.0.0 gogokid.com
 0.0.0.0 gogokid.com.cn
@@ -3313,6 +3365,8 @@
 0.0.0.0 gsjtyiptv.cn
 0.0.0.0 gslbdns.com
 0.0.0.0 gslbdns.net
+0.0.0.0 gsxcdn.com
+0.0.0.0 gsxtj.com
 0.0.0.0 gszq.com
 0.0.0.0 gtags.net
 0.0.0.0 gtarsc.com
@@ -3334,6 +3388,7 @@
 0.0.0.0 guangyapan.com
 0.0.0.0 guanhaobio.com
 0.0.0.0 guanyierp.com
+0.0.0.0 guanyiyun.com
 0.0.0.0 guazi.com
 0.0.0.0 guazi.net
 0.0.0.0 guazistatic.com
@@ -3359,6 +3414,7 @@
 0.0.0.0 gw.com.cn
 0.0.0.0 gwdang.com
 0.0.0.0 gwm.com.cn
+0.0.0.0 gwy.com
 0.0.0.0 gxairlines.com
 0.0.0.0 gxb.io
 0.0.0.0 gxnews.com.cn
@@ -3600,13 +3656,16 @@
 0.0.0.0 hqdoc.com
 0.0.0.0 hqpcb.com
 0.0.0.0 hr-welink.com
+0.0.0.0 hrloo.com
 0.0.0.0 hrsec.com.cn
 0.0.0.0 hrsecn.com
+0.0.0.0 hsbank.com.cn
 0.0.0.0 hsbc.com.cn
 0.0.0.0 hsbcinsurance.com.cn
 0.0.0.0 hsbcqh.com.cn
 0.0.0.0 hsfund.com
 0.0.0.0 hsqh.net
+0.0.0.0 hstong.com
 0.0.0.0 hsw.cn
 0.0.0.0 hsz71.cn
 0.0.0.0 htcases.com
@@ -3762,6 +3821,7 @@
 0.0.0.0 hycdn.cn
 0.0.0.0 hycdn.com
 0.0.0.0 hydun.com
+0.0.0.0 hyhudong.com
 0.0.0.0 hypercachenet.com
 0.0.0.0 hypercachenode.com
 0.0.0.0 hypergryph.cn
@@ -3863,6 +3923,7 @@
 0.0.0.0 iccvlog.com
 0.0.0.0 iceo.com.cn
 0.0.0.0 ichangtou.com
+0.0.0.0 ichemsafe.com
 0.0.0.0 iciba.com
 0.0.0.0 icntvcdn.com
 0.0.0.0 iconfont.cn
@@ -3880,6 +3941,7 @@
 0.0.0.0 idcgcloudcs.com
 0.0.0.0 idcquan.com
 0.0.0.0 idea123.cn
+0.0.0.0 idiaoyan.com
 0.0.0.0 idongdong.com
 0.0.0.0 idonguapi.cn
 0.0.0.0 idonguapi.com
@@ -3905,8 +3967,13 @@
 0.0.0.0 ifengimg.com
 0.0.0.0 ifengmap.com
 0.0.0.0 ifengweekly.com
+0.0.0.0 iflydocs.com
+0.0.0.0 iflyhealth.com
 0.0.0.0 iflyink.com
+0.0.0.0 iflynote.com
+0.0.0.0 iflypix.com
 0.0.0.0 iflyrec.com
+0.0.0.0 iflyresearch.com
 0.0.0.0 iflysec.com
 0.0.0.0 iflytek.com
 0.0.0.0 iga-pages.com
@@ -4038,6 +4105,7 @@
 0.0.0.0 it165.net
 0.0.0.0 it168.com
 0.0.0.0 it610.com
+0.0.0.0 italent.cn
 0.0.0.0 itc.cn
 0.0.0.0 itdog.cn
 0.0.0.0 itellyou.cn
@@ -4188,6 +4256,7 @@
 0.0.0.0 jduoduo.com
 0.0.0.0 jdwl.com
 0.0.0.0 jdx.com
+0.0.0.0 jdy.com
 0.0.0.0 jdzj.com
 0.0.0.0 jet-ego.com
 0.0.0.0 jet-logistics.com
@@ -4197,6 +4266,7 @@
 0.0.0.0 jfdaily.com.cn
 0.0.0.0 jgtab.link
 0.0.0.0 jhgtgb.com
+0.0.0.0 jhnews.com.cn
 0.0.0.0 jhscm.com
 0.0.0.0 jhwan.com.cn
 0.0.0.0 jhzq.com.cn
@@ -4250,6 +4320,7 @@
 0.0.0.0 jingpt.com
 0.0.0.0 jingxi.com
 0.0.0.0 jingxiaoling.com
+0.0.0.0 jinhua.com.cn
 0.0.0.0 jinianbi.com
 0.0.0.0 jinjiang.com
 0.0.0.0 jinjianghotels.com.cn
@@ -4339,6 +4410,7 @@
 0.0.0.0 jrjimg.cn
 0.0.0.0 jrzk.net.cn
 0.0.0.0 jsbc.com
+0.0.0.0 jsbchina.cn
 0.0.0.0 jsctyiptv.cn
 0.0.0.0 jsdmirror.com
 0.0.0.0 jsehealth.com
@@ -4447,11 +4519,14 @@
 0.0.0.0 kc9.cn
 0.0.0.0 kcbebank.com
 0.0.0.0 kcdnvip.com
+0.0.0.0 kcimg.cn
 0.0.0.0 kcttpa.com
 0.0.0.0 kd100.com
+0.0.0.0 kdfpy.com
 0.0.0.0 kdgalaxy.com
 0.0.0.0 kdocs.cn
 0.0.0.0 kdslife.com
+0.0.0.0 kdzwy.com
 0.0.0.0 ke.com
 0.0.0.0 keboyunxiao.com
 0.0.0.0 kechuang.org
@@ -4459,6 +4534,7 @@
 0.0.0.0 keep.com
 0.0.0.0 keep.com.cn
 0.0.0.0 keepcdn.com
+0.0.0.0 kefutoutiao.com
 0.0.0.0 kejet.net
 0.0.0.0 keke.cn
 0.0.0.0 kekeniu.com
@@ -4486,6 +4562,8 @@
 0.0.0.0 kimiss.com
 0.0.0.0 kimxz.com
 0.0.0.0 kingdee.com
+0.0.0.0 kingdeect.com
+0.0.0.0 kingdeepay.com
 0.0.0.0 kinghomechina.com
 0.0.0.0 kingsoft-office-service.com
 0.0.0.0 kingsoft.com
@@ -4520,6 +4598,7 @@
 0.0.0.0 kolbuyer.cn
 0.0.0.0 komect.com
 0.0.0.0 kongfz.com
+0.0.0.0 konka.com
 0.0.0.0 koocdn.com
 0.0.0.0 kookong.com
 0.0.0.0 koolearn.com
@@ -4781,10 +4860,12 @@
 0.0.0.0 letvcdn.com
 0.0.0.0 letvimg.com
 0.0.0.0 levelinfinite.com
+0.0.0.0 leyoujia.com
 0.0.0.0 leyuansu.com
 0.0.0.0 lezi.com
 0.0.0.0 lf126.net
 0.0.0.0 lf127.net
+0.0.0.0 lfppt.com
 0.0.0.0 lg3000.top
 0.0.0.0 lgstatic.com
 0.0.0.0 lhzq.com
@@ -4862,8 +4943,10 @@
 0.0.0.0 llsapp.com
 0.0.0.0 llscdn.com
 0.0.0.0 llsserver.com
+0.0.0.0 lmtw.com
 0.0.0.0 lnlib.net
 0.0.0.0 local-ip.online
+0.0.0.0 lockin.com
 0.0.0.0 lofter.com
 0.0.0.0 log-global.aliyuncs.com
 0.0.0.0 logiseasy.com
@@ -4975,6 +5058,7 @@
 0.0.0.0 manbenapi.com
 0.0.0.0 manhuaren.com
 0.0.0.0 manhuatai.com
+0.0.0.0 manjuu.com
 0.0.0.0 manmanbuy.com
 0.0.0.0 manmankan.com
 0.0.0.0 maoer.com
@@ -5069,6 +5153,7 @@
 0.0.0.0 medicexam.net
 0.0.0.0 medlive.cn
 0.0.0.0 meegobeta.com
+0.0.0.0 meethome.com
 0.0.0.0 megawords.cc
 0.0.0.0 megvii.com
 0.0.0.0 mei.com
@@ -5077,6 +5162,7 @@
 0.0.0.0 meifang.com
 0.0.0.0 meijian.com
 0.0.0.0 meika360.com
+0.0.0.0 meiling.com
 0.0.0.0 meilishuo.com
 0.0.0.0 meimingteng.com
 0.0.0.0 meipai.com
@@ -5101,6 +5187,7 @@
 0.0.0.0 meloong.com
 0.0.0.0 mengniu.com.cn
 0.0.0.0 mengtuoshi.wang
+0.0.0.0 mengya.com
 0.0.0.0 merach.com
 0.0.0.0 mercurycom.com.cn
 0.0.0.0 meta.law
@@ -5164,6 +5251,7 @@
 0.0.0.0 minapp.com
 0.0.0.0 mincdn.com
 0.0.0.0 mindspore.cn
+0.0.0.0 mingluji.com
 0.0.0.0 mingxuan.store
 0.0.0.0 mingyuanfund.com
 0.0.0.0 mingyuanyun.com
@@ -5174,6 +5262,7 @@
 0.0.0.0 mioffice.cn
 0.0.0.0 miot-spec.org
 0.0.0.0 mipay.com
+0.0.0.0 mipay.net
 0.0.0.0 mipcdn.com
 0.0.0.0 miraclevision.com
 0.0.0.0 mirrorcast.cn
@@ -5185,6 +5274,7 @@
 0.0.0.0 miui.com
 0.0.0.0 miusi.co
 0.0.0.0 miwifi.com
+0.0.0.0 mixiaojin.com
 0.0.0.0 miyatech.com
 0.0.0.0 miyoushe.com
 0.0.0.0 mjia.cc
@@ -5267,6 +5357,7 @@
 0.0.0.0 mszdld.com
 0.0.0.0 mszdld.net
 0.0.0.0 mszq.com
+0.0.0.0 mt.cn
 0.0.0.0 mthreads.com
 0.0.0.0 mti100.com
 0.0.0.0 mtime.cn
@@ -5365,6 +5456,7 @@
 0.0.0.0 narwaltech.com
 0.0.0.0 natfrp.com
 0.0.0.0 nattest-china.com
+0.0.0.0 nbcb.com.cn
 0.0.0.0 nbd.com.cn
 0.0.0.0 nbdeli.cn
 0.0.0.0 nbdeli.com
@@ -5393,6 +5485,7 @@
 0.0.0.0 neoscholar.com
 0.0.0.0 neoschool.com
 0.0.0.0 nesc.cn
+0.0.0.0 net263.com
 0.0.0.0 netbian.com
 0.0.0.0 netbig.top
 0.0.0.0 netease-inc.com
@@ -5420,10 +5513,14 @@
 0.0.0.0 neyetwatcher.com
 0.0.0.0 nfcos.cn
 0.0.0.0 nffund.com
+0.0.0.0 nfncb.cn
+0.0.0.0 nfnews.com
 0.0.0.0 nfpeople.com
+0.0.0.0 nfzmy.com
 0.0.0.0 nga.cn
 0.0.0.0 ngabbs.com
 0.0.0.0 ngacn.cc
+0.0.0.0 ngarihealth.com
 0.0.0.0 nia-teams.com
 0.0.0.0 nic.xin
 0.0.0.0 nicaifu.com
@@ -5471,6 +5568,7 @@
 0.0.0.0 ntp.org.cn
 0.0.0.0 nubia.cn
 0.0.0.0 nubia.com
+0.0.0.0 nucc.com
 0.0.0.0 nuomi.com
 0.0.0.0 nvsgames.cn
 0.0.0.0 nvsheng.com
@@ -5485,8 +5583,10 @@
 0.0.0.0 nzwgs.com
 0.0.0.0 o7mu8.cn
 0.0.0.0 oadz.com
+0.0.0.0 oafimg.cn
 0.0.0.0 obriccloud.com
 0.0.0.0 obricclouddw.com
+0.0.0.0 occpay.com
 0.0.0.0 oceancloudapi.com
 0.0.0.0 oceanengine.com
 0.0.0.0 ocfund.cn
@@ -5534,14 +5634,18 @@
 0.0.0.0 open-douyin.com
 0.0.0.0 open-uc.cn
 0.0.0.0 openapp.run
+0.0.0.0 openatom.cn
 0.0.0.0 openbcs.com
+0.0.0.0 openeuler.org
 0.0.0.0 openevai.com
 0.0.0.0 openinstall.com
 0.0.0.0 openinstall.io
 0.0.0.0 openjudge.cn
 0.0.0.0 openkylin.top
 0.0.0.0 openlearning.com
+0.0.0.0 openloongarch.cn
 0.0.0.0 openmidas.com
+0.0.0.0 openstorage.cn
 0.0.0.0 openve.cn
 0.0.0.0 openvela.com
 0.0.0.0 openviking.net
@@ -5575,6 +5679,7 @@
 0.0.0.0 originalstatic.com
 0.0.0.0 originalvod.com
 0.0.0.0 osbdf.com
+0.0.0.0 oschina.cn
 0.0.0.0 oschina.net
 0.0.0.0 oshwhub.com
 0.0.0.0 oss-ap-northeast-1.aliyuncs.com
@@ -5846,6 +5951,7 @@
 0.0.0.0 qhstatic.com
 0.0.0.0 qhupdate.com
 0.0.0.0 qiancangwms.com
+0.0.0.0 qiandai.com
 0.0.0.0 qiangbus.com
 0.0.0.0 qianjia.com
 0.0.0.0 qianliaowang.com
@@ -5923,6 +6029,7 @@
 0.0.0.0 qiyukf.com
 0.0.0.0 qiyukf.net
 0.0.0.0 qiyukf.net.cn
+0.0.0.0 qizhidao.com
 0.0.0.0 qizuang.com
 0.0.0.0 qjmotorlink.com
 0.0.0.0 ql1d.com
@@ -5933,6 +6040,7 @@
 0.0.0.0 qm989.com
 0.0.0.0 qmai.cn
 0.0.0.0 qmai.com
+0.0.0.0 qmail.com
 0.0.0.0 qmimg.cn
 0.0.0.0 qmniu.com
 0.0.0.0 qnsdk.com
@@ -6024,6 +6132,7 @@
 0.0.0.0 rednote.com
 0.0.0.0 rednote.com.my
 0.0.0.0 rednotecdn.com
+0.0.0.0 redocn.com
 0.0.0.0 registry.aliyuncs.com
 0.0.0.0 renren-inc.com
 0.0.0.0 renren.com
@@ -6032,6 +6141,7 @@
 0.0.0.0 rexpos.cn
 0.0.0.0 right.com.cn
 0.0.0.0 rmbgame.net
+0.0.0.0 rmlt.com.cn
 0.0.0.0 rmwxgame.com
 0.0.0.0 rnote.com
 0.0.0.0 ro.com
@@ -6067,6 +6177,7 @@
 0.0.0.0 rt-mart.com.cn
 0.0.0.0 rtbasia.com
 0.0.0.0 rtx.com.cn
+0.0.0.0 rtxapp.com
 0.0.0.0 ruan8.com
 0.0.0.0 ruanmei.com
 0.0.0.0 ruby-china.org
@@ -6091,6 +6202,7 @@
 0.0.0.0 saasops.tech
 0.0.0.0 saayaa.com
 0.0.0.0 saduck.top
+0.0.0.0 sae-china.org
 0.0.0.0 saee.org.cn
 0.0.0.0 safeskill.cn
 0.0.0.0 safewk.com
@@ -6275,6 +6387,7 @@
 0.0.0.0 shssp.org
 0.0.0.0 shuanghui.net
 0.0.0.0 shuhai.com
+0.0.0.0 shuidi.cn
 0.0.0.0 shuidichou.com
 0.0.0.0 shuidihuzhu.com
 0.0.0.0 shuiyaohuo.cn
@@ -6425,6 +6538,7 @@
 0.0.0.0 speiyou.com
 0.0.0.0 springairlines.com
 0.0.0.0 springtour.com
+0.0.0.0 spsspro.com
 0.0.0.0 sptcc.com
 0.0.0.0 sq.cc
 0.0.0.0 sqqmtj.com
@@ -6543,6 +6657,7 @@
 0.0.0.0 suanya.com
 0.0.0.0 sui.com
 0.0.0.0 sukasuka.cn
+0.0.0.0 sumg.com.cn
 0.0.0.0 sumkoo.cn
 0.0.0.0 sumkoo.com
 0.0.0.0 sumkoo.net
@@ -6573,6 +6688,7 @@
 0.0.0.0 sursung.com
 0.0.0.0 suu-fun.com
 0.0.0.0 suufun.com
+0.0.0.0 suzhoubank.com
 0.0.0.0 suzuki-china.com
 0.0.0.0 swhysc.com
 0.0.0.0 swsc.com.cn
@@ -6594,6 +6710,8 @@
 0.0.0.0 szfw.org
 0.0.0.0 szhdy.com
 0.0.0.0 szhk.com
+0.0.0.0 szhome.com
+0.0.0.0 szhomeimg.com
 0.0.0.0 szjlc.cn
 0.0.0.0 szlcsc.com
 0.0.0.0 szlhtram.com
@@ -6804,11 +6922,14 @@
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
 0.0.0.0 tencentmaas.com
+0.0.0.0 tencentmeeting.cn
+0.0.0.0 tencentmeeting.com
 0.0.0.0 tencentmiying.com
 0.0.0.0 tencentmusic.com
 0.0.0.0 tencentproxy.com
 0.0.0.0 tencentrio.com
 0.0.0.0 tencentstart.com
+0.0.0.0 tencentsuite.com
 0.0.0.0 tencenttid.com
 0.0.0.0 tencentwemeet.club
 0.0.0.0 tencentwepark.com
@@ -6818,6 +6939,7 @@
 0.0.0.0 tendcloud.com
 0.0.0.0 tendis.net
 0.0.0.0 tengmed.com
+0.0.0.0 tengshiauto.com
 0.0.0.0 tenpay.com
 0.0.0.0 tenpayglobal.com
 0.0.0.0 tenxcloud.com
@@ -6995,6 +7117,7 @@
 0.0.0.0 topwd.top
 0.0.0.0 toscdn.com
 0.0.0.0 tosot.com.cn
+0.0.0.0 touchev.com
 0.0.0.0 touqikan.com
 0.0.0.0 tourismshow.cn
 0.0.0.0 tourismuser.cn
@@ -7052,6 +7175,7 @@
 0.0.0.0 traveldaily.cn
 0.0.0.0 travelsky.com.cn
 0.0.0.0 travelskymobile.cn
+0.0.0.0 trendforce.cn
 0.0.0.0 trip.com
 0.0.0.0 tripcdn.cn
 0.0.0.0 tripcdn.com
@@ -7093,6 +7217,8 @@
 0.0.0.0 tuicool.com
 0.0.0.0 tuiwen.net
 0.0.0.0 tujia.com
+0.0.0.0 tujiacdn.com
+0.0.0.0 tukuppt.com
 0.0.0.0 tumukaoyan.com
 0.0.0.0 tuniu.com
 0.0.0.0 tuniu.net
@@ -7165,6 +7291,7 @@
 0.0.0.0 udalogistic.cn
 0.0.0.0 udalogistic.com
 0.0.0.0 udesk.cn
+0.0.0.0 udeskcs.com
 0.0.0.0 uewaf.com
 0.0.0.0 ufileos.com
 0.0.0.0 ugdtimg.com
@@ -7592,6 +7719,7 @@
 0.0.0.0 weiyun.com
 0.0.0.0 welltrend-edu.com
 0.0.0.0 wenjuan.com
+0.0.0.0 wenjuan.pub
 0.0.0.0 wenkeju.com
 0.0.0.0 wenkub.com
 0.0.0.0 wenming.cn
@@ -7617,6 +7745,7 @@
 0.0.0.0 wfdata.club
 0.0.0.0 wggames.cn
 0.0.0.0 whalecloud.com
+0.0.0.0 whb.cn
 0.0.0.0 whccb.com
 0.0.0.0 whee.com
 0.0.0.0 whhhealth.com
@@ -7666,6 +7795,7 @@
 0.0.0.0 wodehaodewu.cn
 0.0.0.0 wodingche.com
 0.0.0.0 wohst8.com
+0.0.0.0 wojiacloud.com
 0.0.0.0 wol.tv
 0.0.0.0 wolai.com
 0.0.0.0 womai.com
@@ -7748,7 +7878,9 @@
 0.0.0.0 wxlivecdn.com
 0.0.0.0 wxmpurl.cn
 0.0.0.0 wxsbank.com
+0.0.0.0 wxworklive.com
 0.0.0.0 wxzq.com
+0.0.0.0 wykw.com
 0.0.0.0 wywyx.com
 0.0.0.0 wzlib.cn
 0.0.0.0 wztsy.cn
@@ -7763,6 +7895,8 @@
 0.0.0.0 xbext.com
 0.0.0.0 xbiao.com
 0.0.0.0 xboxfan.com
+0.0.0.0 xcar.com.cn
+0.0.0.0 xcarimg.com
 0.0.0.0 xcc.cn
 0.0.0.0 xck31.cn
 0.0.0.0 xcsc.com
@@ -7780,8 +7914,12 @@
 0.0.0.0 xeknow.com
 0.0.0.0 xesimg.com
 0.0.0.0 xf-fund.com
+0.0.0.0 xf-yun.com
+0.0.0.0 xfb365.com
 0.0.0.0 xfdown.com
+0.0.0.0 xfinfr.com
 0.0.0.0 xflowedge.com
+0.0.0.0 xfyousheng.com
 0.0.0.0 xfyun.cn
 0.0.0.0 xgo-img.com.cn
 0.0.0.0 xgzb.top
@@ -7832,6 +7970,7 @@
 0.0.0.0 xiaomi.cn
 0.0.0.0 xiaomi.com
 0.0.0.0 xiaomi.net
+0.0.0.0 xiaomiauto.com
 0.0.0.0 xiaomicp.com
 0.0.0.0 xiaomidns.cn
 0.0.0.0 xiaomidns.com
@@ -7880,6 +8019,7 @@
 0.0.0.0 xinchacha.com
 0.0.0.0 xinchong.com
 0.0.0.0 xindong.com
+0.0.0.0 xinfei.com
 0.0.0.0 xingjiesj.com
 0.0.0.0 xingtan001.com
 0.0.0.0 xingtu.cn
@@ -7958,6 +8098,7 @@
 0.0.0.0 xueersi.com
 0.0.0.0 xuekanba.com
 0.0.0.0 xueqiu.com
+0.0.0.0 xueshu.com
 0.0.0.0 xuetangx.com
 0.0.0.0 xuexi.cn
 0.0.0.0 xuexi365.com
@@ -7967,6 +8108,7 @@
 0.0.0.0 xuexitong.com
 0.0.0.0 xundupdf.com
 0.0.0.0 xunfei.cn
+0.0.0.0 xunfeihealthcare.com
 0.0.0.0 xunfeixxj.com
 0.0.0.0 xunjiepdf.com
 0.0.0.0 xunlei.com
@@ -7995,10 +8137,13 @@
 0.0.0.0 yaduo.com
 0.0.0.0 yahui.cc
 0.0.0.0 yamibo.com
+0.0.0.0 yangcong345.com
+0.0.0.0 yangcongxueyuan.com
 0.0.0.0 yangct.cn
 0.0.0.0 yangkeduo.com
 0.0.0.0 yangshipin.cn
 0.0.0.0 yangtse.com
+0.0.0.0 yangwangauto.com
 0.0.0.0 yaolan.com
 0.0.0.0 yaoyl.com
 0.0.0.0 yaozh.com
@@ -8018,7 +8163,9 @@
 0.0.0.0 yeah.net
 0.0.0.0 yebaojiasu.com
 0.0.0.0 yebinnet.com
+0.0.0.0 yeelight.com
 0.0.0.0 yeepay.com
+0.0.0.0 yemacaijing.com
 0.0.0.0 yeshen.com
 0.0.0.0 yeshj.com
 0.0.0.0 yesky.com
@@ -8043,6 +8190,7 @@
 0.0.0.0 yichengwlkj.com
 0.0.0.0 yidianliulan.cn
 0.0.0.0 yidianliulan.com
+0.0.0.0 yidianzixun.com
 0.0.0.0 yigao.com
 0.0.0.0 yigoonet.com
 0.0.0.0 yihaikerry.net.cn
@@ -8101,9 +8249,11 @@
 0.0.0.0 ynsj001.com
 0.0.0.0 yo9.com
 0.0.0.0 yocajr.com
+0.0.0.0 yohipay.com
 0.0.0.0 yokagames.com
 0.0.0.0 yokaverse.com
 0.0.0.0 yoma.cn
+0.0.0.0 yonsuite.com
 0.0.0.0 yonyou.com
 0.0.0.0 yonyoucloud.com
 0.0.0.0 yooc.me
@@ -8213,6 +8363,7 @@
 0.0.0.0 yundalog.com
 0.0.0.0 yundaltl.com
 0.0.0.0 yundasys.com
+0.0.0.0 yundeeiot.com
 0.0.0.0 yundouxueyuan.com
 0.0.0.0 yundun.com
 0.0.0.0 yundzh.com
@@ -8277,6 +8428,7 @@
 0.0.0.0 zaifan.com
 0.0.0.0 zaifan.com.cn
 0.0.0.0 zaih.com
+0.0.0.0 zaimanhua.com
 0.0.0.0 zaixiankaoshi.com
 0.0.0.0 zampda.net
 0.0.0.0 zampdsp.com
@@ -8361,6 +8513,7 @@
 0.0.0.0 zhiguf.com
 0.0.0.0 zhihang100.com
 0.0.0.0 zhihu.com
+0.0.0.0 zhihuiji.cn
 0.0.0.0 zhihuishu.com
 0.0.0.0 zhijidoc.com
 0.0.0.0 zhiliaowenda.com.cn

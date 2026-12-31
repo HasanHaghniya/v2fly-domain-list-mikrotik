@@ -134,6 +134,7 @@
 :do { /ip dns static add name="huanle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="hycdn.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="hycdn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="hyhudong.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="hypergryph.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="hypergryph.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="hypergryph.com.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
@@ -175,6 +176,7 @@
 :do { /ip dns static add name="mail4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="maimai.wahlap.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="maindown4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
+:do { /ip dns static add name="manjuu.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="me4399.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="metalrevolution.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}
 :do { /ip dns static add name="mhystatic.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-games-cn" } on-error={}

@@ -205,6 +205,7 @@
 :do { /ip dns static add name="adobexdplatform.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="ads.yandex" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="adsadvisor.io" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="adsbygoogle.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="adsense.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="adsensecustomsearchads.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="adsenseformobileapps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
@@ -3534,6 +3535,7 @@
 :do { /ip dns static add name="googlefiber.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="googlefiber.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="googlefinland.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
+:do { /ip dns static add name="googlegroups.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="googlemail.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="googlemaps.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}
 :do { /ip dns static add name="googleoptimize-cn.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-companies" } on-error={}

@@ -2,6 +2,7 @@
 :global v2flyList; :if ([:typeof $v2flyList] = "nothing") do={ :set v2flyList "vpn-domains" }
 /ip dns static remove [find comment="v2fly:umeng"]
 :do { /ip dns static add name="cnzz.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:umeng" } on-error={}
+:do { /ip dns static add name="effirst.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:umeng" } on-error={}
 :do { /ip dns static add name="mobmore.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:umeng" } on-error={}
 :do { /ip dns static add name="new-aaid.umeng.com.gds.alibabadns.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:umeng" } on-error={}
 :do { /ip dns static add name="puata.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:umeng" } on-error={}

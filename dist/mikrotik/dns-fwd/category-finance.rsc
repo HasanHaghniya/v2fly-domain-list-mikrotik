@@ -1052,6 +1052,7 @@
 :do { /ip dns static add name="travelexmoneycard.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="tsbnk.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="tsukubabank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="tt.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="tuncommercialbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="uab.com.mm" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="ubrr.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}

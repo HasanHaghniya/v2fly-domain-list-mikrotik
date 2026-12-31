@@ -320,6 +320,7 @@
 0.0.0.0 ads.wteam.xyz
 0.0.0.0 ads.yandex
 0.0.0.0 adsadvisor.io
+0.0.0.0 adsbygoogle.com
 0.0.0.0 adsense.com
 0.0.0.0 adsensecustomsearchads.com
 0.0.0.0 adsenseformobileapps.com
@@ -2812,6 +2813,7 @@
 0.0.0.0 edgeonedy1.com
 0.0.0.0 edu-research.org
 0.0.0.0 eduapaashwc.com
+0.0.0.0 effirst.com
 0.0.0.0 efproject.net
 0.0.0.0 ekahau.cloud
 0.0.0.0 ekahau.com
@@ -3756,6 +3758,7 @@
 0.0.0.0 googlefiber.net
 0.0.0.0 googlefinland.com
 0.0.0.0 googleflights-cn.net
+0.0.0.0 googlegroups.com
 0.0.0.0 googlemail.com
 0.0.0.0 googlemaps.com
 0.0.0.0 googleoptimize-cn.com
@@ -3945,6 +3948,7 @@
 0.0.0.0 hrtek.ru
 0.0.0.0 hsfacebook.com
 0.0.0.0 hsprepack.akamaized.net
+0.0.0.0 hstong.com
 0.0.0.0 hsz71.cn
 0.0.0.0 html5rocks.com
 0.0.0.0 httpfacebook.com
@@ -5326,6 +5330,7 @@
 0.0.0.0 mioffice.cn
 0.0.0.0 miot-spec.org
 0.0.0.0 mipay.com
+0.0.0.0 mipay.net
 0.0.0.0 mipcdn.com
 0.0.0.0 mirabilis.com
 0.0.0.0 mirandaicq.com
@@ -5333,6 +5338,7 @@
 0.0.0.0 mitvos.com
 0.0.0.0 miui.com
 0.0.0.0 miwifi.com
+0.0.0.0 mixiaojin.com
 0.0.0.0 miyoushe.com
 0.0.0.0 mktdns.com
 0.0.0.0 mkto-c0100.com
@@ -6151,6 +6157,7 @@
 0.0.0.0 qlogo.cn
 0.0.0.0 qmai.cn
 0.0.0.0 qmai.com
+0.0.0.0 qmail.com
 0.0.0.0 qmimg.cn
 0.0.0.0 qpic.cn
 0.0.0.0 qpx.googleflights.net
@@ -6246,6 +6253,7 @@
 0.0.0.0 rsproxy.cn
 0.0.0.0 rt.ru
 0.0.0.0 rtx.com.cn
+0.0.0.0 rtxapp.com
 0.0.0.0 ruhub.tv
 0.0.0.0 rumt-sg.com
 0.0.0.0 rumt-us.com
@@ -6827,11 +6835,14 @@
 0.0.0.0 tencentid.com
 0.0.0.0 tencentidentity.com
 0.0.0.0 tencentmaas.com
+0.0.0.0 tencentmeeting.cn
+0.0.0.0 tencentmeeting.com
 0.0.0.0 tencentmiying.com
 0.0.0.0 tencentmusic.com
 0.0.0.0 tencentproxy.com
 0.0.0.0 tencentrio.com
 0.0.0.0 tencentstart.com
+0.0.0.0 tencentsuite.com
 0.0.0.0 tencenttid.com
 0.0.0.0 tencentwemeet.club
 0.0.0.0 tencentwepark.com
@@ -7646,6 +7657,7 @@
 0.0.0.0 wxgateway.com
 0.0.0.0 wxlivecdn.com
 0.0.0.0 wxmpurl.cn
+0.0.0.0 wxworklive.com
 0.0.0.0 wztsy.cn
 0.0.0.0 wztsy.com
 0.0.0.0 x.com
@@ -7722,6 +7734,7 @@
 0.0.0.0 xiaomi.cn
 0.0.0.0 xiaomi.com
 0.0.0.0 xiaomi.net
+0.0.0.0 xiaomiauto.com
 0.0.0.0 xiaomicp.com
 0.0.0.0 xiaomidns.cn
 0.0.0.0 xiaomidns.com

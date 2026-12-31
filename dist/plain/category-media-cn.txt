@@ -40,9 +40,15 @@ bowangcaijing.cn
 btime.com
 caijing.com.cn
 cailianpress.com
+caiwennews.com
 caixin.com
 cankaoxiaoxi.com
+cb.com.cn
 cbinews.com
+cbjai.com.cn
+cbndata.com
+cbnet.com.cn
+cbnweek.com
 ccidcom.com
 ccn.com.cn
 ccreports.com.cn
@@ -91,10 +97,13 @@ ckxx.net
 cls.cn
 cmgadx.com
 cneo.com.cn
+cnfin.com
 cnfol.com
 cnfolimg.com
 cnfood.cn
 cnhubei.com
+cnii.com.cn
+cnledw.com
 cnmo.com
 cnms.net.cn
 cnpharm.com
@@ -139,6 +148,8 @@ dianzhenkeji.com
 dili360.com
 dingxinwen.cn
 donews.com
+dramx.com
+dtcj.com
 dutenews.com
 dzh.com.cn
 dzng.com
@@ -235,6 +246,7 @@ ithome.com
 jcrb.com
 jfdaily.com
 jfdaily.com.cn
+jhnews.com.cn
 jianyuweb.com
 jiemian.com
 jiemian.com.cn
@@ -242,6 +254,7 @@ jin10.com
 jinantimes.com.cn
 jingjiribao.cn
 jingpt.com
+jinhua.com.cn
 jiqizhixin.com
 jjrbs.cn
 jrj.com.cn
@@ -275,7 +288,9 @@ liangtv.cn
 lifeweek.com.cn
 livechina.cn
 livechina.com
+lmtw.com
 mcndata.cn
+mengya.com
 miercn.com
 minapp.com
 mnw.cn
@@ -290,7 +305,10 @@ news.cn
 newscdn.cn
 newsimg.cn
 newssc.org
+nfncb.cn
+nfnews.com
 nfpeople.com
+nfzmy.com
 oeeee.com
 ofweek.com
 olympicchannelchina.cn
@@ -323,6 +341,7 @@ qstheory.cn
 qzwb.com
 radio.cn
 rednet.cn
+rmlt.com.cn
 ruanmei.com
 saayaa.com
 scdaily.cn
@@ -356,6 +375,7 @@ statickksmg.com
 stcn.com
 stdaily.com
 stockstar.com
+sumg.com.cn
 sxtvs.com
 szhk.com
 sznews.com
@@ -381,6 +401,7 @@ tmtsmartrun.com
 toodaylab.com
 topnews.cn
 traveldaily.cn
+trendforce.cn
 tvcc.cn
 tvcc.com.cn
 upsort.com
@@ -390,7 +411,9 @@ voc.com.cn
 wallstcn.com
 wallstreetcn.com
 weiphone.net
+weiyangx.com
 wfdata.club
+whb.cn
 win7china.com
 win8china.com
 workercn.cn
@@ -416,6 +439,7 @@ xxcb.cn
 yangshipin.cn
 yangtse.com
 ycwb.com
+yemacaijing.com
 yesky.com
 yeyou.com
 yeyoucdn.com

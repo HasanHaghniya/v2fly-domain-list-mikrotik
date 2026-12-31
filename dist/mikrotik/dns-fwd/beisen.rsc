@@ -8,4 +8,5 @@
 :do { /ip dns static add name="beisenpaas.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:beisen" } on-error={}
 :do { /ip dns static add name="bsurl.cc" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:beisen" } on-error={}
 :do { /ip dns static add name="bsurl.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:beisen" } on-error={}
+:do { /ip dns static add name="italent.cn" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:beisen" } on-error={}
 :do { /ip dns static add name="zhiye.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:beisen" } on-error={}

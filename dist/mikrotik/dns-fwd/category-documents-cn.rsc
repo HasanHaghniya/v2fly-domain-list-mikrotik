@@ -17,10 +17,13 @@
 :do { /ip dns static add name="haohaodoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="jinchutou.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="lazyer.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
+:do { /ip dns static add name="lfppt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="renrendoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="safewk.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="taodocs.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
+:do { /ip dns static add name="tukuppt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="wenkeju.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="wenkub.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
+:do { /ip dns static add name="wykw.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="ypppt.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}
 :do { /ip dns static add name="zhijidoc.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-documents-cn" } on-error={}

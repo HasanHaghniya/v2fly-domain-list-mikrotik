@@ -406,6 +406,7 @@
 :do { /ip dns static add name="poshtestgallery.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev" } on-error={}
 :do { /ip dns static add name="postgresql.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev" } on-error={}
 :do { /ip dns static add name="postman.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev" } on-error={}
+:do { /ip dns static add name="protobuf.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev" } on-error={}
 :do { /ip dns static add name="pub.dev" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev" } on-error={}
 :do { /ip dns static add name="putty.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev" } on-error={}
 :do { /ip dns static add name="pwabuilder.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-dev" } on-error={}
