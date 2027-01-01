@@ -80,6 +80,7 @@
 0.0.0.0 open.touki.ru
 0.0.0.0 open.tracker.cl
 0.0.0.0 open.trackerlist.xyz
+0.0.0.0 opentor.org
 0.0.0.0 opentracker.cc
 0.0.0.0 opentracker.xyz
 0.0.0.0 opentrackr.org

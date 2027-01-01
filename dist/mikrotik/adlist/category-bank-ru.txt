@@ -10,6 +10,7 @@
 0.0.0.0 akibank.ru
 0.0.0.0 albank.ru
 0.0.0.0 alefbank.com
+0.0.0.0 alfa.fp.f6.security
 0.0.0.0 alfa.me
 0.0.0.0 alfabank.ru
 0.0.0.0 alfabank.sale
@@ -335,6 +336,7 @@
 0.0.0.0 vtb-direct.com
 0.0.0.0 vtb-grants.fut.ru
 0.0.0.0 vtb.com
+0.0.0.0 vtb.fp.f6.security
 0.0.0.0 vtb.ru
 0.0.0.0 vtbbo.ru
 0.0.0.0 vtbglobalperspectives.com

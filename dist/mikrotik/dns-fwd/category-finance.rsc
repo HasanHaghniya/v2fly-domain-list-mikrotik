@@ -31,6 +31,7 @@
 :do { /ip dns static add name="akita-bank.co.jp" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="albank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="alefbank.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="alfa.fp.f6.security" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="alfa.me" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="alfabank.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="alfabank.sale" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
@@ -1223,6 +1224,7 @@
 :do { /ip dns static add name="vtb-direct.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vtb-grants.fut.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vtb.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
+:do { /ip dns static add name="vtb.fp.f6.security" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vtb.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vtbbo.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}
 :do { /ip dns static add name="vtbglobalperspectives.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-finance" } on-error={}

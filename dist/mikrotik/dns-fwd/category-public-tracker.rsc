@@ -40,6 +40,7 @@
 :do { /ip dns static add name="nyaatracker.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-public-tracker" } on-error={}
 :do { /ip dns static add name="ohys.net" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-public-tracker" } on-error={}
 :do { /ip dns static add name="ololosh.space" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-public-tracker" } on-error={}
+:do { /ip dns static add name="opentor.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-public-tracker" } on-error={}
 :do { /ip dns static add name="opentracker.xyz" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-public-tracker" } on-error={}
 :do { /ip dns static add name="opentrackr.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-public-tracker" } on-error={}
 :do { /ip dns static add name="peckservers.com" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-public-tracker" } on-error={}
