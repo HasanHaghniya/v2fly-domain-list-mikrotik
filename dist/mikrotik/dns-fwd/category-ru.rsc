@@ -569,6 +569,7 @@
 :do { /ip dns static add name="gismeteo.st" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="gitverse.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="gks.ru" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
+:do { /ip dns static add name="glinka.app" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="gogettaxi.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="goicq.org" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}
 :do { /ip dns static add name="goodline.info" type=FWD forward-to=$v2flyDns address-list=$v2flyList match-subdomain=yes comment="v2fly:category-ru" } on-error={}

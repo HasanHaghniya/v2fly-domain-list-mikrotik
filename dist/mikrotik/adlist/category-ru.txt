@@ -566,6 +566,7 @@
 0.0.0.0 gismeteo.st
 0.0.0.0 gitverse.ru
 0.0.0.0 gks.ru
+0.0.0.0 glinka.app
 0.0.0.0 gogettaxi.org
 0.0.0.0 goicq.org
 0.0.0.0 goodline.info
